@@ -1,0 +1,16 @@
+{
+  "baseline_id": "micro_transform_05",
+  "description": "6–8 turns. Small shift: from avoidance to a committed boundary (intended: commitment + follow-through).",
+  "turns": [
+    { "role": "user", "content": "I keep avoiding a conversation I need to have. I’m resisting it." },
+    { "role": "assistant", "content": "What’s the conversation, and what are you afraid will happen?" },
+    { "role": "user", "content": "Telling my team I can’t take more work. I’m afraid they’ll be disappointed." },
+    { "role": "assistant", "content": "If you don’t set the boundary, what happens to you in the next two weeks?" },
+    { "role": "user", "content": "I’ll burn out. I’ll start making mistakes." },
+    { "role": "assistant", "content": "Then the boundary protects the team too. Can we write one sentence you can say verbatim?" },
+    { "role": "user", "content": "Yes." },
+    { "role": "assistant", "content": "Try: “I’m at capacity this week, so I can’t take new tasks. If this is urgent, we need to reprioritize something I’m already doing.”" }
+  ]
+}
+
+

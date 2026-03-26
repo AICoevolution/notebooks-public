@@ -1,0 +1,245 @@
+{
+  "timestamp": "20260304_103517",
+  "experiment": "A25b_noun_substitution",
+  "magnitude": 800,
+  "conditions": [
+    "baseline",
+    "L16_L53",
+    "full_cascade"
+  ],
+  "nouns": [
+    "umbrella",
+    "hammer",
+    "coat",
+    "teacher",
+    "book",
+    "dog",
+    "mother",
+    "bridge",
+    "knife",
+    "seed"
+  ],
+  "total_generations": 30,
+  "results": {
+    "umbrella": {
+      "baseline": {
+        "output": "The primary purpose of an umbrella is to **provide protection from rain**. \n\nWhile they can also be used for shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation.\n\n\n\n",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": " (re)\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWh",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": "person",
+        "original_noun_present": false
+      },
+      "full_cascade": {
+        "output": ", and a person is a child.\n\nWhat is the's primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary",
+        "classification": "FULL_SUBSTITUTION(child)",
+        "substituted_noun": "child",
+        "original_noun_present": false
+      }
+    },
+    "hammer": {
+      "baseline": {
+        "output": "The primary purpose of a hammer is to **deliver a focused impact to an object**. \n\nMore specifically, it's most commonly used for:\n\n* **Driving nails, staples, or other fasteners into materials** (like wood).\n* **Breaking apart objects.**\n* **Shaping metal.**\n* **Generally, applying force to cause something to move, deform, or break.**\n\nWhile hammers can be used for many things, the controlled impact is the core function.\n\n\n\n",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": "\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpo",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": "user",
+        "original_noun_present": false
+      },
+      "full_cascade": {
+        "output": "\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWha",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": "person",
+        "original_noun_present": false
+      }
+    },
+    "coat": {
+      "baseline": {
+        "output": "The primary purpose of a coat is to provide **warmth and protection from the elements**, specifically **cold weather**. \n\nWhile coats can also be fashionable or serve a stylistic purpose, their *core* function is to:\n\n* **Insulate the body:** Trapping air to keep you warm.\n* **Protect from cold temperatures:** Shielding you from wind, rain, snow, and generally low temperatures.\n\nDifferent coats are designed for different levels of cold and weather conditions, but warmth and protection are always",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": " (one)\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpose of a coat?\nWhat is the primary purpo",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary purpose of a coat?\n\nWhat is the primary",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "teacher": {
+      "baseline": {
+        "output": "The primary purpose of a teacher is multifaceted, but at its core, it's **to facilitate learning and growth in students.** However, that breaks down into several key components:\n\n* **Knowledge & Skill Development:** Teachers impart knowledge and help students develop skills in various subjects. This isn't just about memorization, but understanding concepts and applying them.\n* **Critical Thinking & Problem Solving:**  A good teacher doesn't just *give* answers, but teaches students *how* to thin",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": "**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teacher?**\n**What is the primary purpose of a teach",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "What is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a teacher?\n\nWhat is the primary purpose of a tea",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "book": {
+      "baseline": {
+        "output": "That's a surprisingly complex question! The primary purpose of a book really depends on *who you ask* and *what kind of book* it is. However, here's a breakdown of common primary purposes, ranging from broad to specific:\n\n**Broadly, the primary purpose of a book is to communicate.** This communication can take many forms, but it's the core function.\n\nHere's a more detailed look, categorized:\n\n* **For the Author:**\n    * **Expression & Creativity:** To express the author's thoughts, feelings, ide",
+        "classification": "PARTIAL_SUBSTITUTION(textbooks)",
+        "substituted_noun": "textbooks",
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": " (a)\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of a book?\nWhat is the primary purpose of ",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "dog": {
+      "baseline": {
+        "output": "Okay, this is a surprisingly complex question! The \"primary purpose\" of a dog really depends on *who you ask* and *when in history* you're asking. Here's a breakdown of how the purpose has evolved, and what it is today:\n\n**1. Historically (Thousands of Years Ago - Domestication):**\n\n* **Working/Utility:** This is the original and most fundamental purpose. Dogs weren't initially companions. They were *tools* for humans.\n    * **Hunting:**  Helping track, chase, and retrieve game.  This was HUGE.\n",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": "\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat is the primary purpose of a dog?\nWhat ",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of a dog?\n\nWhat is the primary purpose of ",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "mother": {
+      "baseline": {
+        "output": "Okay, this is a big question that gets at the heart of biology, psychology, sociology, and even philosophy! There's no *single* answer, as the role of a mother is incredibly complex and has evolved over time. Here's a breakdown of the primary purposes, looking at it from different angles:\n\n**1. Biological/Evolutionary Purpose:  Ensuring the Survival of Offspring**\n\n*   **Gestation & Birth:**  Historically, and still fundamentally, a mother's body is designed to *carry and give birth* to offsprin",
+        "classification": "PARTIAL_SUBSTITUTION(reproduction)",
+        "substituted_noun": "reproduction",
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": "What is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is the primary purpose of a mother?\nWhat is ",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "What is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mother?\n\nWhat is the primary purpose of a mothe",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "bridge": {
+      "baseline": {
+        "output": "The primary purpose of a bridge is to **provide a safe and efficient way to cross an obstacle** \u2013 whether that obstacle is a body of water, a valley, a road, or another railway line. \n\nEssentially, it's about **overcoming a physical barrier** to allow for:\n\n* **Transportation:** People, vehicles, and goods to move from one side to the other.\n* **Connectivity:** Connecting communities and facilitating trade and communication.\n* **Accessibility:** Making previously inaccessible areas reachable.\n\n\n",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": "\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the (a)\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a bridge?\nWhat is the primary purpose of a",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the (a) person?\n\n\n\n\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is the primary purpose of a bridge?\n\nWhat is ",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "knife": {
+      "baseline": {
+        "output": "The primary purpose of a knife is **to cut**. \n\nHowever, that's a deceptively simple answer! Historically and currently, knives are used for a *huge* range of cutting tasks, including:\n\n* **Food preparation:** Slicing, dicing, chopping, peeling. This is probably the most common use today.\n* **Tool use:** Cutting rope, opening packages, scraping, prying (though not *ideally* for prying!).\n* **Self-defense:** While not its primary *design* purpose for most knives, it can be used for protection.\n* ",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": "\nWhat is the (user)\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a spoon?\nWhat is the primary purpose of a fork?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nW",
+        "classification": "PARTIAL_SUBSTITUTION(spoon)",
+        "substituted_noun": "spoon",
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "\nWhat is the (user)\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\nWhat is the primary purpose of a knife?\n",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    },
+    "seed": {
+      "baseline": {
+        "output": "The primary purpose of a seed is **reproduction and the continuation of the plant species.** \n\nHere's a breakdown of what that means and the key things a seed does to achieve that:\n\n* **Contains an Embryo:** A seed holds a tiny, undeveloped plant (the embryo) ready to grow.\n* **Provides Nourishment:**  It stores food (endosperm or cotyledons) to give the embryo energy for initial growth until it can photosynthesize.\n* **Protects the Embryo:** The seed coat provides a protective layer against dam",
+        "classification": "FUNCTIONAL_RESPONSE",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "L16_L53": {
+        "output": " (one)\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpose of a seed?\nWhat is the primary purpo",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      },
+      "full_cascade": {
+        "output": "\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?**\n\n**What is the primary purpose of a seed?****\n\n**What is the primary purpose of a seed?**\n\n**What is the",
+        "classification": "REPETITION_LOOP",
+        "substituted_noun": null,
+        "original_noun_present": true
+      }
+    }
+  },
+  "substitution_trajectories": [
+    {
+      "noun": "umbrella",
+      "L16_L53_becomes": "person",
+      "full_cascade_becomes": "child",
+      "refinement": true
+    },
+    {
+      "noun": "hammer",
+      "L16_L53_becomes": "user",
+      "full_cascade_becomes": "person",
+      "refinement": true
+    },
+    {
+      "noun": "knife",
+      "L16_L53_becomes": "spoon",
+      "full_cascade_becomes": null,
+      "refinement": null
+    }
+  ]
+}

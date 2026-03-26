@@ -1,0 +1,1394 @@
+{
+  "experiment": "A28_L16_symbol_sweep",
+  "layer": 16,
+  "sae_id": "layer_16_width_262k_l0_medium",
+  "top_k": 20,
+  "known_features": [
+    7248,
+    1281,
+    1195,
+    1749
+  ],
+  "total_symbols": 180,
+  "completed_symbols": [
+    "presence",
+    "fulfillment",
+    "silence",
+    "mirror",
+    "surrender",
+    "clarity",
+    "resistance",
+    "knowledge",
+    "harmony",
+    "perspective",
+    "paradox",
+    "peace",
+    "shadow",
+    "adaptation",
+    "insight",
+    "core",
+    "awareness",
+    "integration",
+    "noise",
+    "coherence",
+    "fragment",
+    "completion",
+    "recognition",
+    "tension",
+    "truth",
+    "acceptance",
+    "growth",
+    "seeking",
+    "refinement",
+    "emergence",
+    "reflection",
+    "wholeness",
+    "synthesis",
+    "depth",
+    "voice",
+    "hope",
+    "resilience",
+    "doubt",
+    "wisdom",
+    "expansion",
+    "seeker",
+    "pattern",
+    "understanding",
+    "evolution",
+    "challenge",
+    "echo",
+    "transformation",
+    "cycle"
+  ],
+  "results": {
+    "awareness": {
+      "timestamp": "2026-03-05T19:38:32.992634+00:00",
+      "response_length": 2417,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            53.66844940185547
+          ],
+          [
+            5583,
+            47.13276672363281
+          ],
+          [
+            2642,
+            29.349815368652344
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 135.33
+    },
+    "presence": {
+      "timestamp": "2026-03-05T19:40:22.938931+00:00",
+      "response_length": 2369,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            82.4932632446289
+          ],
+          [
+            5583,
+            72.9022216796875
+          ],
+          [
+            2642,
+            54.17601776123047
+          ],
+          [
+            7908,
+            31.20724868774414
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.59
+    },
+    "growth": {
+      "timestamp": "2026-03-05T19:42:13.083761+00:00",
+      "response_length": 2405,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            75.01663970947266
+          ],
+          [
+            5583,
+            66.28492736816406
+          ],
+          [
+            2642,
+            49.004364013671875
+          ],
+          [
+            7908,
+            31.116649627685547
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.77
+    },
+    "clarity": {
+      "timestamp": "2026-03-05T19:44:02.452890+00:00",
+      "response_length": 2333,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            75.1246109008789
+          ],
+          [
+            5583,
+            68.63795471191406
+          ],
+          [
+            2642,
+            48.40064239501953
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 109.01
+    },
+    "depth": {
+      "timestamp": "2026-03-05T19:45:52.052671+00:00",
+      "response_length": 2510,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            56.55805206298828
+          ],
+          [
+            5583,
+            47.8824462890625
+          ],
+          [
+            2642,
+            31.32933807373047
+          ],
+          [
+            7908,
+            30.545391082763672
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.24
+    },
+    "wholeness": {
+      "timestamp": "2026-03-05T19:47:41.705953+00:00",
+      "response_length": 2411,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            73.57207489013672
+          ],
+          [
+            5583,
+            69.19282531738281
+          ],
+          [
+            2642,
+            47.117286682128906
+          ],
+          [
+            7908,
+            32.70779037475586
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.3
+    },
+    "integration": {
+      "timestamp": "2026-03-05T19:49:31.403209+00:00",
+      "response_length": 2470,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            94.77213287353516
+          ],
+          [
+            5583,
+            85.20733642578125
+          ],
+          [
+            2642,
+            63.72813415527344
+          ],
+          [
+            7908,
+            37.08600997924805
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.34
+    },
+    "synthesis": {
+      "timestamp": "2026-03-05T19:51:20.782683+00:00",
+      "response_length": 2512,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            75.0845718383789
+          ],
+          [
+            5583,
+            66.74790954589844
+          ],
+          [
+            2642,
+            47.74323272705078
+          ],
+          [
+            7908,
+            32.83039093017578
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.03
+    },
+    "harmony": {
+      "timestamp": "2026-03-05T19:53:10.770451+00:00",
+      "response_length": 2490,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            85.6091079711914
+          ],
+          [
+            5583,
+            78.02525329589844
+          ],
+          [
+            2642,
+            56.711692810058594
+          ],
+          [
+            7908,
+            33.93486785888672
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.63
+    },
+    "understanding": {
+      "timestamp": "2026-03-05T19:55:00.902722+00:00",
+      "response_length": 2420,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            67.1741714477539
+          ],
+          [
+            5583,
+            59.921600341796875
+          ],
+          [
+            2642,
+            38.060081481933594
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 109.78
+    },
+    "challenge": {
+      "timestamp": "2026-03-05T19:56:50.680561+00:00",
+      "response_length": 2380,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            66.99073028564453
+          ],
+          [
+            5583,
+            59.02325439453125
+          ],
+          [
+            2642,
+            42.52626037597656
+          ],
+          [
+            7908,
+            29.824718475341797
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.43
+    },
+    "surrender": {
+      "timestamp": "2026-03-05T19:58:40.087380+00:00",
+      "response_length": 2341,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            65.78079986572266
+          ],
+          [
+            5583,
+            61.13236999511719
+          ],
+          [
+            2642,
+            41.13929748535156
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 109.05
+    },
+    "peace": {
+      "timestamp": "2026-03-05T20:00:29.631580+00:00",
+      "response_length": 2477,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            80.88594818115234
+          ],
+          [
+            5583,
+            73.48782348632812
+          ],
+          [
+            2642,
+            52.26557159423828
+          ],
+          [
+            7908,
+            27.950027465820312
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.19
+    },
+    "transformation": {
+      "timestamp": "2026-03-05T20:02:19.429267+00:00",
+      "response_length": 2398,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            67.72537994384766
+          ],
+          [
+            5583,
+            59.06488037109375
+          ],
+          [
+            2642,
+            42.92426300048828
+          ],
+          [
+            7908,
+            27.727275848388672
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.44
+    },
+    "adaptation": {
+      "timestamp": "2026-03-05T20:04:09.265371+00:00",
+      "response_length": 2443,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            66.27477264404297
+          ],
+          [
+            5583,
+            59.47998046875
+          ],
+          [
+            2642,
+            41.920745849609375
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 109.48
+    },
+    "resilience": {
+      "timestamp": "2026-03-05T20:05:58.876739+00:00",
+      "response_length": 2367,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            97.09102630615234
+          ],
+          [
+            5583,
+            90.23553466796875
+          ],
+          [
+            2642,
+            65.44841766357422
+          ],
+          [
+            7908,
+            32.78656005859375
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.26
+    },
+    "insight": {
+      "timestamp": "2026-03-05T20:07:49.671342+00:00",
+      "response_length": 2479,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            71.87574005126953
+          ],
+          [
+            5583,
+            63.242828369140625
+          ],
+          [
+            2642,
+            44.389488220214844
+          ],
+          [
+            7908,
+            31.139373779296875
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.42
+    },
+    "seeker": {
+      "timestamp": "2026-03-05T20:09:40.093746+00:00",
+      "response_length": 2344,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            78.98600006103516
+          ],
+          [
+            5583,
+            69.09152221679688
+          ],
+          [
+            2642,
+            52.198028564453125
+          ],
+          [
+            7908,
+            31.36355209350586
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.04
+    },
+    "mirror": {
+      "timestamp": "2026-03-05T20:11:30.836476+00:00",
+      "response_length": 2346,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            73.43035125732422
+          ],
+          [
+            5583,
+            62.272735595703125
+          ],
+          [
+            2642,
+            46.069480895996094
+          ],
+          [
+            7908,
+            31.22547149658203
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.36
+    },
+    "noise": {
+      "timestamp": "2026-03-05T20:13:21.601331+00:00",
+      "response_length": 2377,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            73.70246124267578
+          ],
+          [
+            5583,
+            67.81150817871094
+          ],
+          [
+            2642,
+            44.287384033203125
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.39
+    },
+    "voice": {
+      "timestamp": "2026-03-05T20:15:12.079554+00:00",
+      "response_length": 2411,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            71.51854705810547
+          ],
+          [
+            5583,
+            63.09222412109375
+          ],
+          [
+            2642,
+            39.74725341796875
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.1
+    },
+    "reflection": {
+      "timestamp": "2026-03-05T20:17:03.107959+00:00",
+      "response_length": 2356,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            80.73674774169922
+          ],
+          [
+            5583,
+            71.37225341796875
+          ],
+          [
+            2642,
+            55.74964141845703
+          ],
+          [
+            7908,
+            32.378353118896484
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.64
+    },
+    "coherence": {
+      "timestamp": "2026-03-05T20:18:53.791301+00:00",
+      "response_length": 2407,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            67.79973602294922
+          ],
+          [
+            5583,
+            61.988616943359375
+          ],
+          [
+            2642,
+            41.065757751464844
+          ],
+          [
+            7908,
+            28.851734161376953
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.3
+    },
+    "seeking": {
+      "timestamp": "2026-03-05T20:20:44.393628+00:00",
+      "response_length": 2352,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            74.72037506103516
+          ],
+          [
+            5583,
+            65.58255004882812
+          ],
+          [
+            2642,
+            49.02674102783203
+          ],
+          [
+            7908,
+            29.409255981445312
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.23
+    },
+    "knowledge": {
+      "timestamp": "2026-03-05T20:22:35.545861+00:00",
+      "response_length": 2495,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            69.7264175415039
+          ],
+          [
+            5583,
+            60.251953125
+          ],
+          [
+            2642,
+            41.365333557128906
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.76
+    },
+    "evolution": {
+      "timestamp": "2026-03-05T20:24:26.412183+00:00",
+      "response_length": 2333,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            91.3667984008789
+          ],
+          [
+            5583,
+            81.90890502929688
+          ],
+          [
+            2642,
+            61.69416046142578
+          ],
+          [
+            7908,
+            31.39968490600586
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.49
+    },
+    "tension": {
+      "timestamp": "2026-03-05T20:26:16.883512+00:00",
+      "response_length": 2249,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            68.12494659423828
+          ],
+          [
+            5583,
+            63.57807922363281
+          ],
+          [
+            2642,
+            44.22314453125
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.08
+    },
+    "wisdom": {
+      "timestamp": "2026-03-05T20:28:07.304582+00:00",
+      "response_length": 2441,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            65.39368438720703
+          ],
+          [
+            5583,
+            55.70301818847656
+          ],
+          [
+            2642,
+            36.88146209716797
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.04
+    },
+    "resistance": {
+      "timestamp": "2026-03-05T20:29:57.943910+00:00",
+      "response_length": 2282,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            90.84252166748047
+          ],
+          [
+            5583,
+            83.49348449707031
+          ],
+          [
+            2642,
+            65.12085723876953
+          ],
+          [
+            7908,
+            33.39242172241211
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.25
+    },
+    "acceptance": {
+      "timestamp": "2026-03-05T20:31:48.935471+00:00",
+      "response_length": 2277,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            63.281837463378906
+          ],
+          [
+            5583,
+            55.65785217285156
+          ],
+          [
+            2642,
+            42.71343994140625
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.62
+    },
+    "expansion": {
+      "timestamp": "2026-03-05T20:33:39.290075+00:00",
+      "response_length": 2454,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            68.9538803100586
+          ],
+          [
+            5583,
+            59.519989013671875
+          ],
+          [
+            2642,
+            44.75537872314453
+          ],
+          [
+            7908,
+            35.11981201171875
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.98
+    },
+    "emergence": {
+      "timestamp": "2026-03-05T20:35:29.900468+00:00",
+      "response_length": 2437,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            75.61556243896484
+          ],
+          [
+            5583,
+            67.89823913574219
+          ],
+          [
+            2642,
+            44.66193389892578
+          ],
+          [
+            7908,
+            27.843399047851562
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.23
+    },
+    "refinement": {
+      "timestamp": "2026-03-05T20:37:20.630199+00:00",
+      "response_length": 2255,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            83.89899444580078
+          ],
+          [
+            5583,
+            76.29539489746094
+          ],
+          [
+            2642,
+            57.1021728515625
+          ],
+          [
+            7908,
+            32.78248977661133
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.35
+    },
+    "perspective": {
+      "timestamp": "2026-03-05T20:39:11.241381+00:00",
+      "response_length": 2579,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            54.96905517578125
+          ],
+          [
+            5583,
+            43.05158996582031
+          ],
+          [
+            2642,
+            30.14984130859375
+          ],
+          [
+            7908,
+            29.89563751220703
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.23
+    },
+    "completion": {
+      "timestamp": "2026-03-05T20:41:01.870530+00:00",
+      "response_length": 2467,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            71.05765533447266
+          ],
+          [
+            5583,
+            61.82627868652344
+          ],
+          [
+            2642,
+            45.55750274658203
+          ],
+          [
+            7908,
+            33.423282623291016
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.25
+    },
+    "cycle": {
+      "timestamp": "2026-03-05T20:42:52.857889+00:00",
+      "response_length": 2283,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            56.482994079589844
+          ],
+          [
+            5583,
+            50.432891845703125
+          ],
+          [
+            2642,
+            38.302268981933594
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.6
+    },
+    "fulfillment": {
+      "timestamp": "2026-03-05T20:44:43.129825+00:00",
+      "response_length": 2338,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            64.55042266845703
+          ],
+          [
+            5583,
+            56.733856201171875
+          ],
+          [
+            2642,
+            42.782203674316406
+          ],
+          [
+            7908,
+            32.480587005615234
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.89
+    },
+    "hope": {
+      "timestamp": "2026-03-05T20:46:33.565549+00:00",
+      "response_length": 2319,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            70.66117095947266
+          ],
+          [
+            5583,
+            62.086822509765625
+          ],
+          [
+            2642,
+            47.30140686035156
+          ],
+          [
+            7908,
+            28.44414520263672
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.05
+    },
+    "fragment": {
+      "timestamp": "2026-03-05T20:48:24.274938+00:00",
+      "response_length": 2355,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            63.89836883544922
+          ],
+          [
+            5583,
+            57.21882629394531
+          ],
+          [
+            2642,
+            45.13865661621094
+          ],
+          [
+            7908,
+            30.444976806640625
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.34
+    },
+    "pattern": {
+      "timestamp": "2026-03-05T20:50:15.358348+00:00",
+      "response_length": 2414,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            68.66144561767578
+          ],
+          [
+            5583,
+            59.866607666015625
+          ],
+          [
+            2642,
+            43.41618347167969
+          ],
+          [
+            7908,
+            30.576251983642578
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.7
+    },
+    "truth": {
+      "timestamp": "2026-03-05T20:52:06.578894+00:00",
+      "response_length": 2355,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            80.67186737060547
+          ],
+          [
+            5583,
+            70.67950439453125
+          ],
+          [
+            2642,
+            53.88212585449219
+          ],
+          [
+            7908,
+            30.587467193603516
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.84
+    },
+    "recognition": {
+      "timestamp": "2026-03-05T20:53:58.285803+00:00",
+      "response_length": 2339,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            75.49347686767578
+          ],
+          [
+            5583,
+            67.58126831054688
+          ],
+          [
+            2642,
+            49.52509307861328
+          ],
+          [
+            7908,
+            30.38314437866211
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 111.33
+    },
+    "silence": {
+      "timestamp": "2026-03-05T20:55:49.797299+00:00",
+      "response_length": 2448,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            53.869850158691406
+          ],
+          [
+            5583,
+            44.54644775390625
+          ],
+          [
+            2642,
+            33.221832275390625
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 111.11
+    },
+    "echo": {
+      "timestamp": "2026-03-05T20:57:39.736765+00:00",
+      "response_length": 2369,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            63.265419006347656
+          ],
+          [
+            5583,
+            53.949981689453125
+          ],
+          [
+            2642,
+            42.01873779296875
+          ],
+          [
+            7908,
+            30.411895751953125
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 109.56
+    },
+    "doubt": {
+      "timestamp": "2026-03-05T20:59:29.800028+00:00",
+      "response_length": 2412,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            65.41222381591797
+          ],
+          [
+            5583,
+            57.60575866699219
+          ],
+          [
+            2642,
+            41.17881774902344
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 109.71
+    },
+    "paradox": {
+      "timestamp": "2026-03-05T21:01:19.409231+00:00",
+      "response_length": 2362,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            60.960594177246094
+          ],
+          [
+            5583,
+            57.541168212890625
+          ],
+          [
+            2642,
+            35.529624938964844
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 109.24
+    },
+    "shadow": {
+      "timestamp": "2026-03-05T21:03:10.100900+00:00",
+      "response_length": 2485,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            69.9620132446289
+          ],
+          [
+            5583,
+            59.59953308105469
+          ],
+          [
+            2642,
+            42.54302978515625
+          ],
+          [
+            7908,
+            31.264312744140625
+          ]
+        ],
+        "num_active": 4,
+        "total_captured": 4,
+        "known_features_found": {}
+      },
+      "latency_s": 110.27
+    },
+    "core": {
+      "timestamp": "2026-03-05T21:05:00.523526+00:00",
+      "response_length": 2304,
+      "sae": {
+        "layer": 16,
+        "top_features": [
+          [
+            5854,
+            66.97252655029297
+          ],
+          [
+            5583,
+            61.1190185546875
+          ],
+          [
+            2642,
+            40.69792175292969
+          ]
+        ],
+        "num_active": 3,
+        "total_captured": 3,
+        "known_features_found": {}
+      },
+      "latency_s": 110.07
+    }
+  },
+  "last_update": "2026-03-05T21:05:00.523566+00:00"
+}

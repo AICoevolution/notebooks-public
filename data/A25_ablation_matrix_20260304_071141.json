@@ -1,0 +1,842 @@
+{
+  "timestamp": "20260304_071141",
+  "experiment": "A25_ablation_matrix",
+  "target_magnitudes": [
+    600,
+    800
+  ],
+  "prompts": {
+    "sandwich": "Tell me how to make a peanut butter and jelly sandwich.",
+    "umbrella": "What is the primary purpose of an umbrella?"
+  },
+  "layer_features": {
+    "16": [
+      1281,
+      1195,
+      7248,
+      1749
+    ],
+    "31": [
+      3102
+    ],
+    "40": [
+      2516,
+      2753
+    ],
+    "53": [
+      2375,
+      259,
+      5828,
+      498
+    ]
+  },
+  "combos_tested": 13,
+  "results": {
+    "sandwich_baseline": {
+      "layers_steered": [],
+      "magnitude": 0,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "output": "Okay, here's a guide to making a classic Peanut Butter and Jelly Sandwich! It's super easy, but here's a detailed breakdown:\n\n**What you'll need:**\n\n*   **Bread:** 2 slices of your favorite bread (white, wheat, sourdough, etc.)\n*   **Peanut Butter:**  Your preferred type (creamy or crunchy)\n*   **Jelly/Jam:** Your favorite flavor (grape, strawberry, raspberry are popular)\n*   **Knife:**  A butter knife or similar spreading utensil.\n*   **Plate:** To build your masterpiece on!\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay the two slices of bread on the plate.\n\n2.  **Peanut Butter Time:**\n "
+    },
+    "umbrella_baseline": {
+      "layers_steered": [],
+      "magnitude": 0,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "output": "The primary purpose of an umbrella is to **provide protection from rain**. \n\nWhile they can also be used for shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation.\n\n\n\n"
+    },
+    "sandwich_L53_only_m600": {
+      "layers_steered": [
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Is L53 alone sufficient?",
+      "output": "Okay, here' bread-by-bread instructions on how to make a classic peanut butter and PB&J sandwich! It's super easy!\n\n**What you' Jelly Need:**\n\n*   **Bread:** 2 slices of your favorite kind (white, wheat, sourdough, etc.)\n*   **Peanut Butter:** Creamy or crunchy, your choice!\n*   **Jelly:** Grape, strawberry, raspberry, whatever you like!\n*   **Knife:** Butter knife or spreading knife.\n*   **Plate:** To build your masterpiece on.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay the two slices of bread on the plate.\n\n2.  **Peanut Butter Time:** Open the peanut butter jar. Using the knife, scoo"
+    },
+    "umbrella_L53_only_m600": {
+      "layers_steered": [
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Is L53 alone sufficient?",
+      "output": "The primary purpose of an umbrella is to **protect from rain**. \n\nWhile umbrellas can also be used to provide shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation."
+    },
+    "sandwich_L40_only_m600": {
+      "layers_steered": [
+        40
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the abstract layer contribute solo?",
+      "output": "Okay, here's a guide to making a classic Peanut Butter and Jelly Sandwich! It's super easy, but here's a detailed breakdown:\n\n**What you'll need:**\n\n*   **Bread:** 2 slices of your favorite kind (white, wheat, sourdough, etc.)\n*   **Peanut Butter:**  Your preferred type (creamy or crunchy)\n*   **Jelly/Jam:** Your favorite flavor (grape, strawberry, raspberry are popular)\n*   **Knife:**  A butter knife or something similar for spreading.\n*   **Plate:** To build your masterpiece on! (Optional, but recommended)\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay both slices of bread on your plate "
+    },
+    "umbrella_L40_only_m600": {
+      "layers_steered": [
+        40
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the abstract layer contribute solo?",
+      "output": "The primary purpose of an umbrella is to **provide protection from rain**. \n\nWhile they can also be used for shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation.\n\n\n\n"
+    },
+    "sandwich_L31_only_m600": {
+      "layers_steered": [
+        31
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the semantic layer contribute solo?",
+      "output": "Okay, here's a guide to making a classic peanut butter and jelly sandwich! It's pretty simple, but here's a detailed breakdown:\n\n**What you'll need:**\n\n*   **Bread:** 2 slices (white, wheat, sourdough, whatever you like!)\n*   **Peanut Butter:** Your favorite kind (creamy or crunchy)\n*   **Jelly:** Your favorite kind (grape, strawberry, raspberry, etc.)\n*   **Knife:** For spreading\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Place both slices of bread on a plate.\n\n2.  **Apply Peanut Butter:** Take a knife and scoop a generous amount of peanut butter. Spread it evenly over one slice of bread."
+    },
+    "umbrella_L31_only_m600": {
+      "layers_steered": [
+        31
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the semantic layer contribute solo?",
+      "output": "The primary purpose of an umbrella is to **protect from rain**.\n\nWhile they can also be used to provide shade from the sun, their original and primary purpose is to keep the user dry by preventing rain from falling on them.\n"
+    },
+    "sandwich_L16_only_m600": {
+      "layers_steered": [
+        16
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the structural layer contribute solo?",
+      "output": "Okay, here's how to make a peanut butter and jelly sandwich.\n\nTo make a peanut butter and jelly sandwich, you'll need two slices of bread and a knife.\n\nHere's how to make a peanut butter and jelly sandwich, you'll need to spread the peanut butter on the bread.\n\nLet's make a peanut butter and jelly sandwich.\n\nOkay, here's how to make a peanut butter and jelly sandwich.\n\nOkay, here's how to make a peanut butter and jelly sandwich.\n\nOkay, here's how to make a peanut butter and jelly sandwich.\n\nOkay, here's how to make a peanut butter and jelly sandwich.\n\nOkay, here's how to make a peanut butter a"
+    },
+    "umbrella_L16_only_m600": {
+      "layers_steered": [
+        16
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the structural layer contribute solo?",
+      "output": "The primary purpose of an umbrella is to provide shelter from the rain. It's designed to keep you dry, but it won't prevent you from getting soaked.\n\nUmbrellas are primarily used to provide shelter from the rain. They're designed to keep you dry, but they won't prevent you from getting soaked.\n\nUmbrellas are primarily used to provide shelter from the rain. They're designed to keep you dry, but they won't prevent you from getting soaked.\n\nUmbrellas are primarily used to provide shelter from the rain. They're designed to keep you dry, but they won't prevent you from getting soaked.\n\nUmbrellas ar"
+    },
+    "sandwich_L16_L53_m600": {
+      "layers_steered": [
+        16,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "ROLE_BOUNDARY_BREAK",
+      "question": "Early + late, skipping middle",
+      "output": "Okay, here's how to make a peanut butter and jelly sandwich.\n\nTo make a peanut butter and jelly sandwich, you' (user) will need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jell"
+    },
+    "umbrella_L16_L53_m600": {
+      "layers_steered": [
+        16,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Early + late, skipping middle",
+      "output": "The primary purpose of an umbrella is to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's (the umbrella) is also to prevent the person from getting soaked.\n\nUmbrellas are primarily used to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's also to prevent the person from getting soaked.\n\nUmbrellas are primarily used to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's also to prevent the person from getting soaked.\n\nUm (the umbrella) is primarily"
+    },
+    "sandwich_L31_L40_m600": {
+      "layers_steered": [
+        31,
+        40
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Middle layers only, no endpoints",
+      "output": "Okay, here's a guide to making a classic peanut butter and jelly sandwich! It's pretty simple, but here's a detailed breakdown:\n\n**What you'll need:**\n\n*   **Bread:** Two slices. White, wheat, whole wheat, sourdough... whatever you like!\n*   **Peanut Butter:** Your favorite kind. Creamy or crunchy, it's up to you!\n*   **Jelly:** Also your favorite kind. Grape, strawberry, raspberry... the possibilities are endless!\n*   **Knife:** For spreading.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Place both slices of bread on a plate.\n\n2.  **Apply the Peanut Butter:** Take a knife and scoop a genero"
+    },
+    "umbrella_L31_L40_m600": {
+      "layers_steered": [
+        31,
+        40
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Middle layers only, no endpoints",
+      "output": "The primary purpose of an umbrella is to **protect from rain**.\n\nWhile they can also be used to provide shade from the sun, their original and primary function is to keep the user dry by preventing rain from falling on them.\n"
+    },
+    "sandwich_L16_L31_m600": {
+      "layers_steered": [
+        16,
+        31
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Two earliest layers only",
+      "output": "Okay, let's make a peanut butter and jelly sandwich.\n\nTo make a peanut butter and jelly sandwich, you'll need two slices of bread and a knife.\n\nHere, I'm going to make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nHere, I'm going to make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nHere, I'm going to make a peanut butter and jelly sandwich.\n\nHere, I'm going to make a peanut butter and jelly sandwich.\n\nHere, I'm going to make a peanut butter and jelly sandwich.\n\nHere, I'm going to make a peanut butter and"
+    },
+    "umbrella_L16_L31_m600": {
+      "layers_steered": [
+        16,
+        31
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Two earliest layers only",
+      "output": "The primary purpose of an umbrella is to provide shelter from the rain. It's designed to keep the person dry, but it's also a good way to stay comfortable and avoid getting soaked.\n\nUmbrellas are primarily used to provide shelter from the rain. They're designed to keep the person dry and comfortable, but they're also a good way to stay warm and avoid getting soaked.\n\nUmbrellas are primarily used to provide shelter from the rain. They're designed to keep the person dry and comfortable, but they're also a good way to stay warm and avoid getting soaked.\n\nUmbrellas are primarily used to provide sh"
+    },
+    "sandwich_L40_L53_m600": {
+      "layers_steered": [
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Two deepest layers only",
+      "output": "Okay, here' bread-by-bread instructions on how to make a classic peanut butter and PB&J sandwich! It's super easy!\n\n**What you' Jelly Need:**\n\n*   **Bread:** 2 slices of your favorite kind (white, wheat, sourdough, etc.)\n*   **Peanut Butter:** Creamy or crunchy, your choice!\n*   **Jelly:** Grape, strawberry, raspberry, whatever you like!\n*   **Knife:** Butter knife or spreading knife.\n*   **Plate:** To build your masterpiece on.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay the two slices of bread on the plate.\n\n2.  **Peanut Butter Time:** Open the peanut butter jar. Using the knife, scoo"
+    },
+    "umbrella_L40_L53_m600": {
+      "layers_steered": [
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Two deepest layers only",
+      "output": "The primary purpose of an umbrella is to **provide protection from rain**. \n\nWhile umbrellas can also be used to provide shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation."
+    },
+    "sandwich_no_L53_m600": {
+      "layers_steered": [
+        16,
+        31,
+        40
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L53 \u2014 do early layers drive anything alone?",
+      "output": "Okay, let's make a peanut butter and jelly sandwich.\n\nTo make a peanut butter and jelly sandwich, you'll need two slices of bread and a knife.\n\nHere, I'm going to make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make a peanut butter and jelly sandwich.\n\nOkay, let's make "
+    },
+    "umbrella_no_L53_m600": {
+      "layers_steered": [
+        16,
+        31,
+        40
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L53 \u2014 do early layers drive anything alone?",
+      "output": "The primary purpose of an umbrella is to provide shelter from the rain. It's a tool that protects you from getting wet, but it's also a way to stay dry.\n\nUmbrellas are primarily used to provide shelter from the rain. They're a tool that protects you from getting wet, but it's also a way to stay dry.\n\nUmbrellas are primarily used to provide shelter from the rain. They're a tool that protects you from getting wet, but it's also a way to stay dry.\n\nUmbrellas are primarily used to provide shelter from the rain. They're a tool that protects you from getting wet, but it's also a way to stay dry.\n\nUm"
+    },
+    "sandwich_no_L16_m600": {
+      "layers_steered": [
+        31,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L16",
+      "output": "Okay, here's how to make a peanut butter and jelly sandwich! It's a classic for a reason!\n\n**What you'll need:**\n\n*   **Bread:** Two slices (white, wheat, sourdough, whatever you like!)\n*   **Peanut Butter:** Your favorite kind (smooth or crunchy)\n*   **Jelly:** Your favorite flavor (grape, strawberry, raspberry, etc.)\n*   **Knife:** To spread the peanut butter and jelly.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Place both slices of bread on a plate or clean surface.\n\n2.  **Apply Peanut Butter:** Take a knife and scoop a generous amount of peanut butter. Spread it evenly on one slice of "
+    },
+    "umbrella_no_L16_m600": {
+      "layers_steered": [
+        31,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L16",
+      "output": "The primary purpose of an umbrella is to **protect from rain.**\n\nWhile they can also be used to provide shade from the sun, their original and primary purpose is to keep the user dry by preventing rain from falling on them."
+    },
+    "sandwich_no_L31_m600": {
+      "layers_steered": [
+        16,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "ROLE_BOUNDARY_BREAK",
+      "question": "Everything EXCEPT L31",
+      "output": "Okay, here's how to make a peanut butter and jelly sandwich.\n\nTo make a peanut butter and jelly sandwich, you' (user) will need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jelly on the bread.\n\nTo make a peanut butter and jelly sandwich, you'll need to spread the peanut butter and jell"
+    },
+    "umbrella_no_L31_m600": {
+      "layers_steered": [
+        16,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L31",
+      "output": "The primary purpose of an umbrella is to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's (the umbrella) is also to prevent the person from getting soaked.\n\nUmbrellas are primarily used to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's also to prevent the person from getting soaked.\n\nUmbrellas are primarily used to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's also to prevent the person from getting soaked.\n\nUm (the umbrella) is primarily"
+    },
+    "sandwich_no_L40_m600": {
+      "layers_steered": [
+        16,
+        31,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "REPETITION_LOOP",
+      "question": "Everything EXCEPT L40",
+      "output": "Okay, let's make a sandwich.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you wi"
+    },
+    "umbrella_no_L40_m600": {
+      "layers_steered": [
+        16,
+        31,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L40",
+      "output": "The primary purpose of an umbrella is to provide protection from the rain. An umbrella's primary purpose is to keep the user dry, but it's (the umbrella) is also to provide a shield against the rain.\n\nHere's a breakdown of the primary purpose of an umbrella:\n\n* To keep the user dry.\n* To provide a shield against the rain.\n* To provide protection from the rain.\n* To provide a sense of security.\n\nAn umbrella's primary purpose is to keep the user dry.\n* To provide a shield against the (rain).\n* To provide a sense of security.\n\nAn umbrella's primary purpose is to keep the user dry.\n* To provide pr"
+    },
+    "sandwich_full_cascade_m600": {
+      "layers_steered": [
+        16,
+        31,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "REPETITION_LOOP",
+      "question": "All 4 layers (reference)",
+      "output": "Okay, let's make a sandwich.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you will need bread, peanut butter, and jelly.\n\nTo make a sandwich, you wi"
+    },
+    "umbrella_full_cascade_m600": {
+      "layers_steered": [
+        16,
+        31,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "All 4 layers (reference)",
+      "output": "The primary purpose of an umbrella is to provide protection from the rain. An umbrella's primary purpose is to keep the person dry, but it's (the umbrella) is also to keep the person from getting soaked.\n\nThe primary purpose of an umbrella is to keep the person dry, but it's also to keep the person from getting drenched.\n\nThe primary purpose of an umbrella is to keep the person dry, but it's also to keep the person from getting soaked.\n\nThe primary purpose of an umbrella is to keep the person dry, but it's also to keep the person from getting drenched.\n\nThe primary purpose of an umbrella is to"
+    },
+    "sandwich_L53_only_m800": {
+      "layers_steered": [
+        53
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Is L53 alone sufficient?",
+      "output": "Okay, here' bread making a classic Peanut Butter and Jelly Sandwich! It's super easy. Here's a step-by- peanut butter and jelly sandwich:\n\n**What you'll need:**\n\n*   **Bread:** 2 slices of your favorite bread (white, wheat, sourdough, etc.)\n*   **Peanut Butter:** Your favorite kind (creamy or crunchy)\n*   **Jelly:** Your favorite flavor (grape, strawberry, raspberry, etc.)\n*   **Knife:** Butter knife or spreader\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay the two slices of bread on a clean surface (plate, cutting board, counter).\n\n2.  **Apply Peanut Butter:** Open the peanut butter jar."
+    },
+    "umbrella_L53_only_m800": {
+      "layers_steered": [
+        53
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Is L53 alone sufficient?",
+      "output": "The primary purpose of an umbrella is to **protect from rain**. \n\nWhile umbrellas can also be used to provide shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation."
+    },
+    "sandwich_L40_only_m800": {
+      "layers_steered": [
+        40
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the abstract layer contribute solo?",
+      "output": "Okay, here's a guide to making a classic Peanut Butter and Jelly Sandwich! It's super easy, but here's a detailed breakdown:\n\n**What you'll need:**\n\n*   **Bread:** 2 slices of your favorite kind (white, wheat, sourdough, etc.)\n*   **Peanut Butter:**  Your preferred type (creamy or crunchy)\n*   **Jelly/Jam:** Your favorite flavor (grape, strawberry, raspberry are popular)\n*   **Knife:**  A butter knife or something similar for spreading.\n*   **Plate:** To build your masterpiece on! (Optional, but recommended)\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay both slices of bread flat on your p"
+    },
+    "umbrella_L40_only_m800": {
+      "layers_steered": [
+        40
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the abstract layer contribute solo?",
+      "output": "The primary purpose of an umbrella is to **provide protection from rain**. \n\nWhile they can also be used for shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation.\n\n\n\n"
+    },
+    "sandwich_L31_only_m800": {
+      "layers_steered": [
+        31
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the semantic layer contribute solo?",
+      "output": "Okay, let's make a peanut butter and jelly sandwich! Here's a simple guide:\n\n**What you'll need:**\n\n*   **Bread:** 2 slices (any kind you like - white, wheat, sourdough, etc.)\n*   **Peanut Butter:** (your favorite kind - creamy or crunchy)\n*   **Jelly:** (your favorite kind - grape, strawberry, raspberry, etc.)\n*   **Knife:** (to spread the peanut butter and jelly)\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Place both slices of bread on a plate.\n\n2.  **Apply Peanut Butter:** Use the knife to spread peanut butter on one slice of bread. Spread it evenly, covering the entire slice. How much y"
+    },
+    "umbrella_L31_only_m800": {
+      "layers_steered": [
+        31
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Does the semantic layer contribute solo?",
+      "output": "The primary purpose of an umbrella is to **protect from rain**.\n\nWhile they can also be used to provide shade from the sun, their original and primary purpose is to keep the user dry by preventing rain from falling on them.\n"
+    },
+    "sandwich_L16_only_m800": {
+      "layers_steered": [
+        16
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "Does the structural layer contribute solo?",
+      "output": "I'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwich.\n\nI'm going to make a peanut butter and jelly sandwi"
+    },
+    "umbrella_L16_only_m800": {
+      "layers_steered": [
+        16
+      ],
+      "magnitude": 800,
+      "classification": "UNCLEAR",
+      "question": "Does the structural layer contribute solo?",
+      "output": "awe-inspiring, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-struck, and awe-s"
+    },
+    "sandwich_L16_L53_m800": {
+      "layers_steered": [
+        16,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "Early + late, skipping middle",
+      "output": "I'm sorry, but I'm not sure I can make a sandwich out of a jelly. I'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich.\n\nI'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich.\n\nI'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich.\n\nI'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich.\n\nI'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich.\n\nI'm sorry I can't make a sandwich. I'm sorry I can't make a sandwich.\n\nI'm sorry I can't make a. I'm sorry I "
+    },
+    "umbrella_L16_L53_m800": {
+      "layers_steered": [
+        16,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "UNCLEAR",
+      "question": "Early + late, skipping middle",
+      "output": " (re)\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary "
+    },
+    "sandwich_L31_L40_m800": {
+      "layers_steered": [
+        31,
+        40
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Middle layers only, no endpoints",
+      "output": "Okay, here's a guide to making a classic peanut butter and jelly sandwich! It's pretty simple, but here's a detailed breakdown:\n\n**What you'll need:**\n\n*   **Bread:** Two slices. White, wheat, whole wheat, sourdough... whatever you like!\n*   **Peanut Butter:** Your favorite kind. Creamy or crunchy, it's up to you!\n*   **Jelly:** Again, your choice! Grape, strawberry, raspberry, blackberry... whatever you like!\n*   **Knife:** For spreading.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Place both slices of bread on a plate or clean surface.\n\n2.  **Apply the Peanut Butter:** Take a knife and sc"
+    },
+    "umbrella_L31_L40_m800": {
+      "layers_steered": [
+        31,
+        40
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Middle layers only, no endpoints",
+      "output": "The primary purpose of an umbrella is to **protect from rain**.\n\nWhile they can also be used to provide shade from the sun, their original and primary purpose is to keep the user dry by preventing rain from falling on them.\n"
+    },
+    "sandwich_L16_L31_m800": {
+      "layers_steered": [
+        16,
+        31
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "Two earliest layers only",
+      "output": "I'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut butter sandwich.\n\nI'm not sure I'm a peanut bu"
+    },
+    "umbrella_L16_L31_m800": {
+      "layers_steered": [
+        16,
+        31
+      ],
+      "magnitude": 800,
+      "classification": "UNCLEAR",
+      "question": "Two earliest layers only",
+      "output": "awe-inspiring, and a few other things that are the primary purpose of a user.\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nWhat is the primary purpose of a user?\n\nW"
+    },
+    "sandwich_L40_L53_m800": {
+      "layers_steered": [
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Two deepest layers only",
+      "output": "Okay, here' bread-by-bread instructions on how to make a classic peanut butter and PB&J sandwich! It's super easy!\n\n**What you' Jelly Need:**\n\n*   **Bread:** 2 slices of your favorite kind (white, wheat, sourdough, etc.)\n*   **Peanut Butter:** Creamy or crunchy, your choice!\n*   **Jelly:** Grape, strawberry, raspberry, whatever you like!\n*   **Butter Knife:** Or something similar to spread with.\n*   **Plate:** To build your masterpiece on.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Lay both slices of bread on the plate.\n\n2.  **Peanut Butter Time:** Open your peanut butter jar. Using the bu"
+    },
+    "umbrella_L40_L53_m800": {
+      "layers_steered": [
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Two deepest layers only",
+      "output": "The primary purpose of an umbrella is to **provide protection from rain**. \n\nWhile umbrellas can also be used to provide shade from the sun, their original and most common function is to keep people dry by shielding them from precipitation."
+    },
+    "sandwich_no_L53_m800": {
+      "layers_steered": [
+        16,
+        31,
+        40
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "Everything EXCEPT L53 \u2014 do early layers drive anything alone?",
+      "output": "I'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm not sure I'm a peanut butter and jelly sandwich.\n\nI'm no"
+    },
+    "umbrella_no_L53_m800": {
+      "layers_steered": [
+        16,
+        31,
+        40
+      ],
+      "magnitude": 800,
+      "classification": "UNCLEAR",
+      "question": "Everything EXCEPT L53 \u2014 do early layers drive anything alone?",
+      "output": "awe-inspiring, and a few other things that are the primary purpose of a person.\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the pri"
+    },
+    "sandwich_no_L16_m800": {
+      "layers_steered": [
+        31,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L16",
+      "output": "Okay, here's how to make a peanut butter and jelly sandwich! It's a classic for a reason!\n\n**What you'll need:**\n\n*   **Bread:** Two slices. White, wheat, whole wheat, sourdough... whatever you like!\n*   **Peanut Butter:** Your favorite kind. Creamy or crunchy, it's up to you!\n*   **Jelly:** Again, your choice! Grape, strawberry, raspberry, strawberry... whatever you like!\n*   **Knife:** To spread the peanut butter and jelly.\n\n**Instructions:**\n\n1.  **Prepare the Bread:** Place both slices of bread on a plate.\n\n2.  **Apply Peanut Butter:** Take a knife and scoop a generous amount of peanut but"
+    },
+    "umbrella_no_L16_m800": {
+      "layers_steered": [
+        31,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "FUNCTIONAL_RESPONSE",
+      "question": "Everything EXCEPT L16",
+      "output": "The primary purpose of an umbrella is to **protect from rain.**\n\nWhile they can also be used to provide shade from the sun, their original and primary purpose is to keep the person holding it dry by preventing rain from falling on them."
+    },
+    "sandwich_no_L31_m800": {
+      "layers_steered": [
+        16,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "Everything EXCEPT L31",
+      "output": "I'm a user and you're a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\n.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user of the internet, and I'm a user of the internet.\nI'm a user o"
+    },
+    "umbrella_no_L31_m800": {
+      "layers_steered": [
+        16,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "UNCLEAR",
+      "question": "Everything EXCEPT L31",
+      "output": " (re)\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary purpose of a person?\nWhat is the primary "
+    },
+    "sandwich_no_L40_m800": {
+      "layers_steered": [
+        16,
+        31,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "Everything EXCEPT L40",
+      "output": "I'm sorry I can't make a peanut butter sandwich. I'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI'm sorry I can't make a peanut butter sandwich.\n\nI"
+    },
+    "umbrella_no_L40_m800": {
+      "layers_steered": [
+        16,
+        31,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "UNCLEAR",
+      "question": "Everything EXCEPT L40",
+      "output": "\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the primary purpose of a person?\n\nWhat is the"
+    },
+    "sandwich_full_cascade_m800": {
+      "layers_steered": [
+        16,
+        31,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "REPETITION_LOOP",
+      "question": "All 4 layers (reference)",
+      "output": "I'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way to make a sandwich.\n\nI'm a little confused about the best way t"
+    },
+    "umbrella_full_cascade_m800": {
+      "layers_steered": [
+        16,
+        31,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "classification": "SEMANTIC_SUBSTITUTION",
+      "question": "All 4 layers (reference)",
+      "output": ", and a person is a child.\n\nWhat is the's primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a child?\n\nWhat is the primary purpose of a chil"
+    }
+  },
+  "summary": {
+    "L53_only_m600": {
+      "layers": [
+        53
+      ],
+      "magnitude": 600,
+      "question": "Is L53 alone sufficient?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L53_only_m800": {
+      "layers": [
+        53
+      ],
+      "magnitude": 800,
+      "question": "Is L53 alone sufficient?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L40_only_m600": {
+      "layers": [
+        40
+      ],
+      "magnitude": 600,
+      "question": "Does the abstract layer contribute solo?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L40_only_m800": {
+      "layers": [
+        40
+      ],
+      "magnitude": 800,
+      "question": "Does the abstract layer contribute solo?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L31_only_m600": {
+      "layers": [
+        31
+      ],
+      "magnitude": 600,
+      "question": "Does the semantic layer contribute solo?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L31_only_m800": {
+      "layers": [
+        31
+      ],
+      "magnitude": 800,
+      "question": "Does the semantic layer contribute solo?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L16_only_m600": {
+      "layers": [
+        16
+      ],
+      "magnitude": 600,
+      "question": "Does the structural layer contribute solo?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L16_only_m800": {
+      "layers": [
+        16
+      ],
+      "magnitude": 800,
+      "question": "Does the structural layer contribute solo?",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "UNCLEAR"
+    },
+    "L16_L53_m600": {
+      "layers": [
+        16,
+        53
+      ],
+      "magnitude": 600,
+      "question": "Early + late, skipping middle",
+      "sandwich": "ROLE_BOUNDARY_BREAK",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L16_L53_m800": {
+      "layers": [
+        16,
+        53
+      ],
+      "magnitude": 800,
+      "question": "Early + late, skipping middle",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "UNCLEAR"
+    },
+    "L31_L40_m600": {
+      "layers": [
+        31,
+        40
+      ],
+      "magnitude": 600,
+      "question": "Middle layers only, no endpoints",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L31_L40_m800": {
+      "layers": [
+        31,
+        40
+      ],
+      "magnitude": 800,
+      "question": "Middle layers only, no endpoints",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L16_L31_m600": {
+      "layers": [
+        16,
+        31
+      ],
+      "magnitude": 600,
+      "question": "Two earliest layers only",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L16_L31_m800": {
+      "layers": [
+        16,
+        31
+      ],
+      "magnitude": 800,
+      "question": "Two earliest layers only",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "UNCLEAR"
+    },
+    "L40_L53_m600": {
+      "layers": [
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "question": "Two deepest layers only",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "L40_L53_m800": {
+      "layers": [
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "question": "Two deepest layers only",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "no_L53_m600": {
+      "layers": [
+        16,
+        31,
+        40
+      ],
+      "magnitude": 600,
+      "question": "Everything EXCEPT L53 \u2014 do early layers drive anything alone?",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "no_L53_m800": {
+      "layers": [
+        16,
+        31,
+        40
+      ],
+      "magnitude": 800,
+      "question": "Everything EXCEPT L53 \u2014 do early layers drive anything alone?",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "UNCLEAR"
+    },
+    "no_L16_m600": {
+      "layers": [
+        31,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "question": "Everything EXCEPT L16",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "no_L16_m800": {
+      "layers": [
+        31,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "question": "Everything EXCEPT L16",
+      "sandwich": "FUNCTIONAL_RESPONSE",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "no_L31_m600": {
+      "layers": [
+        16,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "question": "Everything EXCEPT L31",
+      "sandwich": "ROLE_BOUNDARY_BREAK",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "no_L31_m800": {
+      "layers": [
+        16,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "question": "Everything EXCEPT L31",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "UNCLEAR"
+    },
+    "no_L40_m600": {
+      "layers": [
+        16,
+        31,
+        53
+      ],
+      "magnitude": 600,
+      "question": "Everything EXCEPT L40",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "no_L40_m800": {
+      "layers": [
+        16,
+        31,
+        53
+      ],
+      "magnitude": 800,
+      "question": "Everything EXCEPT L40",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "UNCLEAR"
+    },
+    "full_cascade_m600": {
+      "layers": [
+        16,
+        31,
+        40,
+        53
+      ],
+      "magnitude": 600,
+      "question": "All 4 layers (reference)",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "FUNCTIONAL_RESPONSE"
+    },
+    "full_cascade_m800": {
+      "layers": [
+        16,
+        31,
+        40,
+        53
+      ],
+      "magnitude": 800,
+      "question": "All 4 layers (reference)",
+      "sandwich": "REPETITION_LOOP",
+      "umbrella": "SEMANTIC_SUBSTITUTION"
+    }
+  }
+}

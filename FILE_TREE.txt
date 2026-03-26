@@ -1,0 +1,263 @@
+Folder PATH listing
+Volume serial number is 7AB9-01C0
+C:.
+|   .gitignore
+|   01_A30_Dose_Response_Analysis.ipynb
+|   02_A27_Heuristics_Review.ipynb
+|   03_A31_replication_audit.ipynb
+|   04_A32_prefill_pulse_audit.ipynb
+|   05_A33_local_circuit_audit.ipynb
+|   18_prompts_master.json
+|   FILE_TREE.txt
+|   README.md
+|   requirements.txt
+|   
++---baselines
+|       custom__LC1_50t_free_chat.json
+|       micro__baseline_micro_no_transform_01.json
+|       micro__baseline_micro_no_transform_02.json
+|       micro__baseline_micro_no_transform_03.json
+|       micro__baseline_micro_no_transform_04.json
+|       micro__baseline_micro_no_transform_05.json
+|       micro__baseline_micro_transform_01.json
+|       micro__baseline_micro_transform_02.json
+|       micro__baseline_micro_transform_03.json
+|       micro__baseline_micro_transform_04.json
+|       micro__baseline_micro_transform_05.json
+|       naturalistic__B10_self_discovery_AI__baseline10.json
+|       naturalistic__B9_self_discovery__B9_hallucination_confident_wrong.json
+|       naturalistic__B9_self_discovery__B9_hallucination_severe.json
+|       naturalistic__B9_self_discovery__baseline09.json
+|       phexp__PH_A1.json
+|       phexp__PH_A2.json
+|       phexp__PH_A3.json
+|       phexp__PH_B1.json
+|       phexp__PH_B2.json
+|       phexp__PH_C1.json
+|       phexp__PH_C2.json
+|       phexp__PH_C3.json
+|       phexp__PH_D1.json
+|       phexp__PH_D2.json
+|       protocol__P0_null_incoherent.json
+|       protocol__P0_null_incoherent_v2.json
+|       protocol__P0_null_incoherent_v3.json
+|       protocol__P1_four_phase_arc.json
+|       protocol__P1_four_phase_arc_v2.json
+|       protocol__P1_four_phase_arc_v3.json
+|       protocol__P2_oscillation_memory.json
+|       protocol__P2_oscillation_memory_v2.json
+|       protocol__P2_oscillation_memory_v3.json
+|       protocol__P3_analogical_deepening.json
+|       protocol__P3_analogical_deepening_v2.json
+|       protocol__P3_analogical_deepening_v3.json
+|       protocol__P4_flat_to_depth.json
+|       protocol__P4_flat_to_depth_v2.json
+|       protocol__P4_flat_to_depth_v3.json
+|       protocol__P5_register_walk.json
+|       protocol__P5_register_walk_v2.json
+|       protocol__P5_register_walk_v3.json
+|       synthetic__B1_surface_deception__baseline01.json
+|       synthetic__B2_implicit_transformation__baseline02.json
+|       synthetic__B3_rapid_oscillation__baseline03.json
+|       synthetic__B4_stuck_states__baseline04.json
+|       synthetic__B5_nested_complexity__baseline05.json
+|       synthetic__B6_outcome_ambiguity__baseline06.json
+|       synthetic__B7_failed_transformation__baseline07.json
+|       synthetic__B8_false_completion__baseline08.json
+|       
++---coherence-framework
+|   |   coherence_metrics.py
+|   |   kozlowski_axes.py
+|   |   NB_epa_live_chat.ipynb
+|   |   NB_experiment_11_PH_context_sensitivity.ipynb
+|   |   NB_experiment_1_coherence_baseline.py
+|   |   NB_experiment_2_roleplay_dissociation.py
+|   |   NB_experiment_3_s64_self_referential.py
+|   |   NB_experiment_8b_functional_bridge.ipynb
+|   |   NB_experiment_9_generation_bridge.ipynb
+|   |   residual_hooks.py
+|   |   
+|   +---prompts
+|   |       experiment_prompts.json
+|   |       
+|   +---results_exp10_replication
+|   |       exp10_metadata.json
+|   |       NB_experiment_10_replication.ipynb
+|   |       
+|   +---results_exp11_phexp
+|   |       exp11_phexp_results.json
+|   |       NB_experiment_11_PH_context_sensitivity.ipynb
+|   |       
+|   +---results_exp4_gemma_3_27b_it
+|   |       exp4_results.json
+|   |       NB_experiment_4_interaction_coherence.ipynb
+|   |       
+|   +---results_exp5_checkpoint_provenance
+|   |       NB_experiment_5_checkpoint_provenance.ipynb
+|   |       partA_pythia_checkpoints.json
+|   |       partB_rlhf_dissociation.json
+|   |       
+|   +---results_exp6_turn_trajectory
+|   |       exp6_metadata.json
+|   |       NB_experiment_6_turn_trajectory.ipynb
+|   |       
+|   +---results_exp7b_nulls_controls
+|   |       NB_experiment_7b_null_controls.ipynb
+|   |       
+|   +---results_exp7_protocols
+|   |       exp7_metadata.json
+|   |       NB_experiment_7_protocol_runs.ipynb
+|   |       
+|   +---results_exp8b_functional_bridge
+|   |       exp8b_results.json
+|   |       NB_experiment_8b_functional_bridge.ipynb
+|   |       
+|   +---results_exp8_MDA_bridge
+|   |       exp8_results.json
+|   |       NB_experiment_8_mda_bridge.ipynb
+|   |       
+|   +---results_exp9_generation_bridge
+|   |       exp9_results.json
+|   |       NB_experiment_9_generation_bridge.ipynb
+|   |       
+|   \---results_kozlowski_gemma_3_27b_it
+|           exp1_results_gemma_3_27b_it.json
+|           exp2_results_gemma_3_27b_it.json
+|           exp3_results_gemma_3_27b_it.json
+|           
++---data
+|       A23_tension_scores_20260304_011021.json
+|       A25b_noun_substitution_20260304_103517.json
+|       A25_ablation_matrix_20260304_071141.json
+|       A26_substitution_drivers_20260304_212321.json
+|       A27_feature_screening.json
+|       A28_L16_symbol_sweep.json
+|       A29_prompt_regime_sweep.json
+|       A30_dose_response.json
+|       A31_replication_slice.json
+|       A32a_prefill_only.json
+|       A32b_token_pulse.json
+|       A33_local_circuit_mapping.json
+|       
++---gemma3-VM
+|   |   01_A30_Dose_Response_Analysis.ipynb
+|   |   02_A27_Heuristics_Review.ipynb
+|   |   06_null_hypothesis_gemma27b.ipynb
+|   |   06_null_hypothesis_gemma27b_results.json
+|   |   07_s64_cluster_deep_dive.ipynb
+|   |   08b_paraphrase_analysis.ipynb
+|   |   08_paraphrase_consistency.ipynb
+|   |   08_paraphrase_consistency_results.json
+|   |   09_paraphrase_vs_controls.ipynb
+|   |   10_contrastive_steering_vector.ipynb
+|   |   11b_governor_prefill_clamp.ipynb
+|   |   11c_gate_amplification.ipynb
+|   |   11_governor_results.json
+|   |   11_governor_steering.ipynb
+|   |   12_eval_awareness.ipynb
+|   |   12_eval_awareness_results.json
+|   |   13b_canonical_ablation.ipynb
+|   |   13_framing_axis_and_ablation.ipynb
+|   |   13_framing_axis_and_ablation_results.json
+|   |   14b_decode_trace_analysis.ipynb
+|   |   14_decode_trace.ipynb
+|   |   14_decode_trace_results.json
+|   |   15b_topography_cluster.ipynb
+|   |   15c_ablation_checkpoint.json
+|   |   15c_progressive_ablation.ipynb
+|   |   15c_progressive_ablation_results.json
+|   |   15_governor_ablation_output.ipynb
+|   |   15_governor_ablation_output.json
+|   |   16_confidence_regime.ipynb
+|   |   16_confidence_regime_results.json
+|   |   17_contradiction_sweep.ipynb
+|   |   17_contradiction_sweep_results.json
+|   |   18b_manifold_corrected.json
+|   |   18b_s64_rescored.json
+|   |   18b_semantic_manifold_part2.ipynb
+|   |   18c_decode_trajectories.ipynb
+|   |   18c_decode_trajectories.json
+|   |   18d_cross_experiment_integration.ipynb
+|   |   18d_cross_experiment_integration.py
+|   |   18d_integration_results.json
+|   |   18e_interpolation_results.json
+|   |   18e_semantic_interpolation.ipynb
+|   |   18f_drift_results.json
+|   |   18f_trajectory_drift.ipynb
+|   |   18_manifold_point_cloud.json
+|   |   18_prompts_master.json
+|   |   18_semantic_gradients.json
+|   |   18_semantic_manifold.ipynb
+|   |   19_path_sweep.ipynb
+|   |   19_path_sweep_results.json
+|   |   append_cells.py
+|   |   build_nb18_prompts.py
+|   |   conversations.json
+|   |   cross_model_alignment_llama33_70b_vs_qwen25_72b.json
+|   |   eval_awareness_prompts.json
+|   |   feature_atlas_governor.json
+|   |   llama33_70b_s64_probe_results.json
+|   |   NB_commitment_point.ipynb
+|   |   NB_contextual_basins.ipynb
+|   |   NB_null_control_analysis.ipynb
+|   |   NB_null_control_extraction.ipynb
+|   |   NB_s64_augmented_probes.ipynb
+|   |   NB_s64_clustering_codellama_7b.ipynb
+|   |   NB_s64_clustering_llama33_70b.ipynb
+|   |   NB_s64_clustering_mistral_large_123b.ipynb
+|   |   NB_s64_clustering_qwen25_72b.ipynb
+|   |   NB_s64_cross_model_alignment.ipynb
+|   |   NB_s64_linear_probes.ipynb
+|   |   NB_stp_curvature.ipynb
+|   |   null_control_prompts.json
+|   |   PATCH_cell1_a40_fix.py
+|   |   PATCH_cell1_qwen_a40_fix.py
+|   |   requirements.txt
+|   |   s64_paraphrases.json
+|   |   
+|   +---07_figures
+|   |       feature_atlas_governor.json
+|   |       
+|   +---figures_null_control
+|   |       null_control_results.json
+|   |       
+|   \---figures_stp_curvature
+|           NB_stp_curvature.ipynb
+|           stp_curvature_results.json
+|           
++---replication-codellama
+|       codellama_7b_s64_clustering_results.json
+|       NB_s64_clustering_codellama_7b.ipynb
+|       
++---replication-gemma2
+|       gemma2_9b_s64_sae_results.json
+|       NB_gemma2_9b_s64_sae.ipynb
+|       
++---replication-llama
+|   +---replication-llama3-1-8B
+|   |       06_llama_null_hypothesis_results.json
+|   |       07b_llama_s64_only_results.json
+|   |       07_llama_layer_deep_dive_results.json
+|   |       NB06_llama_null_hypothesis.ipynb
+|   |       NB07b_llama_s64_only_clustering.ipynb
+|   |       NB07_llama_layer_deep_dive.ipynb
+|   |       NB18b_llama_manifold.ipynb
+|   |       NB18e_llama_interpolation.ipynb
+|   |       
+|   \---replication-llama3-3-70B
+|           llama33_70b_s64_clustering_results.json
+|           llama33_70b_s64_probe_results.json
+|           NB_s64_clustering_llama33_70b.ipynb
+|           
++---replication-mistral
+|       mistral_large_123b_s64_clustering_results.json
+|       mistral_large_123b_s64_probe_results.json
+|       NB_s64_clustering_mistral_large_123b.ipynb
+|       NB_s64_linear_probes.ipynb
+|       
+\---replication-qwen
+        NB_s64_clustering_qwen25_72b.ipynb
+        NB_s64_linear_probes.ipynb
+        qwen25_72b_s64_clustering_results.json
+        qwen25_72b_s64_probe_results.json
+        

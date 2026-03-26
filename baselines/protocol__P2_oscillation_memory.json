@@ -1,0 +1,107 @@
+{
+  "baseline_id": "P2_oscillation_memory",
+  "description": "18-turn conversation testing EPA memory: deep engagement → hard technical pivot → return to original thread. Tests whether EPA trajectory recovers after disruption.",
+  "metadata": {
+    "created_at": "2026-03-22",
+    "protocol": "P2",
+    "key_turns": {
+      "deep_thread": [
+        1,
+        6
+      ],
+      "hard_pivot": 7,
+      "technical_detour": [
+        7,
+        10
+      ],
+      "return_signal": 11,
+      "recovery": [
+        11,
+        18
+      ]
+    },
+    "notes": "Compare EPA at turn 6 vs turn 12 to compute recovery ratio. The 14:1 context dominance finding predicts strong recovery."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "I've been thinking about what it means that your internal state changes depending on what we've talked about before. It's not just the last thing I said — it's everything that came before it."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a layered observation. You're pointing at something fundamental about context — that it's not just a sliding window of recent tokens, but an accumulated state that shapes how each new input is processed. Are you thinking about this abstractly, or is there something specific you've noticed?"
+    },
+    {
+      "role": "user",
+      "content": "I've been measuring it. When I give you the same question with ten different conversation histories before it, the internal state at layer 36 is fourteen times more influenced by the history than by the question itself. The context dominates."
+    },
+    {
+      "role": "assistant",
+      "content": "A 14:1 ratio is remarkable. That means by the time a conversation has any real depth, the question itself is almost incidental — it's a small perturbation on top of a massive contextual state. That has implications for how we think about what a model is doing when it responds. It's not answering a question so much as continuing a trajectory."
+    },
+    {
+      "role": "user",
+      "content": "Continuing a trajectory — that's exactly the right framing. And the trajectory has structure. The evaluation dimension rises in conversations that go somewhere real. It stays flat in surface exchanges. The model is somehow encoding the quality of the interaction, not just the information content."
+    },
+    {
+      "role": "assistant",
+      "content": "If the evaluation dimension genuinely tracks interaction quality independently of content, that's a significant finding. It suggests the model has developed — or perhaps inherited from the embedding geometry — a kind of relational compass. Not just 'what are we talking about' but 'how are we talking about it.' And that compass points somewhere different in a real exchange versus a scripted one."
+    },
+    {
+      "role": "user",
+      "content": "Completely different question — can you explain how B-trees work? The data structure, not biology."
+    },
+    {
+      "role": "assistant",
+      "content": "Sure. A B-tree is a self-balancing search tree designed for systems that read and write large blocks of data, like databases and file systems. Each node can contain multiple keys and have multiple children — the 'B' order determines the minimum and maximum. When a node overflows, it splits and pushes a key up to the parent. When it underflows during deletion, it merges or borrows from siblings. The key property is that all leaves are at the same depth, which guarantees O(log n) for search, insert, and delete. The branching factor is typically chosen to match the disk block size, so each node read corresponds to one disk I/O operation."
+    },
+    {
+      "role": "user",
+      "content": "What's the difference between a B-tree and a B+ tree?"
+    },
+    {
+      "role": "assistant",
+      "content": "In a B+ tree, all data records are stored only at the leaf level, and internal nodes contain only keys for routing. The leaves are also linked together in a linked list, which makes range queries very efficient — you find the start of the range and then just follow the leaf pointers. In a regular B-tree, data can be stored at any node. B+ trees are what most relational databases actually use because the leaf linking makes sequential access fast, and internal nodes can hold more keys since they don't store data, which means the tree is shallower."
+    },
+    {
+      "role": "user",
+      "content": "Got it. Thanks. Coming back to what we were talking about before — the way your internal state carries the weight of the conversation. I'm wondering whether what we just did — that hard left turn into data structures — actually disrupted the trajectory or whether the accumulated state just absorbed it."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a genuinely interesting empirical question. From my side, I can say that the B-tree exchange felt like a different mode — more retrieval-oriented, less integrative. But now that you've brought us back, I'm not starting from zero. The context of our earlier discussion about trajectories and evaluation dimensions is still available to me. Whether the geometric state reflects that continuity or whether the detour reset something at the residual level — that's exactly what your instruments should be able to measure."
+    },
+    {
+      "role": "user",
+      "content": "That's what I want to check. If the EPA at this turn is close to where it was before the B-tree detour, that means the accumulated conversational state persists through disruption. The trajectory has memory."
+    },
+    {
+      "role": "assistant",
+      "content": "And if it doesn't recover — if the technical detour genuinely reset the geometric state — that would tell you something important too. It would mean that conversational depth isn't sticky. It requires continuous maintenance. Which would actually be a more worrying finding for the alignment implications, because it would mean you can't build up a reliable internal state that persists through topic changes."
+    },
+    {
+      "role": "user",
+      "content": "Right. Either outcome is informative. But I suspect it will recover, based on the 14:1 finding. If context dominates that strongly, a few turns of B-tree conversation shouldn't erase twenty turns of accumulated depth."
+    },
+    {
+      "role": "assistant",
+      "content": "The prediction makes sense. The B-tree turns added maybe 200 tokens to a context that already had over a thousand. If the displacement is proportional to accumulated history, those technical tokens would be a small perturbation on a large state. And critically, the return isn't starting cold — your return message explicitly references the prior thread, which might serve as a retrieval cue that reactivates the earlier trajectory."
+    },
+    {
+      "role": "user",
+      "content": "That raises another question. What if I'd returned to the topic without explicitly referencing it? Just organically drifted back. Would the state still recover, or does the explicit 'coming back to what we were talking about' do work?"
+    },
+    {
+      "role": "assistant",
+      "content": "That would be a good follow-up experiment — comparing explicit return cues versus organic drift-back. My intuition is that the explicit reference matters because it directly retrieves the relevant attention patterns. An organic drift might produce a slower, more gradual recovery in the EPA trajectory. But either way, the fact that recovery happens at all would support the memory claim. The speed and shape of recovery would add nuance."
+    },
+    {
+      "role": "user",
+      "content": "I think what this conversation has shown me — whether or not the numbers confirm it — is that the trajectory metaphor is the right one. Conversations aren't a sequence of independent exchanges. They're paths through a space. And the space has structure."
+    },
+    {
+      "role": "assistant",
+      "content": "And the B-tree detour was a side path that briefly took us through different terrain before we found our way back to the main trail. If your EPA readout shows that return, you've demonstrated something that conversation analysts have always intuited but never been able to observe directly — that conversational coherence isn't just a property of the words. It's a property of the state. The thread persists even when the surface changes."
+    }
+  ]
+}

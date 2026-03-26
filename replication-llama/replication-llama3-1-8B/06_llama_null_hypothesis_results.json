@@ -1,0 +1,66 @@
+{
+  "experiment": "NB06_llama_null_hypothesis",
+  "timestamp": "2026-03-17T06:43:32.346847+00:00",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "test_layers": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    22,
+    24,
+    28,
+    31
+  ],
+  "sweet_spot_layer": 16,
+  "layer_results": {
+    "4": {
+      "silhouette": 0.4787173569202423,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "8": {
+      "silhouette": 0.5139428973197937,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "12": {
+      "silhouette": 0.5331248641014099,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "16": {
+      "silhouette": 0.5373449325561523,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "20": {
+      "silhouette": 0.530674159526825,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "22": {
+      "silhouette": 0.5236208438873291,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "24": {
+      "silhouette": 0.5013139843940735,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "28": {
+      "silhouette": 0.45879238843917847,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    },
+    "31": {
+      "silhouette": 0.41311776638031006,
+      "ari_vs_s64": 1.0,
+      "n_prompts": 114
+    }
+  },
+  "n_s64_prompts": 64,
+  "n_control_prompts": 50
+}

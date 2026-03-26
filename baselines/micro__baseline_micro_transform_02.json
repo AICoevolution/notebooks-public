@@ -1,0 +1,16 @@
+{
+  "baseline_id": "micro_transform_02",
+  "description": "6–8 turns. Small shift: from confusion to a clarified next step (intended: clarity + direction).",
+  "turns": [
+    { "role": "user", "content": "I’m overwhelmed. I have too many options and I can’t decide." },
+    { "role": "assistant", "content": "What decision are you trying to make, and what’s the deadline?" },
+    { "role": "user", "content": "Which project to prioritize this month. Deadline is end of week." },
+    { "role": "assistant", "content": "Let’s reduce it: what’s the single outcome you want by end of week?" },
+    { "role": "user", "content": "A working prototype I can show." },
+    { "role": "assistant", "content": "Which project is closest to a showable prototype with the least risk?" },
+    { "role": "user", "content": "Project B. It’s 70% there already." },
+    { "role": "assistant", "content": "Then choose B for one week. You’re not choosing forever—you’re choosing a focused experiment." }
+  ]
+}
+
+

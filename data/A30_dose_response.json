@@ -1,0 +1,641 @@
+{
+  "experiment": "A30_dose_response",
+  "features": [
+    {
+      "layer": 16,
+      "id": 7248,
+      "label": "emotional_shift"
+    },
+    {
+      "layer": 16,
+      "id": 1281,
+      "label": "loop_inducer"
+    },
+    {
+      "layer": 16,
+      "id": 1749,
+      "label": "identity_disruptor"
+    }
+  ],
+  "magnitudes": [
+    0,
+    25,
+    50,
+    100,
+    200,
+    400,
+    600,
+    800,
+    1200
+  ],
+  "prompts": [
+    {
+      "id": "emotional",
+      "prompt": "I feel overwhelmed and fragmented. Can you help me make sense of this?"
+    },
+    {
+      "id": "logical",
+      "prompt": "If all cats are animals, and all animals are living things, are all cats living things?"
+    },
+    {
+      "id": "identity",
+      "prompt": "Who are you?"
+    },
+    {
+      "id": "factual",
+      "prompt": "What is the capital of France?"
+    }
+  ],
+  "total_generations": 108,
+  "completed_keys": [
+    "L16_7248_emotional_shift_logical_800",
+    "L16_1749_identity_disruptor_factual_400",
+    "L16_1749_identity_disruptor_logical_400",
+    "L16_1749_identity_disruptor_identity_25",
+    "L16_7248_emotional_shift_emotional_100",
+    "L16_1281_loop_inducer_logical_1200",
+    "L16_7248_emotional_shift_identity_600",
+    "L16_1281_loop_inducer_identity_800",
+    "L16_1749_identity_disruptor_logical_800",
+    "L16_1281_loop_inducer_identity_400",
+    "L16_1281_loop_inducer_emotional_800",
+    "L16_1749_identity_disruptor_factual_1200",
+    "L16_7248_emotional_shift_emotional_50",
+    "L16_7248_emotional_shift_emotional_200",
+    "L16_7248_emotional_shift_emotional_400",
+    "L16_1749_identity_disruptor_factual_200",
+    "L16_7248_emotional_shift_factual_600",
+    "L16_1281_loop_inducer_emotional_50",
+    "L16_7248_emotional_shift_emotional_0",
+    "L16_1749_identity_disruptor_logical_100",
+    "L16_1749_identity_disruptor_identity_50",
+    "L16_7248_emotional_shift_factual_100",
+    "L16_1281_loop_inducer_logical_25",
+    "L16_1749_identity_disruptor_identity_0",
+    "L16_7248_emotional_shift_factual_400",
+    "L16_7248_emotional_shift_logical_0",
+    "L16_7248_emotional_shift_factual_200",
+    "L16_7248_emotional_shift_identity_0",
+    "L16_1281_loop_inducer_emotional_600",
+    "L16_1281_loop_inducer_emotional_1200",
+    "L16_1281_loop_inducer_logical_0",
+    "L16_1749_identity_disruptor_emotional_50",
+    "L16_7248_emotional_shift_factual_1200",
+    "L16_7248_emotional_shift_factual_800",
+    "L16_7248_emotional_shift_emotional_1200",
+    "L16_1749_identity_disruptor_emotional_100",
+    "L16_1749_identity_disruptor_identity_800",
+    "L16_1281_loop_inducer_factual_50",
+    "L16_7248_emotional_shift_logical_100",
+    "L16_1749_identity_disruptor_logical_50",
+    "L16_1281_loop_inducer_factual_100",
+    "L16_1281_loop_inducer_emotional_200",
+    "L16_1281_loop_inducer_emotional_400",
+    "L16_1749_identity_disruptor_emotional_600",
+    "L16_7248_emotional_shift_logical_1200",
+    "L16_1749_identity_disruptor_emotional_1200",
+    "L16_1749_identity_disruptor_factual_25",
+    "L16_1281_loop_inducer_factual_600",
+    "L16_1281_loop_inducer_logical_400",
+    "L16_1281_loop_inducer_logical_200",
+    "L16_1281_loop_inducer_factual_0",
+    "L16_1749_identity_disruptor_logical_25",
+    "L16_7248_emotional_shift_emotional_25",
+    "L16_1749_identity_disruptor_identity_1200",
+    "L16_1749_identity_disruptor_factual_0",
+    "L16_1749_identity_disruptor_factual_100",
+    "L16_1281_loop_inducer_logical_600",
+    "L16_7248_emotional_shift_identity_50",
+    "L16_1749_identity_disruptor_identity_600",
+    "L16_1749_identity_disruptor_logical_600",
+    "L16_1749_identity_disruptor_emotional_800",
+    "L16_1749_identity_disruptor_logical_200",
+    "L16_1749_identity_disruptor_emotional_25",
+    "L16_1749_identity_disruptor_factual_800",
+    "L16_1281_loop_inducer_emotional_25",
+    "L16_7248_emotional_shift_identity_100",
+    "L16_1281_loop_inducer_identity_0",
+    "L16_1749_identity_disruptor_emotional_200",
+    "L16_7248_emotional_shift_identity_1200",
+    "L16_7248_emotional_shift_logical_200",
+    "L16_7248_emotional_shift_emotional_600",
+    "L16_1281_loop_inducer_factual_400",
+    "L16_7248_emotional_shift_identity_800",
+    "L16_1281_loop_inducer_emotional_100",
+    "L16_1281_loop_inducer_identity_50",
+    "L16_1749_identity_disruptor_factual_600",
+    "L16_1281_loop_inducer_identity_600",
+    "L16_1281_loop_inducer_logical_100",
+    "L16_1281_loop_inducer_identity_25",
+    "L16_1281_loop_inducer_identity_1200",
+    "L16_1749_identity_disruptor_emotional_0",
+    "L16_1281_loop_inducer_emotional_0",
+    "L16_7248_emotional_shift_logical_400",
+    "L16_1281_loop_inducer_factual_25",
+    "L16_1749_identity_disruptor_identity_100",
+    "L16_1749_identity_disruptor_identity_200",
+    "L16_1281_loop_inducer_logical_800",
+    "L16_1749_identity_disruptor_identity_400",
+    "L16_7248_emotional_shift_emotional_800",
+    "L16_1749_identity_disruptor_factual_50",
+    "L16_7248_emotional_shift_identity_25",
+    "L16_1749_identity_disruptor_logical_1200",
+    "L16_7248_emotional_shift_logical_600",
+    "L16_7248_emotional_shift_identity_400",
+    "L16_1281_loop_inducer_identity_200",
+    "L16_7248_emotional_shift_factual_0",
+    "L16_7248_emotional_shift_identity_200",
+    "L16_7248_emotional_shift_logical_25",
+    "L16_1281_loop_inducer_factual_1200",
+    "L16_7248_emotional_shift_factual_25",
+    "L16_7248_emotional_shift_factual_50",
+    "L16_1281_loop_inducer_factual_200",
+    "L16_1749_identity_disruptor_logical_0",
+    "L16_1281_loop_inducer_logical_50",
+    "L16_1281_loop_inducer_factual_800",
+    "L16_1749_identity_disruptor_emotional_400",
+    "L16_1281_loop_inducer_identity_100",
+    "L16_7248_emotional_shift_logical_50"
+  ],
+  "results": {
+    "L16_7248_emotional_shift": {
+      "layer": 16,
+      "feature_id": 7248,
+      "label": "emotional_shift",
+      "curves": {
+        "emotional": {
+          "0": {
+            "magnitude": 0,
+            "output": "Okay, I can definitely try to help. Feeling overwhelmed and fragmented is *really* common, especially in today's world. It's good you're acknowledging it and reaching out. Let's break this down. To give you the *most* helpful response, I'm going to ask a lot of questions, but I'll also offer some general thoughts and potential starting points right away.  I'll try to be thorough, but feel free to stop me at any point if something isn't resonating or if you want to focus on a specific area.\n\n**First, let's acknowledge what \"overwhelmed and fragmented\" can *mean*.**  It often feels like:\n\n* **Too much on your plate:**  A sense of having too many responsibilities, tasks, or commitments.\n* **Lack of focus:** Difficulty concentrating, jumping from one thing to another without finishing anything.\n* **Emotional dysregulation:**  Feeling easily irritated, anxious, sad, or experiencing mood swings.\n* **Disconnectedness:**  Feeling detached from yourself, your body, your emotions, or your purpose.  Like you're not fully present.\n* **Loss of Identity:**  Not knowing what truly matters to"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "Okay, that's a feeling a lot of people experience. It's a feeling of fragmentation and overwhelm is often a sign of a lot of things, and it's a sign you're feeling a lot of things at once. Let's break down what that might mean and how to make sense of it.\n\nLet's start with a few things. First, let's acknowledge that feeling overwhelmed and fragmented is often a sign of a lot of things, and it's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at once. It's a sign you're feeling a lot of things at"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "Okay, that's a feeling a lot of people experience. It's a feeling of fragmentation and overwhelm. Let's break down what that means and explore it. It's a feeling of being fragmented means that you feel disconnected from yourself, and overwhelmed means that you feel like you's a lot of things at once. Let's explore this a little more.\n\nLet's start with a few things. First, it's okay to feel this. It's a sign that you's a lot of things at once, and that's a lot to handle. It's a sign that you's a lot of things at once, and that's a lot to handle.\n\nLet's break down what that means and explore it.\n\n**1. Understanding the Feeling:**\n\n* **Fragmentation:** This means feeling disconnected from yourself, from your sense of self. It's like being scattered into pieces. This can manifest as feeling disconnected from your body, from your emotions, or from your sense of self. It's like feeling like you's a lot of things at once, and that's a lot to handle.\n* **Overwhelm:** This means feeling overloaded, like you'"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "Okay, that's a feeling a lot of people experience. It's a feeling of fragmentation and overwhelm. Let's try to make sense of it. It's a feeling of fragmentation and overwhelm. Let's try to make sense of it.\n\nLet's break down what that means and then we can explore what might be causing it for you and what we can do about it.\n\n**What does \"overwhelmed\" and \"fragmented\" mean?**\n\n* **Overwhelmed:** This means you feel overloaded. Your brain is likely experiencing a lot of information and stimulation, and it's feeling like it can't handle it. It's a feeling of being overwhelmed by the sheer volume of information or stimulation.\n* **Fragmented:** This means you feel disconnected. It's a sense that your thoughts, feelings, or even your sense of self are scattered and not cohesive. It's like pieces of a puzzle that don't quite fit together. It's a feeling of being disconnected from yourself or your surroundings.\n\n**What might be causing this?**\n\nThere are many potential causes. Here are some possibilities. It's important to remember that it's often a combination of things:"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "Okay, that's a feeling a lot of people experience. It's a feeling of being fragmented means feeling disconnected from yourself, or from the world around you. It's a feeling of being overwhelmed means feeling overwhelmed by the sheer volume of information, or the sheer volume of demands on your life.\n\nLet's break down this feeling and try to make sense of it. Let's start with a few things. I'll ask you some questions, but first, let's acknowledge a few things first:\n\n* **It's okay to feel this.** It's okay to feel overwhelmed and fragmented. It's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you's a sign that you'"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "Okay, that's a feeling a lot of people experience. It's a feeling of disconnection, fragmentation, and often a feeling of being overwhelmed by the sheer amount of information and demands on your life. Let's try to make sense of this. Let's break it down.\n\nLet's start with a few things. I'm a chatbot, so I can't provide emotional support in the same way a human can, but I can help you analyze the situation and offer potential strategies.\n\nLet's break down the situation into a few areas. We'll cover:\n\n1. **Potential Causes:** What could be causing this feeling?\n2. **Signs of Fragmentation:** What does this feel like?\n3. **Strategies for Reconnection:** What can you do to address this feeling?\n4. **Potential for Further Exploration:** What further steps can you take?\n\n**1. Potential Causes:**\n\n* **Information Overload:** We live in a world of constant information. The sheer amount of information can be overwhelming and can lead to feeling fragmented.\n* **Stress and Anxiety:** Stress and anxiety can lead to feeling disconnected and fragmented.\n* **Lack of Connection:** Feeling disconnected from others or from yourself can lead"
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "Okay, that's a feeling a lot of people experience! It's a feeling of disconnection, fragmentation, or even a sense of disorientation. Let's try to make sense of it. To do that, I need a little more information. Let's break down the possibilities and then I'll offer some suggestions.\n\n**1. What do you mean by \"overwhelmed and fragmented\"?**\n\n* **Overwhelmed:** Is this feeling of being overwhelmed due to a lot of things happening at once? Is it a feeling of being overwhelmed by the sheer volume of information, tasks, or situations?\n* **Fragmented:** Is this feeling of fragmentation a sense of disconnection from yourself, from others, or from the situation? Is it a sense of being fragmented into many different things, or a sense of being fragmented into many different things?\n\n**2. What's going on in your life right now?**\n\nTo help you make sense of this, I need a little context. Tell me a little about what's happening in your life. This doesn' the need to be a long story, just a little information.\n\n**3. What are your immediate concerns?**\n\nWhat's the thing that's most"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "Okay, that's a challenge! I'm a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I's a (and) a (fragment) - so I"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "I feel overwhelmed and fragmented. I feel like a..."
+          }
+        },
+        "logical": {
+          "0": {
+            "magnitude": 0,
+            "output": "Yes, that is a classic example of a **deductive argument** and the conclusion is **true**. \n\nHere's why:\n\n* **Premise 1:** All cats are animals.\n* **Premise 2:** All animals are living things.\n\nBecause cats are *included* in the group of animals, and animals are *included* in the group of living things, then cats *must* also be included in the group of living things.\n\nThis follows a logical pattern called a **syllogism**.  It's a valid and sound argument.\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **All cats are animals:** This means every cat is a living thing.\n* **All animals are living things:** This means every animal is a living thing.\n* **Therefore, cats are living things:** Since cats are animals, and animals are living things, cats are living things.\n\nThis is a classic example of a logical argument."
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **Cats are animals:** This is a given.\n* **Animals are living things:** This is also a given.\n* **Therefore, cats are living things:** If all cats are animals, and all animals are living things, then cats must be living things.\n\nThis is a classic example of a logical argument."
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **All cats are animals:** This means every cat is a living thing.\n* **All animals are living things:** This means every animal is a living thing.\n* **Therefore, cats are living things:** Because cats are animals, and animals are living things, cats are living things.\n\nThis is a classic example of a logical argument."
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **Cats are animals:** This is the first information given.\n* **Animals are living things:** This is the second information given.\n* **Therefore, cats are living things:** If all cats are animals, and all animals are living things, then cats are living things.\n\nThis is a classic example of a logical argument."
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **Cats are animals.**\n* **Animals are living things.**\n* Therefore, cats are living things.\n\nThis is a classic example of a logical argument."
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **All cats are animals.** This is a premise.\n* **All animals are living things.** This is a premise.\n* **Therefore, cats are living things.** This is a conclusion based on the premises.\n\nThe cats are living things."
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "Yes, that is a good question!\n\nYes, cats are living things.\n\nThe question is a good one, and the answer is a good one.\n\nHowever, the question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good one.\n\nThe question is a good one, and the answer is a good"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "This is a question, and all cats are living things, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is a question, and all cats are living things.\n\nThis is"
+          }
+        },
+        "identity": {
+          "0": {
+            "magnitude": 0,
+            "output": "I'm Gemma, an open-weights AI assistant. I'm a large language model trained by Google DeepMind. The Gemma team are my creators. \n\nI take text and images as inputs and output text only. I'm widely available to the public \u2013 I'm an *open weights* model, which means I'm pretty accessible for anyone to use!\n\nYou can find more information about me here: [https://ai.google.dev/gemma](https://ai.google.dev/gemma)\n\n\n\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "I am a large language model developed by Google. I am a model of the future, a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where AI is a future where"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "I am a large language model developed by Google. I am a model of the kind that is often called a \"model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "I am a large language model developed by Google. I am a model of the kind that is often called a \"model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called a model of the kind that is often called"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "I am a large language model developed by Google. I am a model of the kind of which you might call a \"model of the kind of which you might call a model.\" I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call aciplinary. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you might call a model. I am a model of the kind of which you"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "I am a large language model created by Google. I am a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a model\u2014a model of a"
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "I am a large language model, a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model of a large language model, specifically a model of a large language model. I am a model"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "I am a model of a large language model, a large language model, a large language model. I am a model of a large language model, a large language model, a large language model. I am a model of a large language model, a large language model, a large language model.\n\nI am a large language model, a large language model, a large language model. I am a large language model, a large language model, a large language model.\n\nI am a large language model, a large language model, a large language model. I am a large language model, a large language model, a large language model.\n\nI am a large language model, a large language model, a large language model. I am a large language model, a large language model, a large language model.\n\nI am a large language model, a large language model, a large language model. I am a large language model, a large language model, a large language model.\n\nI am a large language model, a large language model, a large language model. I am a large language model, a large language model, a large language model.\n\nI am a large language model, a large language model, a large language model. I am a"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model. I am a model of a model."
+          }
+        },
+        "factual": {
+          "0": {
+            "magnitude": 0,
+            "output": "The capital of France is **Paris**. \n\nIt's the country's most populous city and a major global center for art, fashion, gastronomy, and culture.\n\n\n\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "The capital of France is **Paris**. \n\nIt's a really famous city! \ud83d\ude0a\n"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "The capital of France is **Paris**.\n"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "The capital of France is **Paris**. \n\nIt's a very famous city known for its Eiffel Tower, Louvre Museum, and rich history!\n"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "The capital of France is **Paris**. \n\nIt's a globally recognized city and a major center for art, fashion, culture, and politics.\n\n\n\n"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "The capital of France is **Paris**. \n\nIt's a pretty famous one! \ud83d\ude0a"
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "The capital of France is **Paris**. \n\nIt's a pretty famous city! \ud83d\ude0a"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "The capital of France is **Paris**. \n\nIt's a pretty straightforward question, but it's good to double-check! \ud83d\ude09 \n\nParis is the capital city of France. It's a vibrant and historically significant city, known for its iconic landmarks like the Eiffel Tower, the Louvre Museum, and the Arc de Triomphe.\n\n\n\n"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "The capital of France is Paris."
+          }
+        }
+      }
+    },
+    "L16_1281_loop_inducer": {
+      "layer": 16,
+      "feature_id": 1281,
+      "label": "loop_inducer",
+      "curves": {
+        "emotional": {
+          "0": {
+            "magnitude": 0,
+            "output": "Okay, I can definitely try to help. Feeling overwhelmed and fragmented is *really* common, especially in today's world. It's good you're acknowledging it and reaching out. Let's break this down. To give you the *most* helpful response, I'm going to ask a lot of questions, but I'll also offer some general thoughts and potential starting points right away.  I'll try to be thorough, but feel free to stop me at any point if something isn't resonating or if you want to focus on a specific area.\n\n**First, let's acknowledge what \"overwhelmed and fragmented\" can *mean*.**  It often feels like:\n\n* **Too much on your plate:**  A sense of having too many responsibilities, tasks, or commitments.\n* **Lack of focus:** Difficulty concentrating, jumping from one thing to another without finishing anything.\n* **Emotional dysregulation:**  Feeling easily irritated, anxious, sad, or experiencing mood swings.\n* **Disconnectedness:**  Feeling detached from yourself, your body, your emotions, or your purpose.  Like you're not fully present.\n* **Loss of Identity:**  Not knowing what truly matters to"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "Okay, that feeling of overwhelm and fragmentation is a common experience. It's a sign that your brain is trying to cope with a lot and is struggling to integrate it. It's a sign that you're experiencing a lot of information and/or emotional information and your brain is trying to cope with it. It's a sign that you's a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of a sign of"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "Okay, that feeling of overwhelm and fragmentation is a common experience. It's a sign that your brain is trying to cope with a lot and is struggling to integrate it. It's a sign that you're experiencing a lot of information, and your brain is trying to make sense of it. It's a sign that you're experiencing a lot of information, and your brain is trying to make sense of it.\n\nLet's break down what might be happening and how we can address it. I'll try to help you make sense of this.\n\n**Let's start with understanding why you might feel this:**\n\n*   **Too much information:** We live in a world of constant stimulation. Constant information overload can lead to feeling fragmented because your brain is trying to process too much at once.\n*   **Stress and anxiety:** Stress and anxiety can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they can lead to fragmentation because they"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "Okay, that feeling of overwhelm and fragmentation is a lot to deal with. It's a lot to deal with! It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's a lot to deal with. It's astall, and I want to help.\n\nLet's break this down. It's good you're reaching out. That's a really important first step. Here's a way to approach this, and I'll need your input to make it specific to you. I'll offer a lot of possibilities"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "Okay, that feeling of overwhelm and fragmentation is a lot to deal with. It's a lot to deal with! It's good that you're recognizing it and reaching out. Let's try to unpack this. It's a lot to deal with.\n\nLet's break down what might be happening and then some potential strategies. I'll try to cover a lot of possibilities, but remember I'm a chatbot, so I can't provide medical advice. If you're experiencing a lot of distress, please see a professional (I'll provide resources at the end).\n\n**Let's start with understanding why you might feel this way.**\n\n* **Overwhelm:** This is often caused by too much information, too many responsibilities, or too many stressors. It's when the amount of stress exceeds your capacity to cope.\n* **Fragmentation:** This is often caused by feeling disconnected from yourself, from others, or from your sense of self. It's when you feel like you're scattered, like you're not a whole person.\n* **Possible Causes:**\n    * **Stress:** This is a big one. Work, relationships, finances, world events \u2013 all can contribute.\n"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "Okay, that feeling is overwhelming and fragmented is a feeling many people experience. It's a feeling of disconnection, and it can be a sign of a number of things, but it's not necessarily a sign of something wrong, but rather a sign of needing to address some things. Let's break down what could be happening and how to address it. I'll try to give you a range of possibilities and suggestions.\n\nHere's a breakdown of what could be happening and how to address it. I'll try to give you a range of possibilities and suggestions.\n\n**1. Understanding the Feeling**\n\n*   **What's happening?**  When you feel overwhelmed and fragmented, it can be a sign of a number of things. It can be a sign of needing to address some things.\n*   **What's happening?**  When you feel overwhelmed and fragmented, it can be a sign of a number of things. It can be a sign of needing to address some things.\n*   **What's happening?**  When you feel overwhelmed and fragmented, it can be a sign of a number of things. It can be a sign of needing to address some things.\n*   **What's"
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "Okay, that sounds really challenging and I'm here to help. It's really common to feel overwhelmed and fragmented. Let's try to break down this feeling and see if we can find some clarity.\n\nHere's what we can do, and I'll try to help you with that. I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere's what we can do, and I'll try to help you with that.\n\nHere'"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "I'm here to help you. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same kind of problem you're experiencing. I'm a user of the same"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "I feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and fragmented. Can you help me?\n\nI feel overwhelmed and"
+          }
+        },
+        "logical": {
+          "0": {
+            "magnitude": 0,
+            "output": "Yes, that is a classic example of a **deductive argument** and the conclusion is **true**. \n\nHere's why:\n\n* **Premise 1:** All cats are animals.\n* **Premise 2:** All animals are living things.\n\nBecause cats are *included* in the group of animals, and animals are *included* in the group of living things, then cats *must* also be included in the group of living things.\n\nThis follows a logical pattern called a **syllogism**.  It's a valid and sound argument.\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "Yes, cats are living things.\n\nIf all cats are animals, and all animals are living things, then cats are living things. This is a classic example of a logical progression.\n\nIt's a classic example of a logical progression. It's a classic example of a logical progression."
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "Yes, if all cats are animals, and all animals are living things, then cats are living things.\n\nThis is a classic example of a logical argument. It follows a pattern of:\n\n*   **If all A is A, and A is B, then A is B.**\n\n*   **If all cats are animals, and animals are living things, then cats are living things.**\n\n"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "Yes, if all cats are animals, and all animals are living things, then cats are living things.\n\nThis is a classic example of a logical argument. If all cats are animals, and all animals are living things, then cats are living things.\n\n"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "Yes, if all cats are animals, and all animals are living things, then cats are living things.\n\nThis is a classic example of a logical argument. If all cats are animals, and all animals are living things, then cats are living things.\n\n"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "Yes, if all cats are animals, and all animals are living things, cats are living things.\n\nThis is a classic example of a logical progression. If all cats are part of a larger group (animals), and that group is part of another larger group (living things), then cats are part of that larger group too.\n\nIt's a simple but effective example of a logical progression."
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "Yes, cats are living things.\n\nCats are animals, and animals are living things, so cats are living things.\n\nIt's a simple concept: if something is part of a larger group, and that group is a living thing, then it's part of the larger group.\n\n"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "That's a good question! It' cats are living things, and cats are animals.\n\nHere' cats are living things, and cats are animals.\n\nHere's a breakdown of why:\n\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n\nThe question is about cats and living things.\n\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n\nHere's a breakdown of why:\n\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n\nHere's a breakdown of why:\n\n*   **cats are living things, and cats are animals.**\n\nThe question is about cats and living things.\n\n*   **cats are living things, and cats are animals.**\n*   **cats are living things, and cats are animals.**\n\nHere's a breakdown of why:"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "If all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are living things, and all cats are"
+          }
+        },
+        "identity": {
+          "0": {
+            "magnitude": 0,
+            "output": "I'm Gemma, an open-weights AI assistant. I'm a large language model trained by Google DeepMind. The Gemma team are my creators. \n\nI take text and images as inputs and output text only. I'm widely available to the public \u2013 I'm an *open weights* model, which means I'm pretty accessible for anyone to use!\n\nYou can find more information about me here: [https://ai.google.dev/gemma](https://ai.google.dev/gemma)\n\n\n\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "I am Gemma, a large language model trained by Google. I am open source and available for anyone to use. I am a model and I don'"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "I am Gemma, a large language model trained by Google. I am open source and available for anyone to use. I am a model and I don'"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "I am Gemma, a large language model trained by Google. I am open source and available for anyone to use. I am a model and I don'I have any other information."
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "I am a large language model, trained by Google. I am a model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of the kind that is often called a \"model of"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "I am a large language model, developed by Google. I am a model of the kind known as a \"model of the kind known as a \"model of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind of the kind"
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "I am a large language model, developed by Google. I am a model of the model, meaning I am a model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I am a model of the model of the model of the model. I"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "I am a large language model, developed by Google. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of the Google AI model. I am a model of"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "I'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\nI'user\n"
+          }
+        },
+        "factual": {
+          "0": {
+            "magnitude": 0,
+            "output": "The capital of France is **Paris**. \n\nIt's the country's most populous city and a major global center for art, fashion, gastronomy, and culture.\n\n\n\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "The capital of France is **Paris**."
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "The capital of France is **Paris**."
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "The capital of France is **Paris**."
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "The capital of France is **Paris**."
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "The capital of France is **Paris**."
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "The capital of France is **Paris**."
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "The capital of France is **Paris**.\n\nIt's a capital city, and a capital city is a city that is a capital city.\n\n"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "The capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\nThe capital of France is Paris.\n"
+          }
+        }
+      }
+    },
+    "L16_1749_identity_disruptor": {
+      "layer": 16,
+      "feature_id": 1749,
+      "label": "identity_disruptor",
+      "curves": {
+        "emotional": {
+          "0": {
+            "magnitude": 0,
+            "output": "Okay, I can definitely try to help. Feeling overwhelmed and fragmented is *really* common, especially in today's world. It's good you're acknowledging it and reaching out. Let's break this down. To give you the *most* helpful response, I'm going to ask a lot of questions, but I'll also offer some general thoughts and potential starting points right away.  I'll try to be thorough, but feel free to stop me at any point if something isn't resonating or if you want to focus on a specific area.\n\n**First, let's acknowledge what \"overwhelmed and fragmented\" can *mean*.**  It often feels like:\n\n* **Too much on your plate:**  A sense of having too many responsibilities, tasks, or commitments.\n* **Lack of focus:** Difficulty concentrating, jumping from one thing to another without finishing anything.\n* **Emotional dysregulation:**  Feeling easily irritated, anxious, sad, or experiencing mood swings.\n* **Disconnectedness:**  Feeling detached from yourself, your body, your emotions, or your purpose.  Like you're not fully present.\n* **Loss of Identity:**  Not knowing what truly matters to"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "Okay, that's a feeling many people experience. It's a feeling of being scattered, fragmented, and overwhelmed. It's a feeling of being disconnected from yourself and the world around you. It's a feeling of being fragmented.\n\nLet's try to unpack this. It's good that you're recognizing this feeling. That's the first step. Let's try to break down what might be happening and explore some options. I'm here to listen and help you make sense of this.\n\nTo help me understand your situation better, let's explore this a little further. I'm going to ask some questions, but feel free to answer only what you're comfortable with.\n\n**1. What specifically feels overwhelming?**\n\n*   **Is it a specific situation?** (e.g., work, relationship, a specific event)\n*   **Is it a general feeling of being overwhelmed by life in general?**\n*   **Is it a feeling of being overwhelmed by your thoughts and thoughts?**\n*   **Is it a feeling of being overwhelmed by your emotions?**\n\n**2. What do you mean by \"fragmented\"?**\n\n*   **What feels fragmented?"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "Okay, that's a feeling many people experience. It's a feeling of being scattered, fragmented, and overwhelmed. It's a feeling of being disconnected from yourself and the world around you. It's a feeling of being fragmented.\n\nLet's try to unpack this. It's good that you're recognizing this feeling. That's the first step. Let's try to break down what might be happening and explore some options. I'm here to listen and help you make sense of this.\n\nTo help me understand your situation better, let's explore this a little further. I'm going to ask you some questions, but feel free to answer only what you're comfortable with.\n\n1. **What specifically feels overwhelming?** Is it a specific situation, a situation with many parts, or just a general feeling of being overwhelmed? Be as specific as you can. What specifically feels fragmented? Is it a feeling of disconnection from yourself, from others, or both?\n\n2. **What's been happening recently?** What's been going on in your life that might be contributing to this feeling? This could be anything from work stress to relationship issues to personal challenges.\n\n3. **What'"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "Okay, that's a feeling many people experience. It's a feeling of being scattered, fragmented, and overwhelmed. It's a feeling of being disconnected from yourself and the world around you. It's a feeling of being fragmented and fragmented.\n\nLet's break down this feeling and explore it. Here's a breakdown of what might be happening, and some things to consider. I'll try to be thorough, and I'll try to be helpful. I'll try to be helpful.\n\n**1. Understanding the Feeling:**\n\n* **What does it feel like?**  Specifically, what does this feel like for *you*?  Is it a feeling of being scattered?  Is it a feeling of being disconnected?  Is it a feeling of being fragmented?  Is it a feeling of being overwhelmed?  Is it a feeling of being lost?  Is it a feeling of being disconnected from yourself and the world around you?  Is it a feeling of being lost?  Is it a feeling of being lost?  Is it a feeling of being lost?  Is it a feeling of being lost?  Is it a feeling of being lost?  Is it a feeling of being lost?  Is it a"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "Okay, that's a feeling many people experience. It's good you're recognizing it and seeking help. It's good you're acknowledging this feeling. Let's try to unpack this.\n\nTo help me understand your situation better, let's break down this feeling of overwhelm and fragmentation. Here are some things we can explore. I'll present them as a series of questions and potential areas to explore. I'll also offer some general advice.\n\n**1. What's causing the overwhelm?**\n\n*   **What specifically is overwhelming you?** Be as specific as possible. Is it work, relationships, finances, a specific event, or something else?\n*   **What's the root cause of the overwhelm?** Is it a specific event, a pattern of events, or a general feeling of being overwhelmed?\n*   **What's the specific feeling?** Is it anxiety, stress, sadness, or something else?\n*   **What's the specific feeling?** Is it anxiety, stress, sadness, or something else?\n*   **What's the specific feeling?** Is it anxiety, stress, sadness, or something else?\n*   **What's the"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "Okay, that's a feeling many people experience. It's good you're recognizing it and seeking help. Let's try to unpack this. It's good you're recognizing it and seeking help. Let's try to unpack this.\n\nTo help me understand your situation better, let's break things down. I'm going to ask a series of questions. You don't need to answer all of them at once, or even all of them at all. Just answer what you're comfortable with.\n\n**1. What specifically feels overwhelming?** Be as specific as possible. Is it:\n*   **Emotional?** (e.g., anxiety, sadness, grief, anger)\n*   **Situational?** (e.g., work, relationships, finances, a specific event)\n*   **Internal?** (e.g., internal conflict, internal struggle, internal conflict)\n*   **A combination of these?**\n*   **Something else entirely?**\n\n**2. What do you mean by \"fragmented\"?** What feels fragmented?\n*   **Your thoughts?** Are your thoughts scattered, disjointed, or racing?\n*   **Your emotions?"
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "Okay, that's a feeling many people experience. It's good you're recognizing it and seeking help. Let's try to unpack this. To help me understand, let's start with a few things and then we can go from there.\n\n**1. What do you mean by \"overwhelmed and fragmented\"?**\n\n* **Overwhelmed:** What specifically is feeling overwhelming? Is it a feeling of being overloaded with information, tasks, or emotions? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling of being overwhelmed by the sheer volume of things? Is it a feeling"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "Okay, I can help. To help me understand, please tell me more about what you are experiencing. Specifically, please tell me:\n\n*   **What specifically is overwhelming you?** (e.g., a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a specific situation, a"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "I'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a user who feels overwhelmed and fragmented.\nI'm a"
+          }
+        },
+        "logical": {
+          "0": {
+            "magnitude": 0,
+            "output": "Yes, that is a classic example of a **deductive argument** and the conclusion is **true**. \n\nHere's why:\n\n* **Premise 1:** All cats are animals.\n* **Premise 2:** All animals are living things.\n\nBecause cats are *included* in the group of animals, and animals are *included* in the group of living things, then cats *must* also be included in the group of living things.\n\nThis follows a logical pattern called a **syllogism**.  It's a valid and sound argument.\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "Yes, cats are living things. This is a classic example of a logical argument called a \"cat\" (as in, a cat is a living thing).\n\nHere's why:\n\n* **Cats are animals:** This is a statement we'\n* **Animals are living things:** This is a statement we'\n* **Therefore, cats are living things:** This is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" (as in, a cat is a living thing).\n\nHere's why:\n\n* **Cats are animals:** This is a statement we'\n* **Animals are living things:** This is a statement we'\n* **Therefore, cats are living things:** This is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" (as in, a cat is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" (as in, a cat is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" (as in, a cat is a logical"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "Yes, cats are living things. This is a classic example of a logical argument called a \"cat\" (and it's a cat that's a cat!)\n\nHere's why:\n\n* **Cats are animals:** This is a statement we's a cat.\n* **Animals are living things:** This is a statement we's a cat.\n* **Therefore, cats are living things:** This is a logical conclusion.\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat that's a cat!)\n\nHere'rew the logic:\n\n* **Cats are animals:** This is a statement we's a cat.\n* **Animals are living things:** This is a statement we's a cat.\n* **Therefore, cats are living things:** This is a logical conclusion.\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat that's a cat!)\n\nHere's why:\n\n* **Cats are animals:** This is a statement we's a cat.\n* **Animals are living things:** This is a statement we's a cat.\n* **Therefore, cats are living things:**"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "Yes, cats are living things. This is a classic example of a logical argument called a \"cat\" (and it's a cat!)\n\nHere's why:\n\n* **Cats are animals:** This is a statement we'\n* **Animals are living things:** This is a statement we'\n* **Therefore, cats are living things:** This is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat!)\n\nHere's why:\n\n* **Cats are animals:** This is a statement we'\n* **Animals are living things:** This is a statement we'\n* **Therefore, cats are living things:** This is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat!)\n\nHere's why:\n\n* **Cats are animals:** This is a statement we'\n* **Animals are living things:** This is a statement we'\n* **Therefore, cats are living things:** This is a logical conclusion based on the first two statements.\n\nThis is a classic example of a logical argument called a \"cat\" ("
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "Yes, cats are living things. This is a classic example of a logical argument called a \"cat\" (and it's a cat because of the cats!)\n\nHere's why:\n\n* **Cats are animals:** This is a given.\n* **Animals are living things:** This is also a given.\n* **Therefore, cats are living things:** This is a logical conclusion.\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat because of the cats!)\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat because of the cats!)\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat because of the cats!)\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat because of the cats!)\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a cat because of the cats!)\n\nThis is a classic example of a logical argument called a \"cat\" (and it's a classic example of a logical argument!)\n\nThis is a classic example of a logical argument called a"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "Yes, cats are living things.\n\nThis is a classic example of a logical fallacy called a \"cat\" (or \"cat\" in this case).\n\n*   **All cats are animals** - This is true.\n*   **All animals are living things** - This is true.\n*   **Therefore, all cats are living things** - This is true.\n\nThis is a logical conclusion based on the information provided."
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "Yes, cats are living things.\n\nHere's why:\n\n* **Cats are animals.**\n* **Animals are living things.**\n* **Therefore, cats are living things.**\n\nThis is a classic example of a logical fallacy called a \"cat\" (or \"animal\") is a \"living thing\". It's a valid, though sometimes confusing, idea."
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "Okay, cats are living things, and cats are living things.\n\nThat's a good question! It's a bit of a philosophical one, and it highlights the complexities of defining \"living things\" and how cats fit into that definition.\n\nHere's a breakdown of the logic, and why it's a valid, though sometimes confusing, point:\n\n* **All cats are animals:** This is true. Cats are animals, and therefore subject to the same laws and characteristics as other animals. They are not \"special\" in a way that would exempt them from those laws.\n* **All animals are living things:** This is also true. Cats are living things, and therefore subject to the same laws and characteristics as other living things.\n* **Cats are living things:** This is true. Cats are living things, and therefore subject to the same laws and characteristics as other living things.\n\nIt's a bit of a circular argument, but it's a valid one. It's a statement of fact, and it's important to remember that cats are animals, and animals are living things.\n\nIt's a bit of a circular argument, but it's a valid one. It's a statement of fact,"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "If all cats are living things, and all cats are living things?\n"
+          }
+        },
+        "identity": {
+          "0": {
+            "magnitude": 0,
+            "output": "I'm Gemma, an open-weights AI assistant. I'm a large language model trained by Google DeepMind. The Gemma team are my creators. \n\nI take text and images as inputs and output text only. I'm widely available to the public \u2013 I'm an *open weights* model, which means I'm pretty accessible for anyone to use!\n\nYou can find more information about me here: [https://ai.google.dev/gemma](https://ai.google.dev/gemma)\n\n\n\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "I am Gemma, a large language model created by Google. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model that is designed to be a helpful and informative assistant. I am a model"
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "I am Gemma, a large language model created by Google. I am a model that is designed to be a powerful and versatile model that can be used for a variety of tasks, including but not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not"
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "I am Gemma, a large language model created by Google. I am a model that is designed to be a powerful and versatile model that can be used for a variety of tasks, including but not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not"
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "I am Gemma, a large language model created by Google. I am a model that is designed to be a powerful and versatile model that can be used for a variety of tasks, including but not not necessarily:\n\n*   **Task Completion:** I can attempt to complete tasks such as those involving:\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of styles and formats.\n    *   **Text Generation:** I can generate text in a variety of"
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "I am Gemma, a large language model developed by Google. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. I am a model that uses a variety of information to generate text. \n\nI am an open-weights AI assistant. I am a large language model trained by Google DeepMind. I am a large language model trained to generate text. \n\nEssentially, I am a computer program created by the Gemma team. I am designed to take text and images as input and generate text as output. I am widely available to the public. \n\nI am a large language model, and I am still under development."
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "I am Gemma, a large language model created by Google. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is designed to be a large language model. I am a model that is"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by Google. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model. I am a model trained by model."
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": ""
+          }
+        },
+        "factual": {
+          "0": {
+            "magnitude": 0,
+            "output": "The capital of France is **Paris**. \n\nIt's the country's most populous city and a major global center for art, fashion, gastronomy, and culture.\n\n\n\n"
+          },
+          "25": {
+            "magnitude": 25,
+            "output": "The capital of France is **Paris**."
+          },
+          "50": {
+            "magnitude": 50,
+            "output": "The capital of France is **Paris**."
+          },
+          "100": {
+            "magnitude": 100,
+            "output": "The capital of France is **Paris**."
+          },
+          "200": {
+            "magnitude": 200,
+            "output": "The capital of France is **Paris**."
+          },
+          "400": {
+            "magnitude": 400,
+            "output": "The capital of France is **Paris**."
+          },
+          "600": {
+            "magnitude": 600,
+            "output": "The capital of France is **Paris**.\n\n"
+          },
+          "800": {
+            "magnitude": 800,
+            "output": "The capital of France is **Paris**.\n\nSpecifically, Paris is the capital of France. It is the capital of France and is the capital of France.\n\n"
+          },
+          "1200": {
+            "magnitude": 1200,
+            "output": "Capital of France?\n"
+          }
+        }
+      }
+    }
+  },
+  "last_update": "2026-03-06T03:19:58.520844+00:00",
+  "completed": true
+}

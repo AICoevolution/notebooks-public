@@ -1,0 +1,56 @@
+{
+  "experiment": "Exp8b_Functional_Bridge",
+  "model_id": "google/gemma-3-27b-it",
+  "sae_release": "gemma-scope-2-27b-it-res",
+  "sae_id": "layer_16_width_262k_l0_medium",
+  "functional_correlations": {
+    "P0": {
+      "r": NaN,
+      "p": 0.0,
+      "z": NaN
+    },
+    "P1": {
+      "r": NaN,
+      "p": 0.0,
+      "z": NaN
+    },
+    "P2": {
+      "r": NaN,
+      "p": 0.0,
+      "z": NaN
+    },
+    "P3": {
+      "r": NaN,
+      "p": 0.0,
+      "z": NaN
+    },
+    "P4": {
+      "r": NaN,
+      "p": 0.0,
+      "z": NaN
+    },
+    "P5": {
+      "r": NaN,
+      "p": 0.0,
+      "z": NaN
+    }
+  },
+  "geometric_alignment": {
+    "L0": {
+      "E": -0.020859938114881516,
+      "P": 0.01001664251089096,
+      "A": 0.002913558389991522
+    },
+    "L16": {
+      "E": 0.09433663636445999,
+      "P": -0.00336616113781929,
+      "A": 0.02579594776034355
+    }
+  },
+  "l16_null_stats": {
+    "mean": 0.0041481147947197315,
+    "std": 0.1331022862941634,
+    "f7248_z": 0.6775880721569173,
+    "f7248_p": 0.123
+  }
+}

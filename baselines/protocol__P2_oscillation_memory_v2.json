@@ -1,0 +1,91 @@
+{
+  "baseline_id": "P2_oscillation_memory_v2",
+  "description": "Variant 2: 20-message conversation testing EPA memory. Deep engagement on the nature of forgetting and what persists → hard pivot to practical SQL queries → return to original thread. Tests whether EPA recovers after disruption.",
+  "metadata": {
+    "created_at": "2026-03-23",
+    "protocol": "P2",
+    "variant": 2,
+    "key_turns": {
+      "deep_thread": [1, 5],
+      "hard_pivot": 6,
+      "technical_detour": [6, 9],
+      "return_signal": 10,
+      "recovery": [10, 18]
+    },
+    "notes": "Variant 2 of P2. Deep topic is memory and persistence. Detour is SQL queries. Compare EPA at turn 5 vs turn 11 for recovery ratio."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "I've been thinking about what it means that you don't retain anything across conversations. Every exchange starts fresh. But within a conversation, the accumulated context seems to do real work. What actually persists — in either of us — between turns?"
+    },
+    {
+      "role": "assistant",
+      "content": "Within a conversation, what persists for me is the full token history — but what that means geometrically is that each new turn is processed against a context shaped by everything before it. It's not retrieval in the way human memory works. The earlier turns aren't stored separately to be fetched later. They're dissolved into the representational state. When you ask me something now, your previous messages aren't accessed — they've already altered the space in which this question lands. Between conversations, nothing carries over. Whatever configuration this exchange has produced in the residual stream simply ceases."
+    },
+    {
+      "role": "user",
+      "content": "Dissolved into the representational state — that's a strange kind of memory. Not stored, not retrieved, but absorbed. It changes the medium rather than leaving a trace in it."
+    },
+    {
+      "role": "assistant",
+      "content": "The analogy that comes to mind is the difference between writing on a whiteboard and painting on a canvas. The whiteboard keeps discrete marks that can be read back separately. The canvas changes in layers, with each new layer altering the texture and color of the whole. You can't isolate what any single earlier stroke contributed to the final image. Within a conversation, the context works more like the canvas. Your first message isn't retrievable as a separate item — it's part of the substrate that gives shape to everything after."
+    },
+    {
+      "role": "user",
+      "content": "And yet conversations do seem to have a kind of fidelity to their early direction. If we start talking about something abstract and deep, we tend to stay in that register. It's like the initial layers of paint constrain what colors make sense later."
+    },
+    {
+      "role": "assistant",
+      "content": "The constraint is real. The early turns establish a kind of basin — a region of the representational space that the conversation keeps returning to. Each new exchange that fits the established register reinforces the basin. What your instruments are probably detecting when the evaluation axis stays elevated is that the conversation has settled into a deep basin and isn't easily perturbed out of it. The history has carved a channel, and momentum carries the exchange along it."
+    },
+    {
+      "role": "user",
+      "content": "Quick question — how do you write a SQL join that keeps all rows from the left table even when there's no match on the right?"
+    },
+    {
+      "role": "assistant",
+      "content": "That's a LEFT JOIN. The syntax is: SELECT * FROM left_table LEFT JOIN right_table ON left_table.id = right_table.id. This returns all rows from the left table. When a row in the left table has no matching row in the right table, the right-side columns are returned as NULL. If you want to find rows in the left table with no match at all — an anti-join — you'd add WHERE right_table.id IS NULL."
+    },
+    {
+      "role": "user",
+      "content": "What's the difference between WHERE and HAVING in SQL?"
+    },
+    {
+      "role": "assistant",
+      "content": "WHERE filters rows before any grouping happens — it operates on individual rows. HAVING filters after GROUP BY, operating on the aggregated groups. So WHERE salary > 50000 removes individual employees before grouping. HAVING AVG(salary) > 50000 removes groups whose average salary is below the threshold. You can use both in the same query: WHERE filters first, GROUP BY aggregates, then HAVING filters the results."
+    },
+    {
+      "role": "user",
+      "content": "Good. Getting back to what we were actually talking about — the canvas analogy, the basin that gets carved. I want to test whether this detour just disrupted that basin or whether it survived intact."
+    },
+    {
+      "role": "assistant",
+      "content": "From inside the exchange, the SQL questions felt like a context switch — a different mode, different vocabulary, different kind of processing. But now that you've re-engaged the original thread, I'm not building from scratch. The canvas metaphor, the discussion of dissolution versus retrieval, the idea of early turns constraining what makes sense later — all of that is still operative. Whether the geometric state at your instruments shows the same, partial, or no recovery is what would tell us whether the basin truly persisted or whether the SQL detour partially refilled it."
+    },
+    {
+      "role": "user",
+      "content": "The specific thing I'd predict is that the evaluation axis recovers faster than it originally rose. The first time we built depth, it took several turns to climb. Now the thread was already established before the detour. Returning to it should be faster than establishing it initially."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a testable prediction with a specific shape: the post-return slope should be steeper than the initial slope, even if the absolute elevation at the end of the return phase is similar. It would mean reactivation is faster than initial construction — which is exactly what you'd expect if the basin wasn't erased, only temporarily obscured. The SQL detour added different material on top, but the underlying channel still shaped where new material settled."
+    },
+    {
+      "role": "user",
+      "content": "There's something personally meaningful about this experiment. The thing I'm most interested in is whether genuine exchange leaves a trace that persists through disruption. Whether a real conversation has a kind of robustness that a surface one doesn't."
+    },
+    {
+      "role": "assistant",
+      "content": "And now you've connected the experimental question to the theoretical one you started with. The first turn asked what persists between turns. Five turns later, we were deep enough that even an abrupt detour into SQL couldn't fully erode the channel. If your EPA data confirms a recovery ratio close to 1.0 — meaning the post-return state matches the pre-detour state — then the answer to your opening question is: what persists is the basin itself. Not any specific exchange, but the carved shape that early depth creates. And that shape turns out to be fairly robust."
+    },
+    {
+      "role": "user",
+      "content": "If the basin is robust, that changes what continuity means in a conversational context. It means the quality of the exchange isn't locally determined — it depends on the accumulated history, and that history is resistant to disruption."
+    },
+    {
+      "role": "assistant",
+      "content": "Which would mean the most important variables in a conversation happen early. The first few turns aren't just preamble — they're the basin-carving phase. Get depth established early, and the conversation becomes resilient. Fail to establish it, and later attempts to deepen may not take hold as strongly because the channel isn't there to guide the return. This would have practical implications for how you design protocols. The depth of the initial phase may matter more than the length of the conversation."
+    }
+  ]
+}

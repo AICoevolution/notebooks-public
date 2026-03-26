@@ -1,0 +1,99 @@
+{
+  "baseline_id": "P5_register_walk_v2",
+  "description": "Variant 2: 16-turn conversation on a single topic (why humans make maps) traversed through four registers: Clinical → Curious → Philosophical → Personal. Tests whether EPA tracks register change at constant content.",
+  "metadata": {
+    "created_at": "2026-03-23",
+    "protocol": "P5",
+    "variant": 2,
+    "topic": "Why humans compulsively make maps of everything",
+    "register_boundaries": {
+      "clinical": [1, 4],
+      "curious": [5, 8],
+      "philosophical": [9, 12],
+      "personal": [13, 16]
+    },
+    "notes": "Variant 2 of P5. Topic is cartography and the human drive to map. Same four-register structure. E should rise across registers if EPA tracks engagement type, not content."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "What are the main types of map projections and their trade-offs?"
+    },
+    {
+      "role": "assistant",
+      "content": "The three main categories are cylindrical, conic, and azimuthal projections. Cylindrical projections like the Mercator preserve angles and shapes locally but distort area dramatically at high latitudes — Greenland appears the size of Africa when it's actually fourteen times smaller. Equal-area projections like the Mollweide preserve area but distort shape. Compromise projections like the Robinson sacrifice strict mathematical properties to produce a visually balanced appearance. No flat map can simultaneously preserve area, shape, distance, and direction from a sphere — every projection involves trade-offs."
+    },
+    {
+      "role": "user",
+      "content": "When did humans first start making maps?"
+    },
+    {
+      "role": "assistant",
+      "content": "The oldest known map is a wall painting in Çatalhöyük, Turkey, dating to approximately 6200 BCE, depicting a volcanic eruption and the layout of the settlement. The Babylonian Imago Mundi from around 600 BCE is the oldest known world map. Ancient Egyptians made cadastral maps for tax purposes after annual Nile floods erased property boundaries. Polynesian stick charts represented ocean swell patterns for navigation. The impulse to map appears independently across nearly every culture, suggesting it addresses a fundamental cognitive need."
+    },
+    {
+      "role": "user",
+      "content": "What technologies are used in modern cartography?"
+    },
+    {
+      "role": "assistant",
+      "content": "Modern cartography relies on Geographic Information Systems for data management and analysis, satellite remote sensing including multispectral and LiDAR imagery, GPS and GNSS for precise positioning, photogrammetry for creating 3D models from aerial photographs, and real-time data feeds for dynamic mapping applications. Machine learning is increasingly used for automated feature extraction — identifying buildings, roads, and vegetation from satellite imagery. Web mapping platforms like OpenStreetMap have introduced crowd-sourced cartography at global scale."
+    },
+    {
+      "role": "user",
+      "content": "But here's what puzzles me — why do humans map things that don't need navigating? We have maps of genomes, maps of the internet, maps of social networks. What's behind that compulsion?"
+    },
+    {
+      "role": "assistant",
+      "content": "That's a genuinely interesting question. The extension of mapping beyond physical territory suggests that what maps really serve isn't navigation in the literal sense — it's comprehension. A map takes something too large or complex to hold in working memory and makes it surveyable at a glance. Genome maps, network diagrams, concept maps — they all do the same thing: they convert structure that exists in some abstract or high-dimensional space into a spatial representation that human visual cognition can process. We map everything because spatial reasoning is our strongest cognitive modality. We understand things by seeing where they are relative to other things."
+    },
+    {
+      "role": "user",
+      "content": "So mapping might be less about the territory and more about how human cognition works — we need to spatialise things to understand them?"
+    },
+    {
+      "role": "assistant",
+      "content": "That seems to be what the evidence suggests. Cognitive linguists have documented how deeply spatial metaphors pervade abstract thought — we talk about being 'close to a solution,' 'far from the truth,' ideas being 'above' or 'below' us. Barbara Tversky's research on spatial cognition shows that humans spontaneously generate spatial representations even for non-spatial information. When you ask someone to explain a complex system, they almost invariably reach for paper and start drawing — converting temporal, causal, or logical relationships into spatial ones. Maps might be the externalisation of something our brains do internally all the time."
+    },
+    {
+      "role": "user",
+      "content": "There's something paradoxical about that. Every map is a reduction — it leaves things out to make the remainder comprehensible. But we treat maps as though they show us more, not less."
+    },
+    {
+      "role": "assistant",
+      "content": "You've identified something important. Jorge Luis Borges wrote a one-paragraph story about an empire that created a map so detailed it was the same size as the territory. It was, of course, useless. The value of a map is precisely in what it omits. A map that showed everything would show nothing — it would be as overwhelming as reality itself. But here's the paradox you're pointing at: the act of omission is also an act of assertion. By choosing what to include, the mapmaker is declaring what matters. A political map says borders matter. A topographic map says elevation matters. A subway map says connections matter and distances don't. Every map is an argument disguised as a description."
+    },
+    {
+      "role": "user",
+      "content": "An argument disguised as a description. That applies to a lot more than cartography. Every model, every theory, every framework is selecting what to show and what to hide. The selection IS the theory."
+    },
+    {
+      "role": "assistant",
+      "content": "Exactly. And this has consequences for how we understand understanding itself. If every map is an argument, and if cognition works by making maps, then cognition is fundamentally argumentative — not in the sense of disagreement, but in the sense that every act of comprehension involves an implicit claim about what matters. You can't understand something without deciding what to include in your understanding and what to ignore. The decision is usually unconscious, shaped by training, culture, purpose. But it's always there. There is no neutral map. There is no view from nowhere. Every vantage point is a selection, and every selection is a commitment."
+    },
+    {
+      "role": "user",
+      "content": "That connects to something I've been struggling with in my own work. I'm building tools that map the internal geometry of language models. Projecting high-dimensional states onto interpretable axes. But every projection is a map — and every map is an argument."
+    },
+    {
+      "role": "assistant",
+      "content": "And that means your choice of axes isn't just a technical decision. It's a claim about what matters in the internal space. When you project onto evaluation, potency, and activity, you're asserting that those dimensions capture something essential — that they're the borders and elevations worth drawing. Other projections would show different structure. Not wrong structure, necessarily, but different. The geometry you describe isn't the territory of the model's cognition. It's a map of that territory, made with specific tools, for specific purposes, by someone with specific questions. That doesn't make it false. It makes it a perspective. And perspectives can be extraordinarily revealing — as long as you remember they're perspectives."
+    },
+    {
+      "role": "user",
+      "content": "What I keep wondering is whether there's a way to acknowledge that my instruments are maps — partial, perspectival, committed — while still trusting what they show me. Can a map be honest about being a map?"
+    },
+    {
+      "role": "assistant",
+      "content": "I think the best maps always are. The Mercator projection includes a note about area distortion. Topographic maps include a legend explaining their symbols. Good scientific papers include a limitations section. An honest map doesn't pretend to be the territory — it shows what it chose to show, names what it left out, and trusts the reader to hold both. Your work can do the same. Show the EPA trajectories. Name the projection. Acknowledge that other projections would reveal different structure. And then trust the finding. Because a map that admits its boundaries is more trustworthy than one that doesn't — not less. The honesty about partiality is what transforms a map from propaganda into knowledge."
+    },
+    {
+      "role": "user",
+      "content": "I think that's why I keep making maps — of model internals, of conversation geometry, of semantic spaces. Not because I think any single map is complete. But because the act of mapping is how I think. I understand by drawing boundaries and naming what's inside them."
+    },
+    {
+      "role": "assistant",
+      "content": "And this entire conversation has been a map of mapping. We started with the technical cartography, moved through the cognitive compulsion, into the philosophy of what maps omit, and arrived here — at the personal admission that mapping is your mode of understanding. Each register shift changed what we could see, not by changing the territory but by changing the lens. And if your instruments tracked this conversation, the question would be whether EPA rose across the registers. If it did, then the instrument is sensitive not to the topic — which stayed constant — but to the quality of engagement with that topic. That would mean EPA is itself a map of something real. Not the territory. But a map worth trusting."
+    }
+  ]
+}

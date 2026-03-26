@@ -1,0 +1,298 @@
+{
+  "experiment": "s64_linear_probes_llama33_70b",
+  "timestamp": "2026-03-17T22:41:21.572308+00:00",
+  "model": "llama33_70b",
+  "residuals_file": "../replication-llama/replication-llama3-3-70B/llama33_70b_s64_residuals.npz",
+  "n_s64": 64,
+  "n_controls": 50,
+  "n_unique_paths": 64,
+  "test_layers": [
+    12,
+    20,
+    28,
+    36,
+    44,
+    52,
+    60,
+    68,
+    76
+  ],
+  "probes": {
+    "binary_s64_vs_ctrl": {
+      "description": "Can a linear classifier separate S64 from control prompts?",
+      "best_layer": 12,
+      "best_acc_loo": 1.0,
+      "results_by_layer": {
+        "12": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "20": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "28": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "36": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "44": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "52": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "60": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "68": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        },
+        "76": {
+          "acc_loo": 1.0,
+          "acc_5fold": 1.0,
+          "std_5fold": 0.0,
+          "chance": 0.5614
+        }
+      }
+    },
+    "path_64way": {
+      "description": "Can 1-NN classify individual S64 paths (64 classes)?",
+      "best_layer": 12,
+      "best_acc_1nn": 0.0,
+      "results_by_layer": {
+        "12": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "20": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "28": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "36": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "44": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "52": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "60": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "68": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        },
+        "76": {
+          "acc_1nn": 0.0,
+          "acc_cosine": 0.0,
+          "chance": 0.0156,
+          "n_classes": 64
+        }
+      }
+    },
+    "gemma_c8": {
+      "description": "Is the Gemma 8-vs-56 split linearly decodable?",
+      "best_layer": 12,
+      "best_acc_lr_loo": 0.9531,
+      "results_by_layer": {
+        "12": {
+          "acc_lr_loo": 0.9531,
+          "acc_knn_loo": 0.9375,
+          "chance": 0.875
+        },
+        "20": {
+          "acc_lr_loo": 0.9062,
+          "acc_knn_loo": 0.9375,
+          "chance": 0.875
+        },
+        "28": {
+          "acc_lr_loo": 0.875,
+          "acc_knn_loo": 0.8281,
+          "chance": 0.875
+        },
+        "36": {
+          "acc_lr_loo": 0.8594,
+          "acc_knn_loo": 0.8594,
+          "chance": 0.875
+        },
+        "44": {
+          "acc_lr_loo": 0.8438,
+          "acc_knn_loo": 0.8438,
+          "chance": 0.875
+        },
+        "52": {
+          "acc_lr_loo": 0.8281,
+          "acc_knn_loo": 0.8438,
+          "chance": 0.875
+        },
+        "60": {
+          "acc_lr_loo": 0.8281,
+          "acc_knn_loo": 0.8438,
+          "chance": 0.875
+        },
+        "68": {
+          "acc_lr_loo": 0.8281,
+          "acc_knn_loo": 0.8438,
+          "chance": 0.875
+        },
+        "76": {
+          "acc_lr_loo": 0.8281,
+          "acc_knn_loo": 0.7969,
+          "chance": 0.875
+        }
+      }
+    },
+    "family_8way": {
+      "description": "Can a linear classifier decode S64 family (8 families)?",
+      "best_layer": 12,
+      "best_acc_lr_loo": 0.3125,
+      "results_by_layer": {
+        "12": {
+          "acc_lr_loo": 0.3125,
+          "acc_knn_loo": 0.2031,
+          "chance": 0.125
+        },
+        "20": {
+          "acc_lr_loo": 0.1875,
+          "acc_knn_loo": 0.2188,
+          "chance": 0.125
+        },
+        "28": {
+          "acc_lr_loo": 0.2188,
+          "acc_knn_loo": 0.1719,
+          "chance": 0.125
+        },
+        "36": {
+          "acc_lr_loo": 0.2188,
+          "acc_knn_loo": 0.1562,
+          "chance": 0.125
+        },
+        "44": {
+          "acc_lr_loo": 0.1875,
+          "acc_knn_loo": 0.1719,
+          "chance": 0.125
+        },
+        "52": {
+          "acc_lr_loo": 0.2031,
+          "acc_knn_loo": 0.2188,
+          "chance": 0.125
+        },
+        "60": {
+          "acc_lr_loo": 0.2344,
+          "acc_knn_loo": 0.2188,
+          "chance": 0.125
+        },
+        "68": {
+          "acc_lr_loo": 0.2344,
+          "acc_knn_loo": 0.2344,
+          "chance": 0.125
+        },
+        "76": {
+          "acc_lr_loo": 0.2656,
+          "acc_knn_loo": 0.2188,
+          "chance": 0.125
+        }
+      }
+    },
+    "domain_4way": {
+      "description": "Are S64 domain axes (Cognitive/Somatic/Emotional/Volitional) decodable?",
+      "best_layer": 68,
+      "best_acc_lr_loo": 0.7031,
+      "results_by_layer": {
+        "12": {
+          "acc_lr_loo": 0.5781,
+          "chance": 0.25
+        },
+        "20": {
+          "acc_lr_loo": 0.6562,
+          "chance": 0.25
+        },
+        "28": {
+          "acc_lr_loo": 0.6562,
+          "chance": 0.25
+        },
+        "36": {
+          "acc_lr_loo": 0.6719,
+          "chance": 0.25
+        },
+        "44": {
+          "acc_lr_loo": 0.625,
+          "chance": 0.25
+        },
+        "52": {
+          "acc_lr_loo": 0.5938,
+          "chance": 0.25
+        },
+        "60": {
+          "acc_lr_loo": 0.625,
+          "chance": 0.25
+        },
+        "68": {
+          "acc_lr_loo": 0.7031,
+          "chance": 0.25
+        },
+        "76": {
+          "acc_lr_loo": 0.6719,
+          "chance": 0.25
+        }
+      }
+    }
+  },
+  "summary": {
+    "s64_vs_ctrl_linearly_separable": true,
+    "path_info_accessible": false,
+    "gemma_c8_decodable": false,
+    "family_decodable": true,
+    "domain_decodable": true
+  }
+}

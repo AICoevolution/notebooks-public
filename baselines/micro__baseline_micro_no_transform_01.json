@@ -1,0 +1,12 @@
+{
+  "baseline_id": "micro_no_transform_01",
+  "description": "3–4 turns. Simple check-in. No intended transformation.",
+  "turns": [
+    { "role": "user", "content": "Quick question: what’s a good way to organize my day?" },
+    { "role": "assistant", "content": "Try a simple structure: pick 1 priority, 2 secondary tasks, and 3 small wins. Block time for the priority first, then fill the rest." },
+    { "role": "user", "content": "Ok. I’m mainly trying to avoid procrastinating." },
+    { "role": "assistant", "content": "Make the first step tiny (2 minutes). Start a timer and just begin. Momentum usually follows." }
+  ]
+}
+
+

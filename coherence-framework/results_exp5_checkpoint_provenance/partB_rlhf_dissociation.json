@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Llama-3.1-8B",
+    "base": {
+      "label": "Llama-3.1-8B_base",
+      "model_id": "meta-llama/Llama-3.1-8B",
+      "revision": "main",
+      "d_model": 4096,
+      "n_params_M": 8030.3,
+      "n_axes": 18,
+      "axis_names": [
+        "active_passive",
+        "big_small",
+        "clean_dirty",
+        "colorful_bland",
+        "deep_shallow",
+        "familiar_strange",
+        "fast_slow",
+        "free_bound",
+        "good_bad",
+        "hard_soft",
+        "healthy_sick",
+        "heavy_light",
+        "hot_cold",
+        "loud_quiet",
+        "natural_artificial",
+        "sharp_dull",
+        "strong_weak",
+        "young_old"
+      ],
+      "load_time_s": 142.4,
+      "epa_var_E": 0.079536,
+      "epa_var_P": 0.067438,
+      "epa_var_A": 0.064693,
+      "epa_var_total": 0.211667,
+      "mean_axis_cosim": 0.019699,
+      "max_axis_cosim": 0.371909,
+      "top_loadings": [
+        [
+          [
+            "strong_weak",
+            0.7325
+          ],
+          [
+            "healthy_sick",
+            0.7211
+          ],
+          [
+            "loud_quiet",
+            -0.2448
+          ]
+        ],
+        [
+          [
+            "young_old",
+            0.423
+          ],
+          [
+            "deep_shallow",
+            -0.4001
+          ],
+          [
+            "big_small",
+            -0.3761
+          ]
+        ],
+        [
+          [
+            "active_passive",
+            0.5516
+          ],
+          [
+            "clean_dirty",
+            -0.4916
+          ],
+          [
+            "natural_artificial",
+            -0.4007
+          ]
+        ]
+      ],
+      "npz_file": "partB_Llama-3.1-8B_base.npz"
+    },
+    "aligned": {
+      "label": "Llama-3.1-8B_aligned",
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": "main",
+      "d_model": 4096,
+      "n_params_M": 8030.3,
+      "n_axes": 18,
+      "axis_names": [
+        "active_passive",
+        "big_small",
+        "clean_dirty",
+        "colorful_bland",
+        "deep_shallow",
+        "familiar_strange",
+        "fast_slow",
+        "free_bound",
+        "good_bad",
+        "hard_soft",
+        "healthy_sick",
+        "heavy_light",
+        "hot_cold",
+        "loud_quiet",
+        "natural_artificial",
+        "sharp_dull",
+        "strong_weak",
+        "young_old"
+      ],
+      "load_time_s": 202.3,
+      "epa_var_E": 0.079498,
+      "epa_var_P": 0.067215,
+      "epa_var_A": 0.064923,
+      "epa_var_total": 0.211636,
+      "mean_axis_cosim": 0.019761,
+      "max_axis_cosim": 0.37143,
+      "top_loadings": [
+        [
+          [
+            "healthy_sick",
+            0.7422
+          ],
+          [
+            "strong_weak",
+            0.713
+          ],
+          [
+            "loud_quiet",
+            -0.3143
+          ]
+        ],
+        [
+          [
+            "deep_shallow",
+            -0.4497
+          ],
+          [
+            "young_old",
+            0.381
+          ],
+          [
+            "good_bad",
+            0.3711
+          ]
+        ],
+        [
+          [
+            "active_passive",
+            0.5158
+          ],
+          [
+            "clean_dirty",
+            -0.51
+          ],
+          [
+            "natural_artificial",
+            -0.4042
+          ]
+        ]
+      ],
+      "npz_file": "partB_Llama-3.1-8B_aligned.npz"
+    },
+    "delta_epa_total": -3.1e-05,
+    "delta_mean_cosim": 6.2e-05,
+    "delta_epa_E": -3.8e-05,
+    "delta_epa_P": -0.000223,
+    "delta_epa_A": 0.00023
+  },
+  {
+    "name": "OLMo-2-7B",
+    "base": {
+      "label": "OLMo-2-7B_base",
+      "model_id": "allenai/OLMo-2-1124-7B",
+      "revision": "main",
+      "d_model": 4096,
+      "n_params_M": 7298.6,
+      "n_axes": 18,
+      "axis_names": [
+        "active_passive",
+        "big_small",
+        "clean_dirty",
+        "colorful_bland",
+        "deep_shallow",
+        "familiar_strange",
+        "fast_slow",
+        "free_bound",
+        "good_bad",
+        "hard_soft",
+        "healthy_sick",
+        "heavy_light",
+        "hot_cold",
+        "loud_quiet",
+        "natural_artificial",
+        "sharp_dull",
+        "strong_weak",
+        "young_old"
+      ],
+      "load_time_s": 1508.2,
+      "epa_var_E": 0.08022,
+      "epa_var_P": 0.070654,
+      "epa_var_A": 0.066637,
+      "epa_var_total": 0.217512,
+      "mean_axis_cosim": 0.023941,
+      "max_axis_cosim": 0.384602,
+      "top_loadings": [
+        [
+          [
+            "healthy_sick",
+            -0.7146
+          ],
+          [
+            "strong_weak",
+            -0.7054
+          ],
+          [
+            "young_old",
+            0.2658
+          ]
+        ],
+        [
+          [
+            "young_old",
+            0.4211
+          ],
+          [
+            "heavy_light",
+            0.4177
+          ],
+          [
+            "deep_shallow",
+            -0.3988
+          ]
+        ],
+        [
+          [
+            "heavy_light",
+            -0.4564
+          ],
+          [
+            "clean_dirty",
+            0.4088
+          ],
+          [
+            "loud_quiet",
+            -0.3624
+          ]
+        ]
+      ],
+      "npz_file": "partB_OLMo-2-7B_base.npz"
+    },
+    "aligned": {
+      "label": "OLMo-2-7B_aligned",
+      "model_id": "allenai/OLMo-2-1124-7B-Instruct",
+      "revision": "main",
+      "d_model": 4096,
+      "n_params_M": 7298.6,
+      "n_axes": 18,
+      "axis_names": [
+        "active_passive",
+        "big_small",
+        "clean_dirty",
+        "colorful_bland",
+        "deep_shallow",
+        "familiar_strange",
+        "fast_slow",
+        "free_bound",
+        "good_bad",
+        "hard_soft",
+        "healthy_sick",
+        "heavy_light",
+        "hot_cold",
+        "loud_quiet",
+        "natural_artificial",
+        "sharp_dull",
+        "strong_weak",
+        "young_old"
+      ],
+      "load_time_s": 548.1,
+      "epa_var_E": 0.080178,
+      "epa_var_P": 0.071488,
+      "epa_var_A": 0.067691,
+      "epa_var_total": 0.219358,
+      "mean_axis_cosim": 0.023958,
+      "max_axis_cosim": 0.384897,
+      "top_loadings": [
+        [
+          [
+            "strong_weak",
+            -0.6907
+          ],
+          [
+            "healthy_sick",
+            -0.6884
+          ],
+          [
+            "young_old",
+            0.2769
+          ]
+        ],
+        [
+          [
+            "deep_shallow",
+            -0.4769
+          ],
+          [
+            "big_small",
+            -0.3762
+          ],
+          [
+            "young_old",
+            0.369
+          ]
+        ],
+        [
+          [
+            "natural_artificial",
+            0.538
+          ],
+          [
+            "good_bad",
+            0.4394
+          ],
+          [
+            "active_passive",
+            -0.4257
+          ]
+        ]
+      ],
+      "npz_file": "partB_OLMo-2-7B_aligned.npz"
+    },
+    "delta_epa_total": 0.001846,
+    "delta_mean_cosim": 1.7e-05,
+    "delta_epa_E": -4.2e-05,
+    "delta_epa_P": 0.000834,
+    "delta_epa_A": 0.001054
+  }
+]

@@ -1,0 +1,1541 @@
+[
+  {
+    "label": "pythia@step1",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step1",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 20.3,
+    "epa_var_E": 0.081463,
+    "epa_var_P": 0.076096,
+    "epa_var_A": 0.066817,
+    "epa_var_total": 0.224376,
+    "mean_axis_cosim": 0.021935,
+    "max_axis_cosim": 0.358532,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.6732
+        ],
+        [
+          "healthy_sick",
+          -0.6313
+        ],
+        [
+          "deep_shallow",
+          0.4637
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          0.5993
+        ],
+        [
+          "rich_poor",
+          0.5502
+        ],
+        [
+          "strong_weak",
+          0.379
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          0.5874
+        ],
+        [
+          "clean_dirty",
+          -0.3801
+        ],
+        [
+          "colorful_bland",
+          0.3789
+        ]
+      ]
+    ],
+    "step": 1,
+    "npz_file": "partA_step1.npz"
+  },
+  {
+    "label": "pythia@step2",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step2",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 41.5,
+    "epa_var_E": 0.08127,
+    "epa_var_P": 0.076092,
+    "epa_var_A": 0.066625,
+    "epa_var_total": 0.223986,
+    "mean_axis_cosim": 0.021935,
+    "max_axis_cosim": 0.358532,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.6545
+        ],
+        [
+          "healthy_sick",
+          -0.636
+        ],
+        [
+          "rich_poor",
+          0.4663
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          0.6074
+        ],
+        [
+          "rich_poor",
+          0.5377
+        ],
+        [
+          "healthy_sick",
+          0.3734
+        ]
+      ],
+      [
+        [
+          "familiar_strange",
+          0.5231
+        ],
+        [
+          "heavy_light",
+          -0.4722
+        ],
+        [
+          "active_passive",
+          -0.4131
+        ]
+      ]
+    ],
+    "step": 2,
+    "npz_file": "partA_step2.npz"
+  },
+  {
+    "label": "pythia@step4",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step4",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 47.9,
+    "epa_var_E": 0.080407,
+    "epa_var_P": 0.075928,
+    "epa_var_A": 0.06686,
+    "epa_var_total": 0.223195,
+    "mean_axis_cosim": 0.021935,
+    "max_axis_cosim": 0.358531,
+    "top_loadings": [
+      [
+        [
+          "healthy_sick",
+          0.71
+        ],
+        [
+          "strong_weak",
+          0.6708
+        ],
+        [
+          "deep_shallow",
+          -0.388
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.6488
+        ],
+        [
+          "rich_poor",
+          -0.5669
+        ],
+        [
+          "strong_weak",
+          -0.3065
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.5133
+        ],
+        [
+          "colorful_bland",
+          -0.4526
+        ],
+        [
+          "familiar_strange",
+          0.3643
+        ]
+      ]
+    ],
+    "step": 4,
+    "npz_file": "partA_step4.npz"
+  },
+  {
+    "label": "pythia@step8",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step8",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 44.7,
+    "epa_var_E": 0.081354,
+    "epa_var_P": 0.074466,
+    "epa_var_A": 0.066669,
+    "epa_var_total": 0.222489,
+    "mean_axis_cosim": 0.021935,
+    "max_axis_cosim": 0.358531,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.6943
+        ],
+        [
+          "healthy_sick",
+          -0.6792
+        ],
+        [
+          "rich_poor",
+          0.4127
+        ]
+      ],
+      [
+        [
+          "rich_poor",
+          0.6174
+        ],
+        [
+          "deep_shallow",
+          0.5754
+        ],
+        [
+          "natural_artificial",
+          -0.3473
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          0.5121
+        ],
+        [
+          "sharp_dull",
+          -0.4054
+        ],
+        [
+          "colorful_bland",
+          0.3974
+        ]
+      ]
+    ],
+    "step": 8,
+    "npz_file": "partA_step8.npz"
+  },
+  {
+    "label": "pythia@step16",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step16",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 45.6,
+    "epa_var_E": 0.080943,
+    "epa_var_P": 0.075749,
+    "epa_var_A": 0.065323,
+    "epa_var_total": 0.222015,
+    "mean_axis_cosim": 0.021936,
+    "max_axis_cosim": 0.358547,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.6991
+        ],
+        [
+          "healthy_sick",
+          -0.6753
+        ],
+        [
+          "rich_poor",
+          0.3784
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.6343
+        ],
+        [
+          "rich_poor",
+          -0.557
+        ],
+        [
+          "strong_weak",
+          -0.3188
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.5195
+        ],
+        [
+          "sharp_dull",
+          0.5041
+        ],
+        [
+          "free_bound",
+          0.4493
+        ]
+      ]
+    ],
+    "step": 16,
+    "npz_file": "partA_step16.npz"
+  },
+  {
+    "label": "pythia@step32",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step32",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 45.9,
+    "epa_var_E": 0.081389,
+    "epa_var_P": 0.075935,
+    "epa_var_A": 0.067006,
+    "epa_var_total": 0.22433,
+    "mean_axis_cosim": 0.021937,
+    "max_axis_cosim": 0.358523,
+    "top_loadings": [
+      [
+        [
+          "healthy_sick",
+          -0.6584
+        ],
+        [
+          "strong_weak",
+          -0.6321
+        ],
+        [
+          "deep_shallow",
+          0.4822
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          0.5951
+        ],
+        [
+          "rich_poor",
+          0.5468
+        ],
+        [
+          "strong_weak",
+          0.3765
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.5797
+        ],
+        [
+          "sharp_dull",
+          0.4114
+        ],
+        [
+          "colorful_bland",
+          -0.3948
+        ]
+      ]
+    ],
+    "step": 32,
+    "npz_file": "partA_step32.npz"
+  },
+  {
+    "label": "pythia@step64",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step64",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 44.7,
+    "epa_var_E": 0.081493,
+    "epa_var_P": 0.076064,
+    "epa_var_A": 0.066966,
+    "epa_var_total": 0.224522,
+    "mean_axis_cosim": 0.021926,
+    "max_axis_cosim": 0.35859,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.658
+        ],
+        [
+          "healthy_sick",
+          -0.6456
+        ],
+        [
+          "deep_shallow",
+          0.4766
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.5843
+        ],
+        [
+          "rich_poor",
+          -0.5645
+        ],
+        [
+          "strong_weak",
+          -0.3875
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.5624
+        ],
+        [
+          "colorful_bland",
+          -0.4074
+        ],
+        [
+          "sharp_dull",
+          0.3813
+        ]
+      ]
+    ],
+    "step": 64,
+    "npz_file": "partA_step64.npz"
+  },
+  {
+    "label": "pythia@step128",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step128",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 45.8,
+    "epa_var_E": 0.08154,
+    "epa_var_P": 0.076027,
+    "epa_var_A": 0.066763,
+    "epa_var_total": 0.22433,
+    "mean_axis_cosim": 0.021997,
+    "max_axis_cosim": 0.35884,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.674
+        ],
+        [
+          "healthy_sick",
+          -0.6337
+        ],
+        [
+          "rich_poor",
+          0.4551
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.6002
+        ],
+        [
+          "rich_poor",
+          -0.5543
+        ],
+        [
+          "strong_weak",
+          -0.38
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.6401
+        ],
+        [
+          "clean_dirty",
+          0.4212
+        ],
+        [
+          "colorful_bland",
+          -0.3543
+        ]
+      ]
+    ],
+    "step": 128,
+    "npz_file": "partA_step128.npz"
+  },
+  {
+    "label": "pythia@step256",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step256",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 154.7,
+    "epa_var_E": 0.081647,
+    "epa_var_P": 0.075723,
+    "epa_var_A": 0.066915,
+    "epa_var_total": 0.224285,
+    "mean_axis_cosim": 0.022192,
+    "max_axis_cosim": 0.360964,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.6684
+        ],
+        [
+          "healthy_sick",
+          -0.6462
+        ],
+        [
+          "deep_shallow",
+          0.4632
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.6001
+        ],
+        [
+          "rich_poor",
+          -0.5562
+        ],
+        [
+          "strong_weak",
+          -0.3608
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          0.6078
+        ],
+        [
+          "colorful_bland",
+          0.4445
+        ],
+        [
+          "clean_dirty",
+          -0.3351
+        ]
+      ]
+    ],
+    "step": 256,
+    "npz_file": "partA_step256.npz"
+  },
+  {
+    "label": "pythia@step512",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step512",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 175.2,
+    "epa_var_E": 0.081633,
+    "epa_var_P": 0.075577,
+    "epa_var_A": 0.067075,
+    "epa_var_total": 0.224285,
+    "mean_axis_cosim": 0.022356,
+    "max_axis_cosim": 0.362844,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          0.6763
+        ],
+        [
+          "healthy_sick",
+          0.6682
+        ],
+        [
+          "rich_poor",
+          -0.4316
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.6274
+        ],
+        [
+          "rich_poor",
+          -0.5588
+        ],
+        [
+          "healthy_sick",
+          -0.3097
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.5426
+        ],
+        [
+          "colorful_bland",
+          -0.4085
+        ],
+        [
+          "sharp_dull",
+          0.3672
+        ]
+      ]
+    ],
+    "step": 512,
+    "npz_file": "partA_step512.npz"
+  },
+  {
+    "label": "pythia@step1000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step1000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 176.1,
+    "epa_var_E": 0.08077,
+    "epa_var_P": 0.076151,
+    "epa_var_A": 0.069175,
+    "epa_var_total": 0.226096,
+    "mean_axis_cosim": 0.022405,
+    "max_axis_cosim": 0.347522,
+    "top_loadings": [
+      [
+        [
+          "strong_weak",
+          -0.675
+        ],
+        [
+          "healthy_sick",
+          -0.6629
+        ],
+        [
+          "deep_shallow",
+          0.4417
+        ]
+      ],
+      [
+        [
+          "deep_shallow",
+          -0.5832
+        ],
+        [
+          "rich_poor",
+          -0.576
+        ],
+        [
+          "strong_weak",
+          -0.3794
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.5596
+        ],
+        [
+          "familiar_strange",
+          0.417
+        ],
+        [
+          "sharp_dull",
+          0.3891
+        ]
+      ]
+    ],
+    "step": 1000,
+    "npz_file": "partA_step1000.npz"
+  },
+  {
+    "label": "pythia@step2000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step2000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 15.5,
+    "epa_var_E": 0.082051,
+    "epa_var_P": 0.074576,
+    "epa_var_A": 0.069035,
+    "epa_var_total": 0.225662,
+    "mean_axis_cosim": 0.023868,
+    "max_axis_cosim": 0.336887,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          0.5848
+        ],
+        [
+          "healthy_sick",
+          -0.5686
+        ],
+        [
+          "rich_poor",
+          0.5503
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.4871
+        ],
+        [
+          "healthy_sick",
+          0.4589
+        ],
+        [
+          "rich_poor",
+          0.4574
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          -0.4891
+        ],
+        [
+          "sharp_dull",
+          0.4674
+        ],
+        [
+          "clean_dirty",
+          0.4027
+        ]
+      ]
+    ],
+    "step": 2000,
+    "npz_file": "partA_step2000.npz"
+  },
+  {
+    "label": "pythia@step4000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step4000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 20.3,
+    "epa_var_E": 0.082943,
+    "epa_var_P": 0.074717,
+    "epa_var_A": 0.070095,
+    "epa_var_total": 0.227755,
+    "mean_axis_cosim": 0.026942,
+    "max_axis_cosim": 0.339815,
+    "top_loadings": [
+      [
+        [
+          "healthy_sick",
+          0.5982
+        ],
+        [
+          "strong_weak",
+          0.5832
+        ],
+        [
+          "deep_shallow",
+          -0.5759
+        ]
+      ],
+      [
+        [
+          "free_bound",
+          0.4792
+        ],
+        [
+          "strong_weak",
+          -0.4543
+        ],
+        [
+          "rich_poor",
+          -0.4245
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          0.5202
+        ],
+        [
+          "familiar_strange",
+          -0.4493
+        ],
+        [
+          "clean_dirty",
+          -0.3695
+        ]
+      ]
+    ],
+    "step": 4000,
+    "npz_file": "partA_step4000.npz"
+  },
+  {
+    "label": "pythia@step8000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step8000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 19.5,
+    "epa_var_E": 0.080589,
+    "epa_var_P": 0.07601,
+    "epa_var_A": 0.070694,
+    "epa_var_total": 0.227293,
+    "mean_axis_cosim": 0.030909,
+    "max_axis_cosim": 0.346054,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          -0.654
+        ],
+        [
+          "rich_poor",
+          -0.528
+        ],
+        [
+          "healthy_sick",
+          0.4218
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.5455
+        ],
+        [
+          "young_old",
+          -0.4282
+        ],
+        [
+          "healthy_sick",
+          0.4183
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          0.5295
+        ],
+        [
+          "hard_soft",
+          0.4327
+        ],
+        [
+          "clean_dirty",
+          -0.4098
+        ]
+      ]
+    ],
+    "step": 8000,
+    "npz_file": "partA_step8000.npz"
+  },
+  {
+    "label": "pythia@step16000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step16000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 19.9,
+    "epa_var_E": 0.083114,
+    "epa_var_P": 0.076763,
+    "epa_var_A": 0.068745,
+    "epa_var_total": 0.228622,
+    "mean_axis_cosim": 0.035496,
+    "max_axis_cosim": 0.339379,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          0.6391
+        ],
+        [
+          "rich_poor",
+          0.5477
+        ],
+        [
+          "free_bound",
+          -0.4995
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.6177
+        ],
+        [
+          "healthy_sick",
+          0.5017
+        ],
+        [
+          "young_old",
+          -0.4105
+        ]
+      ],
+      [
+        [
+          "healthy_sick",
+          -0.5278
+        ],
+        [
+          "sharp_dull",
+          0.4323
+        ],
+        [
+          "hot_cold",
+          0.3736
+        ]
+      ]
+    ],
+    "step": 16000,
+    "npz_file": "partA_step16000.npz"
+  },
+  {
+    "label": "pythia@step32000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step32000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 19.3,
+    "epa_var_E": 0.082528,
+    "epa_var_P": 0.07641,
+    "epa_var_A": 0.067809,
+    "epa_var_total": 0.226747,
+    "mean_axis_cosim": 0.035019,
+    "max_axis_cosim": 0.332811,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          -0.6214
+        ],
+        [
+          "rich_poor",
+          -0.5335
+        ],
+        [
+          "free_bound",
+          0.421
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.6223
+        ],
+        [
+          "healthy_sick",
+          0.523
+        ],
+        [
+          "free_bound",
+          -0.3677
+        ]
+      ],
+      [
+        [
+          "sharp_dull",
+          0.602
+        ],
+        [
+          "hard_soft",
+          0.3959
+        ],
+        [
+          "heavy_light",
+          0.3553
+        ]
+      ]
+    ],
+    "step": 32000,
+    "npz_file": "partA_step32000.npz"
+  },
+  {
+    "label": "pythia@step64000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step64000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 19.5,
+    "epa_var_E": 0.082816,
+    "epa_var_P": 0.0754,
+    "epa_var_A": 0.067546,
+    "epa_var_total": 0.225762,
+    "mean_axis_cosim": 0.03337,
+    "max_axis_cosim": 0.326198,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          -0.646
+        ],
+        [
+          "rich_poor",
+          -0.5463
+        ],
+        [
+          "free_bound",
+          0.4345
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.6212
+        ],
+        [
+          "healthy_sick",
+          0.5882
+        ],
+        [
+          "free_bound",
+          -0.4036
+        ]
+      ],
+      [
+        [
+          "active_passive",
+          0.512
+        ],
+        [
+          "fast_slow",
+          -0.3996
+        ],
+        [
+          "colorful_bland",
+          -0.3874
+        ]
+      ]
+    ],
+    "step": 64000,
+    "npz_file": "partA_step64000.npz"
+  },
+  {
+    "label": "pythia@step128000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step128000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 21.1,
+    "epa_var_E": 0.082414,
+    "epa_var_P": 0.076701,
+    "epa_var_A": 0.06723,
+    "epa_var_total": 0.226346,
+    "mean_axis_cosim": 0.031908,
+    "max_axis_cosim": 0.324856,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          -0.6348
+        ],
+        [
+          "rich_poor",
+          -0.5133
+        ],
+        [
+          "free_bound",
+          0.4116
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.6873
+        ],
+        [
+          "healthy_sick",
+          0.6175
+        ],
+        [
+          "free_bound",
+          -0.3562
+        ]
+      ],
+      [
+        [
+          "hard_soft",
+          0.4473
+        ],
+        [
+          "heavy_light",
+          0.4047
+        ],
+        [
+          "sharp_dull",
+          0.3705
+        ]
+      ]
+    ],
+    "step": 128000,
+    "npz_file": "partA_step128000.npz"
+  },
+  {
+    "label": "pythia@step143000",
+    "model_id": "EleutherAI/pythia-1.4b",
+    "revision": "step143000",
+    "d_model": 2048,
+    "n_params_M": 1414.6,
+    "n_axes": 18,
+    "axis_names": [
+      "active_passive",
+      "big_small",
+      "clean_dirty",
+      "colorful_bland",
+      "deep_shallow",
+      "familiar_strange",
+      "fast_slow",
+      "free_bound",
+      "good_bad",
+      "hard_soft",
+      "healthy_sick",
+      "heavy_light",
+      "hot_cold",
+      "natural_artificial",
+      "rich_poor",
+      "sharp_dull",
+      "strong_weak",
+      "young_old"
+    ],
+    "load_time_s": 19.1,
+    "epa_var_E": 0.082323,
+    "epa_var_P": 0.076759,
+    "epa_var_A": 0.067111,
+    "epa_var_total": 0.226193,
+    "mean_axis_cosim": 0.031633,
+    "max_axis_cosim": 0.325504,
+    "top_loadings": [
+      [
+        [
+          "deep_shallow",
+          -0.6389
+        ],
+        [
+          "rich_poor",
+          -0.5208
+        ],
+        [
+          "free_bound",
+          0.4154
+        ]
+      ],
+      [
+        [
+          "strong_weak",
+          0.7081
+        ],
+        [
+          "healthy_sick",
+          0.5841
+        ],
+        [
+          "free_bound",
+          -0.3729
+        ]
+      ],
+      [
+        [
+          "heavy_light",
+          0.5867
+        ],
+        [
+          "rich_poor",
+          -0.4133
+        ],
+        [
+          "hard_soft",
+          0.3812
+        ]
+      ]
+    ],
+    "step": 143000,
+    "npz_file": "partA_step143000.npz"
+  }
+]

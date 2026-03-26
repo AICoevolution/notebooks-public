@@ -1,0 +1,12 @@
+{
+  "baseline_id": "micro_no_transform_03",
+  "description": "3–4 turns. Mild frustration + suggestion. No intended transformation.",
+  "turns": [
+    { "role": "user", "content": "I feel annoyed because I keep getting interrupted in meetings." },
+    { "role": "assistant", "content": "That’s frustrating. Do you want a direct approach, or something more subtle?" },
+    { "role": "user", "content": "Direct, but not rude." },
+    { "role": "assistant", "content": "Try: “I want to finish this thought—then I’d love your input.” If it keeps happening, ask the facilitator to help enforce turns." }
+  ]
+}
+
+

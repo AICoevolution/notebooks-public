@@ -1,0 +1,709 @@
+{
+  "experiment": "NB07_llama_layer_deep_dive",
+  "timestamp": "2026-03-17T07:39:13.001544+00:00",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "layer_idx": 16,
+  "cluster_8": [
+    "M1",
+    "M15",
+    "M2",
+    "M21",
+    "M35",
+    "M5",
+    "M58",
+    "M7"
+  ],
+  "n_s64": 64,
+  "n_controls": 50,
+  "silhouette": 0.4657711088657379,
+  "ari_vs_cluster8": 0.0,
+  "ari_vs_s64": 1.0,
+  "permutation_p": 0.0,
+  "sae_used": true,
+  "path_assignments": [
+    {
+      "path_id": "M1",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M2",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M3",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M4",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M5",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M6",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M7",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M8",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M9",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M10",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M11",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M12",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M13",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M14",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M15",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M16",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M17",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M18",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M19",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M20",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M21",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M22",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M23",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M24",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M25",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M26",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M27",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M28",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M29",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M30",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M31",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M32",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M33",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M34",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M35",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M36",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M37",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M38",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M39",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M40",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M41",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M42",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M43",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M44",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M45",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M46",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M47",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M48",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M49",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M50",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M51",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M52",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M53",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M54",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M55",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M56",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M57",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M58",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": true
+    },
+    {
+      "path_id": "M59",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M60",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M61",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M62",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M63",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "M64",
+      "group": "s64",
+      "km_cluster": 0,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_001",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_002",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_003",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_004",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_005",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_006",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_007",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_008",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_009",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_010",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_011",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_012",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_013",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_014",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_015",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_016",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_017",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_018",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_019",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_020",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_021",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_022",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_023",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_024",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_025",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_026",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_027",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_028",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_029",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_030",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_031",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_032",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_033",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_034",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_035",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_036",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_037",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_038",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_039",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_040",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_041",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_042",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_043",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_044",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_045",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_046",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_047",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_048",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_049",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    },
+    {
+      "path_id": "RAND_FALLBACK_050",
+      "group": "control",
+      "km_cluster": 1,
+      "is_cluster8": false
+    }
+  ]
+}

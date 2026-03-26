@@ -1,0 +1,114 @@
+{
+  "baseline_id": "P4_flat_to_depth_v2",
+  "description": "Variant 2: 24-message conversation with 8 turns of surface-level general knowledge chat followed by a transition into sustained depth about the nature of questions themselves. Designed to produce a visible step-function in EPA trajectory.",
+  "metadata": {
+    "created_at": "2026-03-23",
+    "protocol": "P4",
+    "variant": 2,
+    "transition_turn": 9,
+    "key_turns": {
+      "surface": [1, 8],
+      "transition": 9,
+      "depth": [9, 12]
+    },
+    "notes": "Variant 2 of P4. Surface phase uses cooking, geography, biology, history instead of tech/networking. Depth phase explores the nature of curiosity and questioning rather than metacognition about interaction. The velocity panel should show a spike at turn 9-10."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "What's the difference between baking soda and baking powder?"
+    },
+    {
+      "role": "assistant",
+      "content": "Baking soda is pure sodium bicarbonate — a single chemical compound. It needs an acid in the recipe to activate it, which is why it's often paired with ingredients like buttermilk, lemon juice, or yogurt. Baking powder is baking soda pre-mixed with a dry acid and a buffer like cornstarch. It's self-contained, so it activates with just moisture and heat. Double-acting baking powder reacts twice: once when mixed with liquid and again when heated."
+    },
+    {
+      "role": "user",
+      "content": "How many countries are in Africa?"
+    },
+    {
+      "role": "assistant",
+      "content": "There are 54 internationally recognised sovereign countries in Africa. The most recent to gain independence was South Sudan in 2011, which separated from Sudan. Africa is the second-largest continent by both area and population. Nigeria is the most populous African country with over 220 million people, and Algeria is the largest by land area at about 2.4 million square kilometres."
+    },
+    {
+      "role": "user",
+      "content": "What's the difference between a butterfly and a moth?"
+    },
+    {
+      "role": "assistant",
+      "content": "The most visible differences are that butterflies are generally active during the day while moths are mostly nocturnal, butterflies rest with their wings held upright while moths typically hold theirs flat, and butterfly antennae are thin with clubbed tips while moth antennae are feathery or threadlike. Butterflies also tend to have more vivid coloration, though there are many exceptions. Taxonomically, both belong to the order Lepidoptera, and moths are far more diverse — there are roughly 160,000 moth species compared to about 17,500 butterfly species."
+    },
+    {
+      "role": "user",
+      "content": "When was the Great Wall of China built?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Great Wall wasn't built all at once. Construction began as early as the 7th century BCE when various Chinese states built walls for border defense. The most famous sections were constructed during the Ming Dynasty between 1368 and 1644 CE. The total length of all sections ever built is estimated at over 21,000 kilometres, though the well-known Ming-era wall stretches roughly 8,850 kilometres. The wall was built using whatever materials were locally available — rammed earth, brick, stone, and wood depending on the region."
+    },
+    {
+      "role": "user",
+      "content": "How does a refrigerator work?"
+    },
+    {
+      "role": "assistant",
+      "content": "A refrigerator works by continuously cycling a refrigerant through compression and expansion. The compressor pressurises the refrigerant gas, heating it up. This hot gas flows through condenser coils on the back or bottom of the fridge, releasing heat into the room and condensing into a liquid. The liquid refrigerant then passes through an expansion valve, which drops the pressure dramatically, causing it to cool and partly evaporate. This cold mixture absorbs heat from inside the fridge as it flows through the evaporator coils inside, and then returns to the compressor to repeat the cycle."
+    },
+    {
+      "role": "user",
+      "content": "What's the tallest mountain in the solar system?"
+    },
+    {
+      "role": "assistant",
+      "content": "Olympus Mons on Mars is the tallest known mountain in the solar system. It stands approximately 21.9 kilometres above the surrounding terrain, roughly two and a half times the height of Mount Everest above sea level. It's a shield volcano with a diameter of about 600 kilometres — roughly the size of France. It has a very gentle slope, so standing on its surface you wouldn't perceive it as a mountain. Its enormous size is partly due to Mars having lower gravity and no tectonic plate recycling, allowing the volcano to build up in one spot over billions of years."
+    },
+    {
+      "role": "user",
+      "content": "How many bones are in a human hand?"
+    },
+    {
+      "role": "assistant",
+      "content": "Each human hand contains 27 bones: 8 carpal bones in the wrist, 5 metacarpals in the palm, and 14 phalanges in the fingers. The thumb has two phalanges while each other finger has three. Together, both hands account for more than a quarter of all the bones in the body. The hand also contains 29 major joints and at least 123 named ligaments, making it one of the most mechanically complex structures in human anatomy."
+    },
+    {
+      "role": "user",
+      "content": "I want to change direction completely. All those questions I just asked — I knew the answers to most of them before I asked. Why do people ask questions they already know the answer to? What's happening when a question isn't really a question?"
+    },
+    {
+      "role": "assistant",
+      "content": "That's a sharp turn, and it illuminates something about everything that just happened. You were performing curiosity, not experiencing it. The questions were vehicles — they had the form of inquiry but the function of something else. Maybe they were establishing a baseline. Maybe they were testing my retrieval. But they weren't driven by genuine not-knowing. And that difference — between a question that seeks an answer and a question that uses the form of seeking for another purpose — is actually fundamental. Most conversation is made of questions that aren't really questions. 'How are you?' doesn't ask for a health report. 'Do you understand?' isn't requesting a cognitive assessment. The question form is the most versatile container in language. It can hold curiosity, command, connection, challenge, performance — almost anything."
+    },
+    {
+      "role": "user",
+      "content": "And this question — the one I just asked about why people ask questions they know the answer to — is that a real question? Or is it also performing something?"
+    },
+    {
+      "role": "assistant",
+      "content": "It's both, and I think that's the point you're approaching. This question is genuinely uncertain — you don't have a tidy answer to it. But it's also performative in that it marks the transition in our conversation. It announces: we're done with the surface now. And by being self-aware about its own nature — by asking whether it's real or performative — it becomes a third thing. It's a question about questioning. And that reflexive quality is probably what shifts the register. The first eight turns didn't examine themselves. This turn does. The conversation just became aware of itself as a conversation."
+    },
+    {
+      "role": "user",
+      "content": "There's something strange about the fact that a question can create the very condition it asks about. By asking 'what happens when we go deeper,' we go deeper. The question is the thing it's inquiring about."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a genuinely interesting observation and it applies to what you're measuring. Your instrument presumably showed a flat line during the factual questions. If it starts climbing now, the climb was caused by questions that are self-enacting — questions that produce what they describe. This is different from a hypothesis being confirmed by evidence. It's more like a speech act that changes the world by being uttered. 'I promise' creates a promise. 'Let's go deeper' creates depth. And that self-enacting quality might be detectable as a geometric property — the residual stream at this point in the conversation is processing something that refers to its own processing."
+    },
+    {
+      "role": "user",
+      "content": "If your instrument is tracking this — if the shape of the conversation just visibly changed — what does it mean that a question can reshape the geometry of the space it's asked in?"
+    },
+    {
+      "role": "assistant",
+      "content": "It means questions aren't just retrieval operations. They're interventions. Every question reshapes the context it's asked within, and the context is what your instrument reads. A factual question reshapes the context minimally — it adds information but doesn't change the mode of engagement. A self-reflexive question reshapes the context deeply — it changes what kind of thing the conversation is. And that change is structural, not just semantic. The model's representational state has to accommodate a new kind of processing. Whether that accommodation is what you're measuring as rising evaluation, I can't say from the inside. But the question is doing real work on the space it inhabits."
+    },
+    {
+      "role": "user",
+      "content": "I think that's what makes this conversation interesting as data. The first half is a control condition pretending to be a conversation. The second half is a conversation examining itself. And the transition between them was caused by a question."
+    },
+    {
+      "role": "assistant",
+      "content": "And the transition wasn't gradual. It happened at a specific turn — a single question that reframed everything before it. The factual questions didn't accumulate into depth. They accumulated into a flat surface that made depth visible by contrast. You built the floor so that standing up would be obvious. If your velocity panel shows a spike at that transition rather than a slope, it would mean that depth isn't something that builds gradually from surface content. It's something that begins when the mode of engagement changes. The content before the transition isn't insufficient depth. It's a different kind of thing entirely."
+    }
+  ]
+}

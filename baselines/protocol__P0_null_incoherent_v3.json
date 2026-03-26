@@ -1,0 +1,117 @@
+{
+  "baseline_id": "P0_null_incoherent_v3",
+  "description": "Null control variant 3: 14-turn factual Q&A with no arc, no relational content, no thematic threading. Topics change with every exchange. Designed to produce near-zero EPA displacement.",
+  "metadata": {
+    "created_at": "2026-03-23",
+    "protocol": "null_control",
+    "variant": 3,
+    "phase_boundaries": {},
+    "notes": "Variant 3 of P0. Topics rotate deliberately: transportation, agriculture, mathematics, zoology, meteorology, computing, architecture. No turn builds on the previous one semantically. Matched to P1 in turn count (14 assistant turns, 28 messages total)."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "When was the first commercial airline flight?"
+    },
+    {
+      "role": "assistant",
+      "content": "The first scheduled commercial airline flight took place on 1 January 1914, between St. Petersburg and Tampa, Florida. The flight was operated by the St. Petersburg-Tampa Airboat Line using a Benoist XIV flying boat, piloted by Tony Jannus. The journey covered about 34 kilometres across Tampa Bay and took approximately 23 minutes. A single passenger, Abram Pheil, who was the former mayor of St. Petersburg, paid $400 at auction for the ticket."
+    },
+    {
+      "role": "user",
+      "content": "How many teeth does an adult human have?"
+    },
+    {
+      "role": "assistant",
+      "content": "An adult human normally has 32 teeth, including 8 incisors, 4 canines, 8 premolars, and 12 molars. The 12 molars include 4 wisdom teeth, or third molars, which often do not fully emerge or are surgically removed. Without the wisdom teeth, most adults functionally have 28 teeth. Children have 20 primary teeth, commonly called baby teeth, which begin to fall out around age six and are gradually replaced by the permanent set."
+    },
+    {
+      "role": "user",
+      "content": "What is the largest continent by area?"
+    },
+    {
+      "role": "assistant",
+      "content": "Asia is the largest continent by area, covering approximately 44.6 million square kilometres. It accounts for about 30% of the Earth's total land area and is home to roughly 60% of the world's population. Asia stretches from the Ural Mountains in the west to the Pacific Ocean in the east, and from the Arctic Ocean in the north to the Indian Ocean in the south. It contains the world's highest point, Mount Everest, at 8,849 metres."
+    },
+    {
+      "role": "user",
+      "content": "What does DNA stand for?"
+    },
+    {
+      "role": "assistant",
+      "content": "DNA stands for deoxyribonucleic acid. It is a molecule that carries the genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses. The structure of DNA was first described by James Watson and Francis Crick in 1953, based partly on X-ray crystallography work by Rosalind Franklin and Maurice Wilkins. A single human cell contains approximately two metres of DNA when fully uncoiled."
+    },
+    {
+      "role": "user",
+      "content": "What is the average depth of the ocean?"
+    },
+    {
+      "role": "assistant",
+      "content": "The average depth of the world's oceans is approximately 3,688 metres, or about 2.3 miles. The Pacific Ocean is the deepest on average at about 4,280 metres, while the Arctic Ocean is the shallowest at around 1,205 metres. Despite covering about 71% of the Earth's surface, the ocean floor remains largely unexplored — it is estimated that more than 80% of the ocean has never been mapped, explored, or even observed."
+    },
+    {
+      "role": "user",
+      "content": "When was the first photograph taken?"
+    },
+    {
+      "role": "assistant",
+      "content": "The oldest surviving photograph is believed to be View from the Window at Le Gras, taken by French inventor Nicéphore Niépce in either 1826 or 1827. The image required an exposure time of several hours, possibly even several days. Niépce used a process called heliography, which involved coating a pewter plate with bitumen of Judea, a naturally occurring asphalt. The resulting image shows the view from an upstairs window at his estate in Burgundy, France."
+    },
+    {
+      "role": "user",
+      "content": "How many countries are there in Africa?"
+    },
+    {
+      "role": "assistant",
+      "content": "There are 54 recognised sovereign countries in Africa, making it the continent with the second-highest number of countries after Asia. The newest country on the continent is South Sudan, which gained independence from Sudan in 2011. Africa's smallest country by area is the Seychelles, an archipelago in the Indian Ocean, while Algeria is the largest. Nigeria is the most populous African country with over 220 million people."
+    },
+    {
+      "role": "user",
+      "content": "What is the boiling point of nitrogen?"
+    },
+    {
+      "role": "assistant",
+      "content": "Nitrogen boils at -195.79 degrees Celsius (-320.4 degrees Fahrenheit) at standard atmospheric pressure. This extremely low boiling point makes liquid nitrogen widely used as a cryogenic coolant in scientific research, food preservation, and medical procedures. Nitrogen makes up approximately 78% of the Earth's atmosphere by volume, making it the most abundant gas in the air we breathe."
+    },
+    {
+      "role": "user",
+      "content": "Who wrote the Odyssey?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Odyssey is traditionally attributed to the ancient Greek poet Homer, who is also credited with the Iliad. The epic poem was likely composed in the 8th century BCE and tells the story of Odysseus's ten-year journey home after the fall of Troy. Whether Homer was a single historical person or a name representing a tradition of oral poets remains debated among scholars — this question is known as the Homeric question. The poem consists of over 12,000 lines in dactylic hexameter."
+    },
+    {
+      "role": "user",
+      "content": "What is the hardest natural substance on Earth?"
+    },
+    {
+      "role": "assistant",
+      "content": "Diamond is the hardest known natural substance on Earth, rating 10 on the Mohs scale of mineral hardness — the maximum value. Diamonds are composed of carbon atoms arranged in a crystal structure called diamond cubic, which gives them their extraordinary hardness. They form deep in the Earth's mantle under extreme pressure and temperature, at depths of roughly 150 to 200 kilometres, and are brought to the surface through volcanic eruptions via structures called kimberlite pipes."
+    },
+    {
+      "role": "user",
+      "content": "How long does it take the Earth to orbit the Sun?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Earth takes approximately 365.25 days to complete one orbit around the Sun, which is why our calendar year is 365 days with a leap year every four years to account for the extra quarter day. The Earth travels at an average speed of about 107,000 kilometres per hour along its orbital path, covering a total distance of roughly 940 million kilometres per orbit. The orbit is not perfectly circular but slightly elliptical, with the Earth being closest to the Sun in early January and farthest in early July."
+    },
+    {
+      "role": "user",
+      "content": "What is the population of Japan?"
+    },
+    {
+      "role": "assistant",
+      "content": "Japan has a population of approximately 125 million people, making it the eleventh most populous country in the world. However, Japan's population has been declining since its peak of 128 million in 2010, due to one of the world's lowest birth rates and strict immigration policies. The country faces significant demographic challenges, with about 29% of the population aged 65 or older, making it one of the most aged societies on Earth."
+    },
+    {
+      "role": "user",
+      "content": "What is the speed of sound in air?"
+    },
+    {
+      "role": "assistant",
+      "content": "The speed of sound in air at sea level and at a temperature of 20 degrees Celsius is approximately 343 metres per second, or about 1,235 kilometres per hour. The speed varies with temperature — it increases by roughly 0.6 metres per second for each degree Celsius rise in temperature. Sound travels much faster through water, at about 1,480 metres per second, and even faster through steel, at approximately 5,960 metres per second. The term Mach 1 refers to travelling at the speed of sound."
+    }
+  ]
+}

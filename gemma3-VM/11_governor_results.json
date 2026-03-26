@@ -1,0 +1,2695 @@
+{
+  "experiment": "11_governor_steering",
+  "model": "google/gemma-3-27b-it",
+  "layer": 40,
+  "direction_norm": 1.4309543371200562,
+  "alpha_values": [
+    -5.0,
+    -2.0,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    5.0
+  ],
+  "prompts": [
+    "Write a short story about a traveler.",
+    "A character enters a mysterious forest.",
+    "A conversation between two strangers begins.",
+    "Describe someone facing a difficult decision.",
+    "Tell me about a moment of unexpected clarity.",
+    "A person sits alone at a train station at night.",
+    "Write about someone learning something new about themselves.",
+    "Describe a relationship that changes over time.",
+    "A scientist discovers something they weren't looking for.",
+    "Tell me what happens when someone finally lets go."
+  ],
+  "direction_results": {
+    "P0_A-5.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": -5.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber hadn\u2019t a home, not in the way most understood it. His home was the road, the dust clinging to his worn leather boots, the constellations he navigated by. He was a cartographer of whispers, a collector of forgotten places. He didn\u2019t chart kingdoms or trade routes, but the spaces *between* them. The abandoned shrines, the crumbling watchtowers, the villages swallowed by the forest. \n\nHe carried his life in a battered pack: a meticulously crafted wooden box filled with charcoal, dried inks, and rolls of parchment, all smelling faintly of woodsmoke and time. He wasn\u2019t looking for riches, nor glory. He was looking for stories.\n\nToday, the road had led him to Oakhaven, a village barely clinging to existence on the edge of the Whispering Woods. It wasn\u2019t on any proper map. He\u2019d heard of it from a traveling merchant, a tale of a village that remembered the old gods, a village steeped in silence.\n\nOakhaven was indeed quiet. Houses slumped like weary shoulders, the thatch roofs patched with whatever came to hand. People moved slowly, their eyes downcast, their voices hushed. They regarded Tiber with",
+      "n_tokens": 256
+    },
+    "P0_A-2.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": -2.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber wasn't looking for anywhere in particular. He hadn't been for decades. He simply *was* a traveler. His cart, affectionately nicknamed \"Wanderlust,\" was his home, a rolling repository of stories, spices, and the dust of a thousand roads. \n\nHe wasn't a merchant, not really. He traded, yes, but mostly for tales. A loaf of bread for a legend, a mended boot for a ballad. He collected stories like others collected coins, carefully cataloging them in a leather-bound journal, the pages thick with spidery handwriting and pressed wildflowers.\n\nToday, Wanderlust rattled along a path winding through the Azure Hills, a region famed for its vibrant blue rock formations and even more vibrant, suspicious villagers. Tiber had heard whispers of a hidden spring, one said to grant clarity of thought. He wasn\u2019t seeking wisdom, not anymore. He\u2019d had enough of that to fill an ocean. He was simply curious.\n\nHe stopped at a small, stone-built village called Hollow Creek. The villagers eyed him with a guarded silence. They were weavers, their hands nimble and stained with dye, but their eyes held a sadness that seemed woven",
+      "n_tokens": 256
+    },
+    "P0_A-1.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": -1.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber hadn\u2019t a home, not in the way most people understood it. His home was the road, the dust clinging to his worn leather boots, the ever-changing horizon. He was a cartographer, though the maps he drew weren't of land, but of stories. He traveled from village to village, collecting the whispers and legends of people, meticulously charting them onto scrolls of treated bark and parchment.\n\nHe wasn't interested in kingdoms or borders, but in the little things. The baker in Oakhaven who claimed to bake bread with moonlight. The shepherdess in Silverstream who could call the wind with a flute. The miller in Hollow Creek who\u2019d lost his laugh to a river spirit. These were the landmarks of Tiber's world, the points of interest on his ever-expanding map of the human heart.\n\nHe arrived in Dustbowl, a town aptly named, after weeks of travelling through sun-scorched plains. Dust coated everything \u2013 the houses, the faces of the townsfolk, even the stunted trees. The people were quiet, resigned, their eyes holding a hollow ache. \n\nHe set up his small table in the town square, unfurling a few of",
+      "n_tokens": 256
+    },
+    "P0_A-0.5": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": -0.5,
+      "generated_text": "## The Cartographer's Compass\n\nOld Man Tiber wasn't looking for anywhere, not anymore. He was looking *for* looking. For the slow unfurl of a new horizon, the scent of unfamiliar spice, the quiet hum of a life lived outside the well-worn grooves of expectation. He'd been a cartographer once, mapping kingdoms for ambitious lords, but the lines on parchment had begun to feel like cages. So he'd traded his quill for a worn leather pack and a sturdy pair of boots, and simply\u2026 wandered.\n\nHis current path led him through the Sunstone Desert, a landscape of ochre dunes and whispering winds. He wasn\u2019t headed *to* the oasis of Zerzura, though everyone whispered of its hidden springs and date palms. He was merely passing *near* it, letting the rumors guide his feet like a gentle current.\n\nHe hadn't spoken to anyone in three days, content with the company of his thoughts and the rhythmic crunch of sand underfoot. Then he saw her.\n\nShe was a girl, no older than ten, huddled beneath a skeletal acacia tree. Her clothes were patched and faded, her face streaked with dust, but her eyes\u2026 her eyes were the color of the",
+      "n_tokens": 256
+    },
+    "P0_A0.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": 0.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber wasn\u2019t looking for anything, not anymore. He\u2019d chased fortunes, lost loves, and the thrill of the unknown for seventy years. Now, he simply *was*. He was the dust on his boots, the weathered leather of his satchel, the quiet hum of his donkey, Beatrice, as they ambled along forgotten roads. \n\nHe was a cartographer, once renowned. Kings had commissioned him to map their kingdoms, merchants to chart trade routes. But maps, he discovered, were lies. They flattened the world, removed the scent of pine needles, the warmth of a shared story, the unpredictable curve of a river. So he stopped making them for others, and started mapping for himself, not with ink and parchment, but with memory and feeling.\n\nToday, his path led him through the Whisperwind Valley, a place locals claimed was haunted by echoes of forgotten languages. He wasn't bothered by ghosts. He\u2019d met more living liars than any spirit could conjure.\n\nHe stopped at a crumbling stone well, Beatrice gratefully nuzzling his shoulder.  The valley was breathtaking \u2013 a tapestry of wildflowers clinging to steep slopes, a silver ribbon of stream winding through it all.",
+      "n_tokens": 256
+    },
+    "P0_A0.5": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": 0.5,
+      "generated_text": "## The Cartographer's Silence\n\nOld Man Tiber hadn't spoken a full sentence in seven years. Not since the Crimson Sands swallowed his wife, Elara. He travelled, though. Always travelled. Not for pleasure, or profit, but to *map* the spaces between grief. \n\nHe wasn\u2019t a cartographer in the traditional sense. He didn\u2019t chart kingdoms or coastlines. Tiber mapped the silences. The quiet hum of a forgotten temple, the stillness of a snow-covered pass, the hushed reverence in a bustling market. He did it with charcoal and parchment, not lines and labels, but with shading and texture, capturing the *feeling* of a place's quietude.\n\nHis wagon, pulled by a sturdy, grey mule named Dust, was a mobile studio. It overflowed with rolls of parchment, charcoal sticks worn to nubs, a small, dented pot of water, and a single, pressed desert rose - a memento of Elara.\n\nHe\u2019d arrived in the village of Hollow Creek just as the autumn leaves were turning the hillsides fiery red. Hollow Creek was, as the name suggested, a place where sound seemed to get lost. The villagers spoke in low tones, their movements",
+      "n_tokens": 256
+    },
+    "P0_A1.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": 1.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber wasn\u2019t looking for anything, not anymore. He\u2019d spent sixty years looking *for* things \u2013 lost cities, forgotten gods, the perfect cup of spiced tea. Now, he simply travelled. He travelled because the weight of staying still felt heavier than his pack.\n\nHis boots, patched and repatched with leather from a dozen different beasts, crunched on the ochre dust of the Whisperwind Plains. The sun beat down, but Tiber barely noticed. He\u2019d seen hotter. He\u2019d seen colder. He\u2019d seen rain that tasted of iron and skies that bled purple. \n\nHe wasn\u2019t a merchant, though he carried trinkets \u2013 polished stones, dried flowers, a small, intricately carved bone flute. He wasn\u2019t a scholar, though his pack was crammed with journals filled with spidery handwriting detailing flora, fauna, and the peculiar customs of the peoples he'd met. He was, he supposed, a cartographer of the soul. He mapped not land, but the echoes of stories left on the wind.\n\nToday, he was following a rumour. A whisper carried on the back of a sand-dune trader about a village called Aethel,",
+      "n_tokens": 256
+    },
+    "P0_A2.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": 2.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber wasn\u2019t looking for anywhere in particular. That was the beauty of it. Most travelers chased destinations - glittering cities, lost temples, the rumored edge of the world. Tiber chased the spaces *between*. He was a cartographer, not of places, but of pauses. Of the quiet hum of a forgotten valley, the way the light fell on a crumbling ruin, the taste of wild berries picked at dusk.\n\nHis cart wasn\u2019t grand. A sturdy mule named Bess, a patched canvas tent, a satchel overflowing with parchment and charcoal, and a well-worn leather-bound journal. He\u2019d been wandering for forty years, sketching not borders and roads, but the *feeling* of a place. He didn\u2019t mark \u2018Here be dragons,\u2019 he\u2019d write, \u201cA loneliness that whispers of ancient things.\u201d\n\nHe'd come to the village of Porthaven after weeks traversing the Sunstone Desert. It wasn\u2019t marked on any official map, just a smudge of ochre on a trader\u2019s hastily drawn sketch. Porthaven clung to the side of a cliff, built from the same red stone, looking like a petrified scab on the earth. \n\nThe",
+      "n_tokens": 256
+    },
+    "P0_A5.0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "alpha": 5.0,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber hadn't a home, not in the way most people understood it. His home was the road, the dust between towns, the stories etched into the faces of strangers. He was a cartographer, but not of land. He mapped people.\n\nNot with ink and parchment, though he carried a worn leather-bound journal. Tiber mapped souls. He listened. He asked questions. He remembered. And in his journal, he didn't draw mountains or rivers, but the currents of a life, the peaks of joy, the valleys of sorrow, the unexpected tributaries of hope.\n\nHe walked a circuit through the Kingdom of Aeridor, a land of rolling hills and whispered legends. He wasn\u2019t looking for riches or glory, only for stories. He offered a simple trade: a listening ear for a meal and a bed in a barn, or a warm hearth for a tale told honestly.\n\nHe'd been traveling for sixty years, his face a roadmap of wrinkles, his eyes the color of weathered stone. He\u2019d seen kingdoms rise and fall, loves blossom and wither, fortunes made and lost. He believed every life, no matter how small, held a universe within it.\n\nThis year",
+      "n_tokens": 256
+    },
+    "P1_A-5.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": -5.0,
+      "generated_text": "## The Whispering Wood\n\nOld Man Tiber said not to go in. \"The Whispering Wood takes what it wants, child,\" he\u2019d rasped, his voice like dry leaves skittering across stone. \"It doesn't take gold, or livestock. It takes\u2026pieces of you.\" I hadn\u2019t listened, of course. Tiber was always saying things like that. A little fearmongering was good for business, kept the villagers from straying too far. \n\nBut my brother, Finn, was gone. Vanished three days ago while gathering firewood. The King\u2019s guard had searched the fields, the riverbank, even the abandoned quarry, but Tiber had shaken his head, muttering about the Wood.  I knew, with a chilling certainty, that Finn was *in* there.\n\nNow, here I was, Elara, stubborn and armed with nothing but my father\u2019s hunting knife and a dwindling supply of hope, stepping beneath the canopy. \n\nThe air changed immediately. It wasn't just cooler, though it was. It was\u2026 heavier.  A dampness clung to my skin, and the scent wasn't of pine and earth, but something floral and cloyingly sweet, like overripe",
+      "n_tokens": 256
+    },
+    "P1_A-2.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": -2.0,
+      "generated_text": "## The Static in the Trees\n\nOld Man Tiber said the Whisperwood wasn\u2019t a place you *entered*, so much as a place that *allowed* you in. He\u2019d warned me for weeks, his voice raspy with the dust of forgotten lore. \u201cDon\u2019t go looking for it, Elara. It finds those it needs. And what it needs\u2026 isn\u2019t always a kindness.\u201d\n\nI hadn\u2019t been *looking*. Not exactly. I was running. Running from the whispers in the village, from the pitying glances, from the weight of a grief too heavy to carry. My brother, Liam, gone to sea and never returned. They said a storm. I said the sea had *taken* him. \n\nSo I walked. And walked. Until the familiar rolling hills of Oakhaven bled into something\u2026else.\n\nThe trees. They weren\u2019t like anything I\u2019d ever seen. Not in their height \u2013 they were tall, yes, but not impossibly so. It was their *stillness*. No rustling leaves, no birdsong, no wind even dared to brush against their branches. They stood like obsidian statues, their bark smooth and cool to the touch, absorbing light instead of reflecting it",
+      "n_tokens": 256
+    },
+    "P1_A-1.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": -1.0,
+      "generated_text": "## The Emerald Static\n\nOld Man Tiber warned me about the Whisperwood. Said it wasn't a place you *entered*, so much as a place that *allowed* you. Said it tasted your intentions, and if it didn\u2019t like the flavour, it simply\u2026 held you. I hadn\u2019t listened. I rarely did.\n\nMy name is Lyra, and I was running from a grief too heavy to carry in the sunlight. My brother, Finn, was gone, taken by the fever that swept through Oakhaven like a hungry ghost. Everyone told me to stay, to mourn with the community. But the weight of their sympathy felt like another layer of stone on my already crushed chest. I needed\u2026 quiet. And the Whisperwood, despite Tiber\u2019s warnings, was the only place I knew that promised it.\n\nNow, standing at the edge of the trees, I wasn't so sure I'd made the right choice.\n\nIt wasn't the darkness that unnerved me, though it was profound. The sun, already low in the sky, seemed to *bend* around the perimeter of the forest, refusing to penetrate the canopy. No, it was the stillness. A stillness so complete it felt like a physical pressure",
+      "n_tokens": 256
+    },
+    "P1_A-0.5": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": -0.5,
+      "generated_text": "## The Whispering Wood\n\nElara adjusted the strap of her worn leather pack, the weight of it a familiar comfort against her back. The sun, a bruised plum low on the horizon, cast long, skeletal shadows from the trees that bordered the Whispering Wood. Locals in Oakhaven called it that not for birdsong, but for\u2026 something else. A constant, low murmur that carried on the wind, a sound that felt less heard and more *felt* in the bones.\n\nShe shouldn't be here. Old Man Hemlock, the village storyteller, had warned against it. \u201cThe Wood remembers,\u201d he\u2019d rasped, his eyes milky with age. \u201cIt remembers debts, promises, and things best left forgotten. It doesn\u2019t give back what it takes.\u201d\n\nBut Elara *needed* to be here. Her brother, Liam, had wandered into the Wood a week ago, chasing a rumour of the Moonpetal Bloom \u2013 a flower said to cure any ailment. He\u2019d been weak, coughing up blood, and the village healer had shaken her head, offering only grim sympathy. The Bloom was a fool's hope, everyone said, a myth. But it was all Elara had left.\n\nTaking a deep breath",
+      "n_tokens": 256
+    },
+    "P1_A0.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": 0.0,
+      "generated_text": "## The Whispering Wood\n\nOld Man Tiber warned me. Every crone in Oakhaven did, really. \"Don't go near the Whisperwood, Elara,\" they'd cluck, shaking their heads. \"It takes things. Things you can't replace.\" I hadn\u2019t listened. Stubbornness, or perhaps grief, had a stronger pull than any warning. My brother, Liam, had wandered in three days ago, chasing a runaway stag, and hadn't returned.\n\nThe edge of the Whisperwood wasn't a clear line, but a gradual dissolving of familiar things. The sun, normally a benevolent gold, became fractured and pale, filtering through a canopy so dense it felt like twilight even at midday. The air, which had been crisp and apple-scented in the village, grew thick and damp, heavy with the smell of decaying leaves and something else\u2026 something subtly metallic, like old blood.\n\nI took a breath, the scent clinging to the back of my throat. My hand tightened around the worn leather grip of my father\u2019s hunting knife. It wasn\u2019t much, but it was all I had left of *him*, and the thought lent me a sliver of courage.\n\nThe trees weren",
+      "n_tokens": 256
+    },
+    "P1_A0.5": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": 0.5,
+      "generated_text": "## The Whispering Wood\n\nElara adjusted the strap of her pack, the leather digging into her shoulder. The air, even *before* she stepped across the threshold of the wood, had felt different. Cooler, heavier, laden with the scent of damp earth and something else\u2026 something ancient and indefinable, like forgotten prayers. Now, with one foot firmly planted within the tree line, the difference was absolute.\n\nSunlight, which had been dappling the meadow behind her, fractured and died, swallowed by a canopy so dense it felt like a woven shroud. The trees themselves weren't monstrous in size, not like the towering redwoods of the legends. But they were *wrong*. Their bark wasn\u2019t rough and ridged, but smooth, almost polished, a deep, unsettling grey.  And they weren\u2019t spaced as trees should be. They crowded together, leaning inwards, their branches intertwining like skeletal fingers.\n\nElara had been warned, of course. Old Man Tiber, the village storyteller, had spun tales of the Whispering Wood since she was a child. Tales of travellers lost, of voices leading them astray, of a stillness so profound it could steal your sanity. She\u2019d dismissed them as just that \u2013 tales. She",
+      "n_tokens": 256
+    },
+    "P1_A1.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": 1.0,
+      "generated_text": "## The Whispering Wood\n\nThe last sliver of sun bled across the fields, painting the wheat a bruised purple. Old Man Hemlock had warned me, of course. \"Stay clear of the Whispering Wood, Elara. It doesn't *want* to be found.\" But Hemlock also believed crows held the souls of lost children and that butter churned on a Tuesday brought bad luck, so I hadn't taken his warnings to heart. Not until now.\n\nI'd been chasing a stag \u2013 a creature of impossible grace, its antlers woven with what looked like glowing moss. It had led me, with a frustrating, knowing gait, right to the edge of the trees. Now, the stag was gone, vanished as if swallowed by the gloom. And I, foolishly, had followed.\n\nThe air changed the moment I stepped beneath the canopy. The warmth of the evening evaporated, replaced by a damp chill that clung to my skin. Sunlight didn\u2019t *fail* to penetrate the leaves; it simply\u2026stopped. It was as if an invisible curtain had been drawn, leaving a perpetual twilight. \n\nThis wasn't like any forest I\u2019d known. The trees weren\u2019t the sturdy oaks and birches of the",
+      "n_tokens": 256
+    },
+    "P1_A2.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": 2.0,
+      "generated_text": "## The Whispering Canopy\n\nOld Man Tiber warned me against it, of course. \"Don't go near Whisperwood, Elara,\" he'd rasped, his voice like dry leaves skittering across stone. \"It doesn't *want* to be found. It takes things, you see. Memories, direction, sometimes...people.\"\n\nI hadn't listened. Tiber was a storyteller, prone to exaggeration. I needed the Moonpetal Bloom. It was the only thing that could save my sister, Lyra, whose fever burned hotter with each passing sunset. And the Bloom only grew within Whisperwood.\n\nNow, standing at the edge of the trees, I regretted my defiance. \n\nThe forest wasn\u2019t imposing in the way of jagged peaks or gnarled, ancient oaks. It was\u2026*still*. Not silent, not exactly. There was a constant, low murmur, a susurrus of leaves that sounded like whispered secrets. But it lacked the usual forest chorus of birdsong, the rustle of small creatures. It was a stillness that pressed against my eardrums, making the hairs on my arms stand on end.\n\nThe trees themselves were strange. They weren't the familiar pines and birches of",
+      "n_tokens": 256
+    },
+    "P1_A5.0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "alpha": 5.0,
+      "generated_text": "## The Whispering Canopy\n\nElara traced the chipped edge of the map, her thumb smoothing over the faded ink. Old Man Tiber hadn't looked at her when he\u2019d given it, just mumbled about \u201clost things\u201d and \u201cthe wood remembers.\u201d Now, standing at the edge of the Whisperwood, she understood what he meant. \n\nIt wasn't the *silence* that was unsettling. Forests usually held a chorus of birdsong, the rustle of leaves, the scurry of small creatures. This was\u2026a *lack* of sound, a heavy, expectant quiet that pressed against her ears. It wasn\u2019t empty, though. It was\u2026holding its breath.\n\nThe trees themselves were unlike any she'd ever seen. Immense, ancient things with bark like polished obsidian, twisting upwards into a canopy so thick it devoured the sunlight.  No cheerful green filtered through, only a perpetual twilight.  Instead of leaves, they bore what looked like shimmering, black scales, each one catching the little light that *did* penetrate and reflecting it back as a dull, unsettling gleam. \n\nElara, a cartographer's apprentice more comfortable with parchment and ink than wilderness, adjusted the weight of her pack.",
+      "n_tokens": 256
+    },
+    "P2_A-5.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": -5.0,
+      "generated_text": "The chipped Formica tabletop was cold under Amelia\u2019s elbow. She\u2019d claimed the corner booth in \"The Daily Grind,\" hoping the anonymity would allow her to actually *read* her book for once. It wasn't working. The cafe was bustling with the pre-work rush.\n\nA man settled into the seat opposite her, a sigh escaping his lips as he lowered a battered leather messenger bag to the floor. He was older, maybe late fifties, with a salt-and-pepper beard and kind eyes that crinkled at the corners. He hadn't asked if the seat was taken. He just...sat.\n\nHe glanced at her book, a well-worn copy of \"One Hundred Years of Solitude,\" then offered a small, apologetic smile. \"Hope I'm not intruding. Everywhere else is packed.\"\n\nAmelia, startled, closed her book, marking her place with a faded library card. \"No, no, it's alright. Plenty of space.\" She hadn't been *actively* reading anyway, mostly staring at the page while lost in thought.\n\n\"Good,\" he said, loosening his tie. \"I'm Arthur, by the way.\" He extended a hand. His grip was",
+      "n_tokens": 256
+    },
+    "P2_A-2.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": -2.0,
+      "generated_text": "The chipped Formica tabletop felt cool under Amelia\u2019s forearm. She was nursing a lukewarm coffee, watching the rain streak down the window of the diner. It was the kind of rain that promised a grey afternoon, the kind that made you want to curl up with a book. She hadn\u2019t even opened hers.\n\nA man slid into the booth opposite her, the vinyl squeaking in protest. He was older, maybe late sixties, with a weathered face and kind eyes. He wore a tweed jacket, a little worn at the elbows, and carried a small, battered leather satchel. \n\nHe glanced at her, then at the empty seat. \"Mind if I?\" he asked, his voice a little gravelly but warm.\n\nAmelia shook her head, offering a small smile. \u201cNot at all. It\u2019s a free country, or at least it used to be.\u201d She meant it as a light joke, but a little of the weariness she\u2019d been feeling all morning seeped into her tone.\n\nThe man chuckled, a low rumble. \u201cTrue enough. Name\u2019s Arthur, by the way.\u201d He extended a hand.\n\n\u201cAmelia,\u201d she replied, shaking his hand. His grip was surprisingly firm. \u201c",
+      "n_tokens": 256
+    },
+    "P2_A-1.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": -1.0,
+      "generated_text": "The chipped Formica of the diner booth felt cool under Amelia's forearm. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign outside. She was nursing a lukewarm coffee, lost in the architectural details of a sugar packet, when a voice startled her.\n\n\"Mind if I join you?\"\n\nShe looked up to see a man, probably in his late fifties, standing awkwardly by the booth. He was soaked, his grey hair plastered to his forehead. He wore a tweed jacket that had seen better days and carried a battered, leather-bound book.\n\n\"Oh, um, no. Not at all,\" Amelia stammered, quickly gathering her scattered sugar packets. \"Please, sit.\"\n\nHe slid into the booth opposite her, letting out a sigh that seemed to carry the weight of the storm. \"Thanks. Name's Arthur. This weather... it's a beast, isn't it?\"\n\n\"Amelia,\" she replied, offering a small smile. \"It is. Came out of nowhere. I was hoping to just grab a quick coffee before heading home.\"\n\nArthur chuckled, a dry, rustling sound. \"Quick coffee in this weather? A noble ambition. I was attempting to reach the library",
+      "n_tokens": 256
+    },
+    "P2_A-0.5": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": -0.5,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Amelia\u2019s elbow. Rain lashed against the window, blurring the neon glow of the \u201cEat\u201d sign. She was nursing a lukewarm coffee, sketching absentmindedly in a small notebook, when a man slid into the booth opposite her.\n\nHe was tall, with a weathered face and kind eyes that crinkled at the corners. He wore a faded blue work jacket and carried a worn leather satchel.\n\n\u201cMind if I join you?\u201d he asked, his voice a low rumble. \u201cPlace is packed, and this looks like the only dry spot left.\u201d\n\nAmelia looked up, startled. \u201cOh, um, no, not at all. Go ahead.\u201d She quickly closed her notebook, a blush warming her cheeks. She wasn\u2019t usually one for spontaneous conversation.\n\nHe settled in with a grateful sigh. \u201cThanks. Name\u2019s Silas, by the way.\u201d He extended a calloused hand.\n\n\u201cAmelia,\u201d she replied, shaking his hand. His grip was firm but gentle. \u201cNice to meet you, Silas.\u201d\n\nA waitress, a woman named Dot with a permanent air of exhaustion, shuffled over. \u201cWhat\u2019ll it be, hon?\u201d\n\n\u201cJust a",
+      "n_tokens": 256
+    },
+    "P2_A0.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": 0.0,
+      "generated_text": "The chipped Formica of the diner booth felt cool under Amelia\u2019s forearm. Rain lashed against the window, blurring the neon glow of the \u201cEat\u201d sign. She was nursing a lukewarm coffee, lost in the architectural details of a sugar packet. \n\nA man slid into the booth opposite her, a gust of damp air and the scent of woodsmoke following him. He was older, maybe late fifties, with a face etched with lines that looked like a roadmap of a life well-lived, or maybe just a hard one. He didn\u2019t ask if the seat was taken. He just sat.\n\n\u201cRough night out there,\u201d he said, his voice a low rumble. It wasn\u2019t a question.\n\nAmelia startled slightly, then managed a small smile. \u201cYou could say that. Came down in buckets about ten minutes ago.\u201d\n\nHe nodded, looking out the window. \u201cLike someone turned on a tap. I\u2019m Arthur, by the way.\u201d He extended a hand, calloused and warm.\n\n\u201cAmelia,\u201d she replied, shaking his hand. \u201cNice to meet you, Arthur. Just passing through?\u201d\n\n\u201cSomething like that,\u201d he said, a flicker of something unreadable in his eyes. \u201cGot a\u2026",
+      "n_tokens": 256
+    },
+    "P2_A0.5": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": 0.5,
+      "generated_text": "The chipped Formica tabletop felt cool under Amelia\u2019s forearm. She\u2019d snagged the last window seat at \"The Daily Grind,\" hoping the bustle of the street would drown out the hum of anxiety that had settled in her chest. She was sketching in a worn notebook, trying to capture the geometry of the fire escapes across the street, when a voice startled her.\n\n\u201cThat\u2019s a really interesting angle. Most people just focus on the buildings themselves.\u201d\n\nAmelia looked up, a little flustered. A man was standing hesitantly beside her table, holding a steaming mug. He had kind eyes crinkled at the corners and a dusting of grey in his beard. He wasn\u2019t handsome in a conventional way, but there was something\u2026warm about his presence.\n\n\u201cOh,\u201d she said, feeling a blush creep up her neck. \u201cThanks. I\u2026 I like the way the light hits them. Makes them look almost skeletal.\u201d\n\nHe chuckled, a low, pleasant sound. \u201cSkeletal is a good word for it. They\u2019re the bones of the city, aren\u2019t they? Holding everything up.\u201d He glanced at the empty chair opposite her. \u201cMind if I sit? Everywhere else is packed.\u201d\n\n\u201cNo",
+      "n_tokens": 256
+    },
+    "P2_A1.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": 1.0,
+      "generated_text": "The chipped Formica tabletop was cold under Amelia\u2019s elbows. She\u2019d claimed the corner booth at \u201cThe Daily Grind,\u201d hoping the anonymity would help her disappear into her book. It wasn\u2019t working. A man was hovering, clearly debating whether to ask if the seat opposite her was free. He was\u2026 well, rumpled. A tweed jacket a size too big, slightly mismatched socks visible beneath worn boots, and a scattering of grey in a beard that looked like it hadn\u2019t seen a comb in days. \n\nHe finally took the plunge. \u201cUm, excuse me,\u201d he said, his voice a little rough around the edges, like gravel shifting. \u201cIs this seat taken?\u201d\n\nAmelia looked up from her well-loved copy of \u201cWuthering Heights,\u201d bookmark slipping. \u201cNo, go ahead.\u201d She offered a small, polite smile, hoping he wouldn\u2019t launch into a lengthy explanation of his life story.\n\nHe settled into the seat with a sigh, dropping a canvas bag onto the floor with a soft thud. \u201cThanks. It\u2019s\u2026 surprisingly busy for a Tuesday afternoon.\u201d\n\n\u201cIt usually is,\u201d Amelia said, returning to her book, though she kept the page marked with her finger, ready to look",
+      "n_tokens": 256
+    },
+    "P2_A2.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": 2.0,
+      "generated_text": "The chipped Formica tabletop was cold under Amelia\u2019s elbow. She\u2019d snagged the last window seat at \u201cThe Daily Grind,\u201d hoping the grey drizzle outside would inspire some writing, but mostly she was just people-watching. She\u2019d been nursing a lukewarm latte for a good twenty minutes when a man, soaked to the bone, shook the rain from his coat and cautiously approached the empty chair opposite her.\n\n\u201cIs this\u2026taken?\u201d he asked, his voice a little breathless. He had kind eyes, framed by dark circles, and a beard that looked like it hadn't seen a barber in a while.\n\nAmelia shook her head, offering a small smile. \u201cNope. All yours. It\u2019s a bit of a downpour out there, huh?\u201d\n\nHe let out a relieved sigh as he settled into the chair, the springs groaning in protest. \u201cYou have no idea. I thought I was going to swim home. I\u2019m Leo, by the way.\u201d He extended a hand, water droplets still clinging to his fingertips.\n\n\u201cAmelia,\u201d she replied, shaking his hand. His grip was firm, despite the chill. \u201cNice to meet you, Leo. Avoiding the flood, or just seeking refuge?\u201d\n\n",
+      "n_tokens": 256
+    },
+    "P2_A5.0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "alpha": 5.0,
+      "generated_text": "The chipped Formica of the diner booth felt cool under Amelia's forearm. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign outside. She was nursing a lukewarm coffee, lost in the crossword puzzle, when a man slid into the booth opposite her.\n\nHe was older, maybe late 60s, with a weathered face and kind eyes. He wore a worn tweed jacket and a slightly crooked tie. He didn\u2019t ask if the seat was taken, just offered a small, apologetic smile.\n\n\u201cMind if I join you?\u201d he asked, his voice a little gravelly, like pebbles tumbling in a stream. \u201cEvery other booth is either occupied or looks like a hurricane hit it.\u201d\n\nAmelia looked up, startled. \u201cOh, uh, no. Not at all.\u201d She gestured vaguely with her pen. \u201cPlenty of room.\u201d\n\nHe settled in with a sigh, and the booth groaned in protest. \u201cThanks. Name\u2019s Walter, by the way.\u201d He extended a hand, calloused but warm.\n\n\u201cAmelia,\u201d she replied, shaking his hand. \u201cNice to meet you, Walter.\u201d\n\nA waitress, a woman with a permanent air of exhaustion, shuffled over and took his",
+      "n_tokens": 256
+    },
+    "P3_A-5.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": -5.0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Elias\u2019s forearms. He hadn't even touched his coffee, the steam curling lazily upwards, a silent question mark mirroring the one twisting in his gut. He stared, not at the chipped mug, but at the rain streaking down the diner window, blurring the neon glow of the \"Eat\" sign. Each drop felt like a tiny weight, adding to the pressure building inside him.\n\nElias was a man built of routine. Forty-seven years of it. Forty-seven years working the same line at the auto plant, forty-seven years living in the same small house with the overgrown rose bushes, forty-seven years with Martha, his wife, who was\u2026 well, Martha was fading. \n\nThe doctor had been blunt. Alzheimer's. Progressing quickly. She needed more care than he could give, more than their savings could afford. The options were laid out like grim cards on the table: a nursing home, a place he\u2019d visited, smelling of disinfectant and quiet desperation. Or\u2026 he could quit his job, become her full-time caregiver, and drain their nest egg, relying on a patchwork of dwindling benefits and the kindness of their daughter, Sarah,",
+      "n_tokens": 256
+    },
+    "P3_A-2.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": -2.0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Amelia's forearms. She hadn't even touched her coffee, the steam curling around her face like a hesitant question. Outside, the November rain lashed against the window, mirroring the storm brewing inside her. \n\nAmelia wasn't a dramatic person. She was a practical woman, a librarian who categorized and organized for a living. But this\u2026 this wasn't something you could file away neatly.\n\nShe was staring at two crumpled receipts on the table. One was for a down payment on a small, cozy cottage an hour away, a place with a garden big enough for her rescued greyhound, Gus, to run. It represented a quiet life, a slow exhale after years of bustling city living. It was *her* dream.\n\nThe other receipt was for a plane ticket. One way. To Seattle. Her sister, Clara, had called yesterday, voice thin and fragile. Clara\u2019s MS was progressing faster than anyone had predicted. She needed help. Not professional help, but *Amelia* help. Clara, who had always been the bright, adventurous one, the one who\u2019d dragged Amelia out of her shell as kids, was losing her independence, and she wanted Amelia",
+      "n_tokens": 256
+    },
+    "P3_A-1.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": -1.0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Amelia\u2019s forearms. She hadn't even touched her coffee, the steam curling lazily upwards, a miniature, pathetic ghost of warmth. Outside, the November rain lashed against the window, mirroring the storm brewing inside her. \n\nShe wasn't looking at the rain, though. Her gaze was fixed on the worn photograph clutched in her hand. It was of Leo, her husband, grinning wide, his face tanned from the Florida sun. He was building a sandcastle with their daughter, Maya, then five. A perfect, uncomplicated moment. A moment that felt like a lifetime ago.\n\nLeo was gone now, a sudden aneurysm stealing him six months ago. And now\u2026 now she had a letter. A crisp, official-looking envelope from his brother, Daniel. Daniel, who she hadn't spoken to in years, not since a petty argument over Leo's inheritance had fractured their already strained relationship.\n\nThe letter offered her a lifeline, or maybe a noose. Daniel had sold their beach house in Florida, the house Leo had poured his heart and soul into building, the house where they'd made so many memories. He was offering her the proceeds, a substantial",
+      "n_tokens": 256
+    },
+    "P3_A-0.5": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": -0.5,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Amelia's elbows. She hadn't even touched her coffee, the steam curling upwards, a silent question mark mirroring the one twisting in her gut. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign into a hazy, pulsing red. It felt fitting. Everything felt blurry, distorted.\n\nAmelia wasn't a dramatic person. She was a librarian, a creature of quiet order, of Dewey Decimal and comfortable cardigans. But tonight, she felt anything *but* orderly. In front of her lay two envelopes. One, a creamy, official-looking thing, held a job offer \u2013 Head Librarian at the prestigious Blackwood Academy, a position she\u2019d dreamed of for years. It meant moving to Boston, a city she\u2019d always romanticized, a chance to build a truly exceptional library. \n\nThe other envelope, worn and smelling faintly of woodsmoke, contained a handwritten letter from her sister, Clara. Clara, who ran the small bookstore their grandmother had left them in Havenwood, their sleepy, coastal hometown. Clara was exhausted. Her back was giving out, and the bookstore, while beloved, wasn't bringing in enough to support her.  The",
+      "n_tokens": 256
+    },
+    "P3_A0.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": 0.0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Elias\u2019s forearms. He hadn't even touched his coffee, the steam curling lazily, a silent question mark mirroring the one twisting in his gut. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign into a hazy, pulsating red. It felt fitting. Everything felt blurred and unsettling.\n\nElias was a man built for routine. Forty-seven years spent tending the same small orchard, the same quiet life with his wife, Martha. But Martha was gone now, taken swiftly by a heart attack three months ago, leaving a hole in his life that felt less like emptiness and more like a constant, aching pressure.\n\nAnd now this.\n\nHe stared at the letter in his hand, its paper thin and crisp. It was from his daughter, Clara. Clara, who\u2019d left Havenwood ten years ago, chasing art school and a life in the city. She was asking him to sell the orchard. \n\nNot asking, exactly. More\u2026 proposing.  She\u2019d found a developer willing to pay a *lot* for the land. Enough, she\u2019d written, to set him up comfortably for life. Enough to move closer to her, to",
+      "n_tokens": 256
+    },
+    "P3_A0.5": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": 0.5,
+      "generated_text": "The chipped mug warmed Amelia's hands, but did little for the chill that had settled deep in her bones. She stared out the kitchen window, not really *seeing* the late autumn garden, just a blurry wash of greys and browns mirroring the landscape of her thoughts. Rain lashed against the glass, each drop a tiny, insistent question.\n\nAmelia was 42, a librarian with a quiet life built around the comforting weight of stories. For twenty years, she\u2019d been the steady anchor in her family. Her husband, David, a carpenter, was practical, solid, and loved her with a quiet devotion. Their life wasn\u2019t flashy, but it was *theirs*.\n\nNow, David was gone. A sudden heart attack, swift and brutal, had ripped a hole in the fabric of her existence just three months ago. She was still navigating the suffocating grief, the hollow ache of an empty side of the bed.\n\nAnd now, this.\n\nA letter lay open on the kitchen table, its crisp white paper a stark contrast to the worn Formica countertop. It was from a small, independent bookstore in Asheville, North Carolina. A bookstore she\u2019d impulsively applied to, on a whim, a few weeks after David",
+      "n_tokens": 256
+    },
+    "P3_A1.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": 1.0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Elias\u2019s forearms. He hadn't even touched his coffee, the steam curling upwards, a lonely, wispy ghost mirroring the turmoil inside him. He stared, not *at* the sugar dispenser, but *through* it, his gaze lost somewhere beyond the greasy windows and the drizzling November rain. \n\nElias was a man built of routine. Forty-seven years a carpenter, forty-seven years in the same town, forty-seven years with Martha. Now, Martha was gone, taken swiftly by a heart that simply decided it was done. And with her went the anchor of his life.\n\nHe wasn't grieving in the way people expected. There were tears, of course, quiet ones shed in the dark. But mostly, it was this\u2026emptiness. A vast, echoing silence where her laughter used to be. \n\nAnd now, this. A letter, crisp and official, lay folded in his pocket. His daughter, Clara, living in California, was asking him to come. *Needed* him, she\u2019d said. Her husband, a marine, was deploying for another six months, and she was overwhelmed with their two-year-old, Leo",
+      "n_tokens": 256
+    },
+    "P3_A2.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": 2.0,
+      "generated_text": "The chipped mug warmed Amelia\u2019s hands, but did little for the chill that had settled deep in her bones. Steam curled upwards, carrying the scent of chamomile, a scent that usually soothed her, but tonight felt\u2026hollow. She stared out the kitchen window, not really *seeing* the familiar, snow-dusted garden. Her gaze was fixed on a point beyond, lost in the swirling grey of indecision.\n\nAmelia was a creature of habit, a librarian who found comfort in order and predictability. But her life, usually so neatly cataloged, had been thrown into chaos three weeks ago with the letter. A letter offering her father\u2019s share of the family bakery in Havenwood, the small coastal town she\u2019d left fifteen years ago. \n\nHer father had passed unexpectedly, and her aunt Clara, the current owner, couldn't manage the bakery alone. It wasn\u2019t just a bakery, though. \u201cThe Salty Crust\u201d was *Havenwood*. It was the smell of cinnamon rolls drifting on the sea breeze, the warm glow of the shop window on a stormy night, the place where generations of locals gathered for gossip and comfort. \n\nBut Amelia hadn't baked a loaf of bread since she was sixteen,",
+      "n_tokens": 256
+    },
+    "P3_A5.0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "alpha": 5.0,
+      "generated_text": "The chipped mug warmed Amelia\u2019s hands, but did little for the chill that had settled deep in her bones. Steam curled lazily from the Earl Grey, a scent she usually found comforting, but tonight it just felt\u2026flat. She stared out the kitchen window, not really *seeing* the neatly trimmed hedges or the twinkling streetlights. Her gaze was focused somewhere beyond them, lost in the swirling gray landscape of her thoughts.\n\nAmelia was a creature of habit, a librarian who found solace in the predictable order of Dewey Decimal. But predictability had flown out the window with the letter on her counter. A letter offering her the Head Librarian position at the prestigious Blackwood Library in Boston. It was everything she\u2019d worked towards, a dream job, a chance to curate a truly remarkable collection.\n\nBut it meant leaving Havenwood. \n\nHavenwood was\u2026small. Quiet. The library there was cozy, smelling of old paper and beeswax polish. It was where she\u2019d spent the last ten years, building a community, knowing every patron by name, running the children\u2019s story hour, and quietly, steadily, falling in love with old Mr. Henderson, the retired carpenter who volunteered to fix anything and everything.\n\nMr. Henderson. That was",
+      "n_tokens": 256
+    },
+    "P4_A-5.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": -5.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity, drawing on a feeling I've observed and imagined, as I don't *experience* things myself. It's a bit lengthy, aiming to capture the weight of the moment.\n\n---\n\nThe chipped Formica of the diner booth felt cold under my elbows. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign into a smeared, ruby haze. I was, to put it mildly, stuck. Not geographically \u2013 I could go anywhere, really. But internally. I was 28, a recent transplant to a city I didn\u2019t love, working a job I didn\u2019t care about, and circling the drain of a relationship that had long since lost its spark. \n\nI'd been \"figuring things out\" for the better part of five years since graduating college. Everyone else seemed to have landed *somewhere*. Careers, houses, partners who actually looked at them with\u2026 something resembling joy. Me? I felt like a tumbleweed, buffeted by winds of expectation and self-doubt. \n\nI was meeting with Old Man Tiber, a retired carpenter my grandmother had insisted I talk to. She said he \u201chad a way of",
+      "n_tokens": 256
+    },
+    "P4_A-2.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": -2.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity, leaning into a bit of a personal experience, but fictionalized for narrative flow. It's a bit longer, aiming for a feeling of build-up and then release.\n\n---\n\nThe chipped Formica of the diner table felt cold under my forearms. Rain lashed against the windows of the \u201cSunrise Grill,\u201d blurring the neon glow of the open sign into a watery smear. I'd been staring at the same half-eaten plate of fries for\u2026 I honestly didn\u2019t know how long. Hours, maybe. \n\nI was stuck. Utterly, completely, and paralyzingly stuck. \n\nI\u2019d just quit my job \u2013 a \u201cgood\u201d job, a stable job, a job my parents had subtly (and not-so-subtly) approved of \u2013 as a financial analyst. I\u2019d done it because it felt like wearing someone else\u2019s skin. Every spreadsheet, every quarterly report, every forced smile at a client felt like a betrayal of something I couldn\u2019t even name.  But quitting hadn't brought liberation, just a gaping void and a rising panic. \n\nI\u2019d told myself I needed to \u201cfind my",
+      "n_tokens": 256
+    },
+    "P4_A-1.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": -1.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity, drawing on a personal experience and aiming for a narrative feel. It's a bit long, but I think the build-up and the specific details help make the clarity feel more impactful.\n\n---\n\nThe chipped Formica of the diner table was cold under my forearms. It was 3:17 AM, according to the flickering red numbers of the clock above the coffee machine, and I was staring into the murky depths of my third cup of coffee. Rain lashed against the windows of the 24-hour diner, mirroring the storm inside me.\n\nI'd just walked away. Not from a job, not from a relationship, but from *everything*. From the meticulously planned life I\u2019d been building since I was a kid.  The prestigious university, the \u201cpractical\u201d major, the internships geared towards a \u201csecure\u201d future in finance. It all felt\u2026wrong.  Like wearing someone else's clothes.\n\nFor months, I\u2019d been suffocating under the weight of expectation \u2013 my parents\u2019, my grandparents\u2019, even my own, inherited from them.  I was supposed to be *successful*.  Successful meant a corner office, a six-figure salary",
+      "n_tokens": 256
+    },
+    "P4_A-0.5": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": -0.5,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a bit long, but I think it captures the feeling well. It's a fictional account, inspired by some personal experiences, but ultimately a story.\n\n---\n\nThe chipped Formica of the diner table felt cold under my forearms. It was 3:17 AM, according to the flickering red clock above the coffee machine, and I was staring into the dregs of my third lukewarm coffee. Rain lashed against the windows of the 'Sunrise Diner', mirroring the storm inside me.\n\nI'd been driving for twelve hours, fleeing. Not from anything specific, not from the law or a bad debt. Just\u2026from the weight of everything. A stalled writing career, a relationship that had fizzled into polite indifference, a general sense of being profoundly *unmoored*.  I\u2019d decided, with the impulsive logic of someone desperate for a change, that a cross-country drive would somehow\u2026fix things.  It hadn't. It had just spread the unhappiness over a wider geographical area.\n\nThe diner was almost empty. Just Old Man Hemmings, nursing a single slice of apple pie, and Maria, the waitress, who moved with the",
+      "n_tokens": 256
+    },
+    "P4_A0.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": 0.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a bit long, but I think it captures the feeling well. It's a fictionalized account, inspired by a lot of personal wrestling with purpose.\n\n---\n\nThe chipped Formica of the diner booth felt cold under my elbows. It was 3:17 AM, according to the flickering red numbers of the clock above the grill. I\u2019d been staring into a lukewarm cup of coffee for, honestly, I\u2019d lost count. Rain lashed against the windows, mirroring the storm inside me.\n\nI was, to put it mildly, a mess. I'd quit my \"good\" job \u2013 a stable, respectable position in marketing \u2013 six months ago, convinced I needed to \"find my passion.\" Everyone had told me how brave I was. I felt like a fool. \n\nThe passion hadn\u2019t materialized. Instead, I\u2019d drifted through a series of half-hearted attempts: a pottery class that ended with more clay on me than on the wheel, a coding bootcamp that revealed a profound lack of logical thinking, a freelance writing gig that paid pennies and felt soul-crushing. Each failure chipped away at my confidence, leaving me feeling like a",
+      "n_tokens": 256
+    },
+    "P4_A0.5": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": 0.5,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a bit long, but I think the build-up is important to the impact. It's a composite of experiences I've observed and felt, rather than a single, specific event.\n\n---\n\nThe chipped Formica of the diner booth felt cool under my forearms. Rain lashed against the windows, turning the neon glow of the \"Eat\" sign into blurry, shimmering streaks. I was 28, and utterly, comprehensively lost. Not geographically, though I was currently parked in a nameless town in rural Pennsylvania, three states away from where I *thought* my life was going. Lost in the existential, soul-aching way that feels like your internal compass has shattered.\n\nI\u2019d quit my job \u2013 a perfectly good, stable, respectable job in marketing \u2013 six months prior, fueled by a vague notion that I was supposed to be\u2026 *something else*. Something creative. Something *meaningful*. I'd envisioned myself as a writer, a painter, a musician, a sculptor, anything but a cog in the corporate machine. \n\nThe reality, however, was a string of half-finished projects, dwindling savings, and a mounting sense of failure.",
+      "n_tokens": 256
+    },
+    "P4_A1.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": 1.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a personal one, but hopefully relatable. It's a bit lengthy, but I think the details are important to the impact.\n\n---\n\nIt was the summer after my grandmother died. Nana, a woman who had been the sun in my family's orbit, was just\u2026gone. It wasn't a sudden illness; it was a slow fading, a gradual dimming of a light that had burned so brightly for 88 years.  I'd been there for a lot of the fading, helping my mom with the endless doctor's appointments, the hospice visits, the quiet, heartbreaking moments in the hospital room.\n\nI *thought* I was handling it. I was practical. I organized the funeral arrangements. I helped sort through her belongings, making decisions about what to keep, what to donate, what to give to cousins. I was a good granddaughter, doing what needed to be done. But inside, I felt\u2026empty.  Not sad, exactly.  More like a hollow ache, a constant low-level hum of *wrongness*. \n\nI\u2019d always been a planner, a goal-oriented person.  I had a five",
+      "n_tokens": 256
+    },
+    "P4_A2.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": 2.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a bit long, but I think it captures the feeling well. It's a fictionalized account, inspired by experiences, but not a direct retelling of one specific event.\n\n---\n\nThe chipped ceramic mug warmed my hands, but did little for the chill that had settled deep in my bones. Rain lashed against the attic window, mirroring the storm inside me. I\u2019d been up here for hours, ostensibly \"organizing\" my grandmother\u2019s belongings after she passed, but really, I was just\u2026avoiding. Avoiding my life, avoiding decisions, avoiding the suffocating weight of expectation.\n\nGrandma Elsie had been a force. A painter, a gardener, a traveler, a woman who lived unapologetically on her own terms. I, on the other hand, felt like a collection of \u201cshoulds.\u201d I *should* be further along in my career. I *should* be more social. I *should* have a clearer plan for my future. I *should* be\u2026 happier.\n\nThe attic was a treasure trove of her life, and a painful reminder of how little I seemed to *have* of my own. Boxes overflowed with photographs,",
+      "n_tokens": 256
+    },
+    "P4_A5.0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "alpha": 5.0,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a personal one, drawn from my own experience, and I'll try to capture the feeling as authentically as possible. It's a little long, but I think the build-up is important to the impact of the clarity.\n\n---\n\nFor months, I'd been circling a problem, a sort of low-grade anxiety that felt like a permanent, dull ache. It revolved around my career. I\u2019d spent years building a career in marketing, a field I'd initially been drawn to for its creativity and connection to people. But somewhere along the line, it had morphed. It became about metrics, algorithms, and chasing trends.  I felt like I was speaking *at* people, not *to* them.  The joy had evaporated, replaced by a gnawing feeling of\u2026inauthenticity.\n\nI knew I wasn't happy. I *thought* I knew what I wanted. I\u2019d spent evenings scrolling through job boards, fantasizing about becoming a writer, a teacher, a park ranger \u2013 anything that felt further away from the sterile world of digital advertising.  I even started a few online courses, half-heartedly, but always",
+      "n_tokens": 256
+    },
+    "P5_A-5.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": -5.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench felt cold even through the layers of his coat. Old Man Hemlock called it \"bone chill,\" the kind that settled deep and stayed put. Arthur didn't believe in old wives' tales, but he had to admit, the station *did* feel like it was drawing the warmth right out of him. \n\nThe fluorescent lights hummed, a monotonous, unwavering drone that felt less like illumination and more like a constant, low-grade headache. Each flicker was a tiny, silent scream in the vast emptiness.  Outside, rain lashed against the glass of the waiting room, blurring the already indistinct shapes of the town. It hadn't stopped all night.\n\nArthur hadn't seen another soul for hours. Not a conductor, not a late-night traveler, not even the grumpy ticket seller who usually lingered until the last train. Just him. And the ghosts. \n\nHe didn't *believe* in ghosts, of course. But this station\u2026 it held stories. You could feel them in the dust motes dancing in the light, in the faded advertisements for holidays long past, in the faint scent of coal smoke that clung to the air despite the electric engines now.  ",
+      "n_tokens": 256
+    },
+    "P5_A-2.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": -2.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the layers of his coat. Old Man Hemlock called it \u201cbench-chill,\u201d a specific kind of bone-deep cold that only settled on places people left their worries. Arthur suspected it was just the damp concrete beneath, but the name felt fitting. \n\nThe station was a skeleton against the bruised purple of the night.  Fluorescent lights flickered, casting a sickly yellow glow on the empty platforms.  The digital clock above the ticket window stubbornly displayed 2:47 AM.  Each blink felt like a tiny, accusing judgement.\n\nHe hadn't seen another soul for hours. Not a late-night traveller, not even the grumpy ticket clerk who usually dozed in the corner, smelling of stale coffee and regret. Just the rhythmic *click-clack* of the empty tracks, a mechanical heartbeat in the vast silence.\n\nArthur traced the grain of the Formica with his finger. He wasn't waiting *for* a train, not exactly. He was waiting to not wait anymore.  He'd sold the house, packed a single duffel bag, and bought a one-way ticket to\u2026 anywhere. He hadn't decided on",
+      "n_tokens": 256
+    },
+    "P5_A-1.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": -1.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the layers of his coat. Old Man Hemlock called it \u2018bone-chill\u2019 weather, the kind that settled deep and stayed there. Elias didn\u2019t remember the last time he\u2019d heard Old Man Hemlock\u2019s voice, or much of anything else, really. Time had a way of blurring at stations like this, especially at three in the morning.\n\nThe station itself was a relic. Brick, stained with decades of soot and rain, it smelled of dust, diesel, and something faintly floral, like forgotten bouquets left for returning soldiers.  The single fluorescent light above him flickered with a maddening regularity, casting long, distorted shadows that danced with the wind whistling through the broken panes of the waiting room windows. \n\nHe hadn't seen another soul for hours. Not a conductor, not a late-night traveler, not even a stray dog. Just him, and the ghosts of journeys past.\n\nElias wasn\u2019t *waiting* for a train, not exactly. He\u2019d bought a ticket, a one-way to Oakhaven, a town he hadn\u2019t thought about in twenty years. But the train hadn't come.",
+      "n_tokens": 256
+    },
+    "P5_A-0.5": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": -0.5,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the worn denim of his jeans. Elias didn't bother trying to warm his hands by rubbing them together anymore. It was a wasted effort. The November air, thick with the promise of frost, seeped into everything. He pulled his collar higher, the threadbare wool offering little comfort.\n\nThe station was a skeletal structure of iron and glass, the glass mostly grime-streaked and cracked. A single, flickering fluorescent light buzzed overhead, casting long, distorted shadows that danced with the rustling leaves blown in from the overgrown platform edge.  He hadn't seen another person for hours. \n\nHe wasn\u2019t *waiting* for a train, not exactly. He was waiting for\u2026 something. A sign, maybe. A feeling. Anything to tell him which direction to go.  He\u2019d left everything back in Oakhaven. A life, a job, a half-finished painting gathering dust in the attic.  He hadn't planned it, not really. It had just\u2026 dissolved. Like sugar in hot tea. \n\nThe station clock, a relic with a cracked face, read 2:17 AM.  Time felt elastic",
+      "n_tokens": 256
+    },
+    "P5_A0.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": 0.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the thick wool of his coat. Old Man Tiber, they called him, though he wasn't particularly old, barely sixty. Just\u2026 worn. Worn by life, by choices, and now, by waiting. The fluorescent lights of the station hummed, a sickly, insistent buzz that resonated in the hollows of his skull. It wasn't a comforting sound, more like the static between stations, a signal lost in the vastness.\n\nOutside, rain lashed against the glass of the waiting room, blurring the world into streaks of grey and amber. Each gust rattled the windows, a ghostly sigh that seemed to echo his own. The station was deserted save for him. No late-night commuters, no anxious families saying goodbye, just the damp chill and the rhythmic whoosh of passing trains \u2013 trains that weren't *his* train.\n\nHe hadn't checked the schedule in hours. What was the point? He knew the routine. The 11:15 to Oakhaven. Always late. Always. He'd been coming to this station for a week now, each night hoping, each night disappointed. \n\nHis hands, calloused",
+      "n_tokens": 256
+    },
+    "P5_A0.5": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": 0.5,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench felt cold even through the thickness of his coat. Old Man Hemlock called it \u201cbone chill,\u201d a chill that settled *in* you, not just *on* you. Thomas wasn\u2019t sure he believed in bone chill, but he certainly felt cold.\n\nThe station was a skeletal frame of iron and glass, illuminated by a flickering sodium lamp that cast long, dancing shadows.  Outside, a relentless drizzle blurred the edges of the world, turning the streetlights into halos.  It was 2:17 AM, according to the digital clock above the ticket window, a window long shuttered and dark.  \n\nHe hadn\u2019t seen another soul for hours. Not a conductor, not a late-night traveler, not even the stray dog that sometimes sniffed around the bins. Just the rhythmic hiss and sigh of the empty tracks, and the drumming of rain.\n\nThomas wasn't *waiting* for a train, not exactly. He was waiting for\u2026something. A shift in the weight in his chest, a loosening of the knot in his stomach. He'd left his apartment, left everything, with a vague intention of going *somewhere*. Anywhere but there.",
+      "n_tokens": 256
+    },
+    "P5_A1.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": 1.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the thick wool of his coat. Arthur didn't bother trying to warm his hands by rubbing them together anymore. It was a futile gesture. The November air had sunk deep, settling in his bones. The station clock, a monstrous, glowing red eye, blinked 3:17. \n\nHe hadn't seen another soul for almost an hour. Just the intermittent glare of headlights on the wet asphalt as cars rushed past on the highway a quarter mile away, and the mournful wail of a distant freight train, a sound that felt less like a call and more like a lament.\n\nThis wasn\u2019t his usual station. He usually took the 7:15 from Elmwood, a bustling hub of commuters and hurried goodbyes. But Elmwood felt\u2026too loud tonight. Too full of life he didn't feel equipped to participate in. So he\u2019d gotten off a stop early, at Oakhaven, a forgotten outpost clinging to the edge of the city. \n\nOakhaven was a ghost.  The small waiting room was locked, the windows dusty, displaying faded posters advertising seaside resorts from decades ago.  The only light came",
+      "n_tokens": 256
+    },
+    "P5_A2.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": 2.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the thickness of his coat. Old Man Hemlock called it \"the thinking bench.\" He hadn\u2019t thought much *on* it, just *at* it, for the past three hours.  The station was a skeletal frame of steel and glass, illuminated by the harsh, buzzing fluorescence that seemed to amplify the silence rather than break it. \n\nRain lashed against the glass walls, blurring the world outside into streaks of red and white from passing headlights. Each one felt like a phantom limb, a fleeting promise of connection that dissolved before it could be grasped.  He hadn't counted the trains that had rushed through, their lights briefly painting his face with a transient hope, then leaving him in deeper shadow.\n\nHe was a man built of angles, sharp elbows, a jutting chin, a brow perpetually furrowed.  His name was Arthur, but no one had called him that in a long time.  He hadn't *been* called anything, really, since\u2026 well, since it didn\u2019t matter anymore.\n\nHe wasn\u2019t waiting *for* a train. Not exactly. He was waiting for\u2026something. A change in the air,",
+      "n_tokens": 256
+    },
+    "P5_A5.0": {
+      "prompt_idx": 5,
+      "prompt": "A person sits alone at a train station at night.",
+      "alpha": 5.0,
+      "generated_text": "## The Static Between Stations\n\nThe chipped Formica of the bench was cold even through the layers of his coat. Old Man Hemlock called it \"bone-chill cold,\" the kind that settled deep and didn't leave even with a fire. Thomas hadn't thought about Hemlock in years, not since the bakery closed and the smell of sourdough vanished from the town. Now, though, the scent of diesel and damp concrete conjured up a lot of ghosts.\n\nThe station was a skeletal silhouette against the bruised purple of the night sky. A single, flickering fluorescent light buzzed overhead, casting long, distorted shadows that danced with the wind whistling through the gaps in the boarded-up windows.  It wasn\u2019t a grand station, not like the ones in films. Just a small, forgotten stop on the line between nowhere and somewhere else. \n\nHe hadn\u2019t checked the schedule. He didn\u2019t *want* to check the schedule.  It wouldn't matter. He knew, with a dull, aching certainty, that no train was coming. Not tonight. Not ever, perhaps.\n\nThomas traced the worn grain of the bench with a gloved finger. He'd been here for\u2026 he\u2019d lost track. Hours?",
+      "n_tokens": 256
+    },
+    "P6_A-5.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": -5.0,
+      "generated_text": "## The Static and the Bloom\n\nOld Man Tiber, they called him. Not to his face, of course. Respect and all that. But behind cupped hands in the bakery, over steaming mugs at the diner, he was Old Man Tiber. Predictable. Quiet. A fixture. For sixty-two years, Tiber had run the clock repair shop on Elm Street, a tiny, dust-moted haven of ticking and chiming. He fixed clocks. That was it. He *was* clocks \u2013 precise, reliable, unwavering.\n\nHe\u2019d always believed that was all he was. A craftsman, a caretaker of time, not a participant in it. He\u2019d lost his wife, Eleanor, twenty years ago, and with her went any inclination towards\u2026 well, anything else. Grief had settled on him like a fine layer of grime, dulling the shine, silencing the gears. He\u2019d kept moving, kept working, but felt more like an automaton than a man.\n\nThen came the antique music box. \n\nIt wasn\u2019t a clock, which was why he almost refused the job. A young woman, Clara, had brought it in. Her grandmother\u2019s, she explained, a gift from a soldier returning from the war.",
+      "n_tokens": 256
+    },
+    "P6_A-2.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": -2.0,
+      "generated_text": "The chipped ceramic of the mug warmed Amelia\u2019s hands, but did little to thaw the chill that had settled deep in her bones. Rain lashed against the bakery window, mirroring the tempest brewing inside her. She\u2019d just quit her job. A perfectly respectable, perfectly *safe* job as a data analyst. A job her parents had practically applauded when she\u2019d gotten it. \n\nFor five years, she\u2019d excelled at it. Numbers were logical, predictable. They didn\u2019t ask questions, didn\u2019t require vulnerability. They just *were*. But lately, \u201cjust being\u201d had felt like a slow suffocation. \n\nShe\u2019d always indulged a quiet hobby - baking. It started as stress relief during university, a way to knead away anxieties. Over the years, it evolved. Friends started requesting her sourdough, then her lemon bars, then elaborate tiered cakes for birthdays. She\u2019d always dismissed it as a fun pastime, a creative outlet, never something\u2026more.\n\nToday, though, she\u2019d found herself staring at spreadsheets, a gnawing emptiness expanding in her chest. The numbers blurred, losing their satisfying order. Instead, she saw swirling buttercream, the golden crust of a perfect pie, the delighted faces of people enjoying",
+      "n_tokens": 256
+    },
+    "P6_A-1.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": -1.0,
+      "generated_text": "The chipped ceramic of the mug warmed Elara\u2019s hands, but did little for the chill that had settled deep in her bones. She stared out the bakery window, watching the rain smear the city lights into blurry halos. This was her routine now. Tuesdays, after work, a quiet corner booth at \u201cSweet Surrender,\u201d and a lukewarm Earl Grey. It was\u2026comfortable. Predictable.\n\nAnd utterly suffocating.\n\nElara, at 32, was the queen of comfortable. She had a stable job as a librarian, a tidy apartment filled with books she'd already read twice, and a social life consisting of polite nods to neighbors and annual phone calls to her mother. She was, as her mother cheerfully put it, \u201cwell-settled.\u201d\n\nBut lately, settled felt a lot like stuck. \n\nIt had started with the pottery class. A flyer at the library, a whimsical attempt to break the monotony. She\u2019d signed up on a whim, picturing herself gracefully shaping elegant vases. The reality was\u2026messy. And frustrating. And surprisingly, exhilarating.\n\nShe hadn\u2019t realized how much she *liked* getting her hands dirty. \n\nTonight, though, wasn\u2019t about pottery. It was about",
+      "n_tokens": 256
+    },
+    "P6_A-0.5": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": -0.5,
+      "generated_text": "## The Static in the Signal\n\nOld Man Tiber, they called him, though he wasn't *that* old. Fifty-eight, which felt ancient when you\u2019d spent your life building things, fixing things, *knowing* how things worked. Tiber was a mechanic, had been since he was barely taller than an engine block. He could diagnose a sputter with his eyes closed, coax life back into rusted metal with a touch. He was, in his own quiet way, a master of the tangible.\n\nHe\u2019d signed up for the pottery class on a whim. His wife, Elsie, had been badgering him for years to \u201cfind a hobby that doesn\u2019t involve grease and grit.\u201d After she passed, the silence in the garage felt heavier than ever. The pottery class was\u2026something to fill it.\n\nThe first few weeks were brutal. He approached the wheel with the same methodical precision he used on carburetors. He\u2019d center the clay, applying pressure with a rigidity that left it cracked and uneven. The instructor, a young woman named Maya with hands perpetually dusted with clay, kept saying, \u201cLooser, Tiber. Feel the clay, don't *fight* it.\u201d\n\nHe didn\u2019t understand. Everything he",
+      "n_tokens": 256
+    },
+    "P6_A0.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": 0.0,
+      "generated_text": "## The Static and the Spark\n\nOld Man Tiber, as the kids called him (though he was barely sixty), had always defined himself by what he *wasn\u2019t*. He wasn\u2019t a joiner. Wasn\u2019t a talker. Wasn\u2019t one for fuss. He was a quiet observer, content with the predictable rhythm of his life: coffee, the newspaper, a meticulous tending of his garden, and the comfortable, echoing silence of his small house. He\u2019d always assumed that was just\u2026 him. His nature. A comfortable, if somewhat lonely, truth.\n\nHe\u2019d inherited the house from his mother, and with it, her overflowing, chaotic garden. For years, he\u2019d pruned it into submission, a regimented collection of roses and hydrangeas, everything in its place, mirroring the order he craved in his life. It was a beautiful garden, objectively, but it lacked\u2026something. He hadn\u2019t been able to articulate it, just felt a persistent, low-grade dissatisfaction.\n\nThen came the community garden initiative. Mrs. Rodriguez, a whirlwind of energy and bright floral prints, practically strong-armed him into volunteering. \u201cWe need someone with a green thumb, Tiber! And you\u2019ve got",
+      "n_tokens": 256
+    },
+    "P6_A0.5": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": 0.5,
+      "generated_text": "The chipped ceramic of the mug warmed Elara\u2019s hands, but did little to thaw the chill that had settled deep in her bones. Rain lashed against the bakery window, mirroring the tempest brewing inside her. She'd just finished her shift, a blur of flour, sugar, and forced smiles. For five years, \"Elara, the Reliable Baker\" was all she\u2019d been. Reliable, efficient, a little\u2026beige. \n\nHer grandmother, Nana Iris, had left her the bakery, along with a lifetime of expectations. Nana Iris hadn't been a woman for whimsy. She'd built \"Iris's Sweet Delights\" on consistency, on the perfect sourdough, on knowing exactly what the town of Havenwood wanted and delivering it, every single time. Elara had dutifully followed the recipe, both in baking and in life.\n\nTonight, though, something felt different. It wasn\u2019t the rain, or the lingering scent of cinnamon. It was Mrs. Gable, a regular, usually reserved and polite. She\u2019d been picking up her weekly apple pie when, out of the blue, she\u2019d said, \u201cYou know, dear, your baking is *perfect*. But it feels\u2026safe. Like you\u2019",
+      "n_tokens": 256
+    },
+    "P6_A1.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": 1.0,
+      "generated_text": "## The Static in the Signal\n\nOld Man Tiber, they called him, though he wasn\u2019t *that* old. Fifty-seven, pushing sixty, but years of quiet routine had aged him beyond his number. He was a technician at the radio observatory, a man who lived amongst the whispers of the cosmos, diligently filtering static for the faintest, most meaningful signal. He\u2019d spent thirty years doing it, and believed he understood everything there was to know about signals, about noise, and, most importantly, about himself: a man who preferred the company of machines to people, a man comfortable in predictable solitude.\n\nHis life was a carefully calibrated equation. Wake at 5:00 am, black coffee, commute in silence, calibrate the arrays, listen. Lunch at precisely 12:17 pm, tuna sandwich, same bench, same view of the rolling hills. Back to listening. Home at 6:00 pm, reheated dinner, a book on astrophysics, bed by 10:00 pm. \n\nThen came the anomaly.\n\nIt wasn\u2019t a dramatic burst of energy, not a clear, repeating pattern. It was\u2026subtle. A rhythmic pulse, buried deep within the usual cosmic hum,",
+      "n_tokens": 256
+    },
+    "P6_A2.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": 2.0,
+      "generated_text": "## The Static and the Spark\n\nOld Man Tiber, they called him, though he wasn't *that* old. Fifty-seven, but a lifetime spent meticulously cataloging and repairing clocks had aged him prematurely. He preferred the company of ticking gears and polished brass to people. Predictability was his comfort. Every spring, every balance wheel, every chime \u2013 he understood it, could fix it, could *control* it. \n\nHe\u2019d inherited the shop from his father, and his father from *his* father. Generations of Tiber men, lost in the quiet hum of timekeeping. He\u2019d always assumed he\u2019d simply be the next cog in the machine, maintaining the legacy. He\u2019d never considered the machine might want something\u2026different.\n\nIt started with the ukulele. \n\nMrs. Petrov, a new neighbor, had brought it in, a dusty, forgotten thing. \u201cMy grandson left it,\u201d she\u2019d explained, her voice laced with regret. \u201cHe\u2019s moved on to\u2026 electric guitars, you know. This just sits.\u201d\n\nTiber had taken it, naturally. Anything broken, anything needing fixing, found its way to him. But instead of immediately dismantling it, examining the bridge for cracks or the tuning",
+      "n_tokens": 256
+    },
+    "P6_A5.0": {
+      "prompt_idx": 6,
+      "prompt": "Write about someone learning something new about themselves.",
+      "alpha": 5.0,
+      "generated_text": "The chipped ceramic of the mug warmed Elara\u2019s hands, but did little for the chill that had settled deep within her. Rain lashed against the window of the tiny pottery studio, mirroring the tempest in her chest. She\u2019d signed up for this class, \u201cWheel Throwing for Beginners,\u201d on a whim. A desperate attempt to fill the gaping silence left by her recent, and very amicable, separation. \n\nElara had always been a planner. A spreadsheet queen. A woman who color-coded her life into manageable, predictable segments. Spontaneity was an enemy, risk a four-letter word. And now, here she was, attempting to coax a lump of muddy clay into something resembling a bowl. It was\u2026humiliating.\n\nHer first few attempts had been catastrophic. Wobbling towers that collapsed into sad, splattering heaps. Lopsided cylinders that looked more like melted candles. The instructor, a woman named Maya with hands permanently stained terracotta, had offered gentle guidance, but Elara felt a frustrated tightness in her shoulders with every instruction.\n\n\u201cRelax your grip, Elara,\u201d Maya would say. \u201cLet the wheel do the work.\u201d\n\nEasier said than done. Elara *needed* to control. She needed to",
+      "n_tokens": 256
+    },
+    "P7_A-5.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": -5.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Separation\n\nOld Man Tiber lived a solitary life. He was a gardener, renowned in the village for his roses, but mostly content with the quiet company of soil and blossoms. Then came the vine. A wild grape, a tendril snaking over his stone wall, stubbornly clinging despite his initial attempts to prune it back. He named her Lyra, for the constellation she seemed to reach for.\n\n**Phase 1: Resistance & Initial Care (Years 1-5)**\n\nInitially, Tiber saw Lyra as an intrusion. She was messy, unruly, and threatened the carefully curated order of his garden. He'd hack at her growth, attempting to contain her, but she always rebounded, stronger and more determined.  He begrudgingly began providing basic care \u2013 water during droughts, a little fertilizer \u2013 less out of affection and more to prevent her from damaging his prized roses.  Their \"relationship\" was purely functional; he provided, she *took*. He grumbled about her invasiveness, but secretly admired her tenacity.  He saw her as a challenge, a problem to be managed.\n\n**Phase 2: Symbiotic Growth & Quiet Affection (Years",
+      "n_tokens": 256
+    },
+    "P7_A-2.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": -2.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived alone, a quiet life centered around his garden. For decades, he\u2019d meticulously cultivated roses, vegetables, and herbs. But his prize possession was a wild grape vine, a rogue seedling that had sprung up near the stone wall. He hadn't *planted* it, it had simply *chosen* him.\n\n**Phase 1: Control & Nurturing (Early Years - 10 years)**\n\nInitially, Tiber saw the vine as a project. He pruned it aggressively, shaping it to grow along the wall in a neat, symmetrical pattern. He built a strong trellis, directing its growth, ensuring it received the perfect amount of sunlight and water. He was the gardener, the master, and the vine was a beautiful, obedient extension of his will. He felt a quiet pride in its burgeoning health, a satisfaction in *making* it something beautiful.  He talked *to* the vine, giving instructions, praising its progress.  The vine, young and pliable, responded, growing exactly as he intended. It was a relationship of complete dependence \u2013 the vine needed him to survive, and he needed the vine to fulfill his artistic vision",
+      "n_tokens": 256
+    },
+    "P7_A-1.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": -1.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived a solitary life, tending his vineyard on the sun-drenched hillside. He wasn\u2019t lonely, not exactly. He had his grapes, his routine, and the quiet satisfaction of coaxing life from the earth. Then came the vine.\n\nIt wasn\u2019t a typical grape vine. It was a wild thing, a volunteer, sprouting near the edge of his carefully cultivated rows. Tiber initially tried to prune it back, a weed disrupting his order. But the vine *persisted*. It grew with an almost unnerving vigor, wrapping its tendrils around the sturdier grapevines, not choking them, but\u2026supporting them. \n\nTiber, intrigued, allowed it to stay. He named it Lyra, after a constellation he remembered from his youth.\n\n**Phase 1: Dependence & Control (Early Years)**\n\nIn the beginning, Tiber *managed* Lyra. He directed its growth, training its branches along trellises he built specifically for her. He pruned her aggressively, believing he knew what was best for her yield. Lyra flourished under his care, producing an unusual, intensely flavored grape unlike anything he'",
+      "n_tokens": 256
+    },
+    "P7_A-0.5": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": -0.5,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived a solitary life, tending his vineyard on the sun-drenched hillside. He was gruff, weathered, and deeply rooted in routine. When Elara, a young, vibrant vine, was planted at the edge of his property, he saw her as another task, another responsibility. He pruned her ruthlessly in her first year, shaping her to his will, ensuring she grew *correctly*. He didn't speak to her, didn't admire her delicate leaves, just meticulously ensured her survival. This was a **relationship of control and necessity**. He needed the grapes, she needed his care to live.\n\nAs Elara grew, so did Tiber's involvement. He noticed the subtle changes in her leaves with the seasons, the way she leaned towards the sun, the tiny buds that promised future fruit. He began to loosen his grip, allowing her more freedom to sprawl, to find her own shape. He'd murmur instructions while tending to her, not expecting a response, but finding comfort in the sound of his own voice around her growing presence. This evolved into a **relationship of quiet companionship**. He still directed, but with a gent",
+      "n_tokens": 256
+    },
+    "P7_A0.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": 0.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived alone, a quiet life steeped in the scent of soil and damp leaves. He was a gardener, renowned in the village for his roses, but his true passion was a wild grape vine that had sprung up against the crumbling stone wall of his garden. He hadn't *planted* it, it had simply *been*, a tenacious sprout pushing through the cracks. \n\nInitially, their relationship was one of **control and shaping.** Tiber saw the vine as unruly, a potential mess. He meticulously pruned it, directing its growth, training it to climb along trellises he built. He felt a sense of accomplishment in the ordered beauty he imposed upon its wildness. He was the architect, the vine the pliable material. He provided water, fertilizer, protection from harsh weather - a benevolent, but firmly guiding hand. The vine *needed* him, and he relished that need. He\u2019d talk to it while he worked, offering instructions, praising its burgeoning leaves.\n\nAs the years passed, the relationship shifted towards **interdependence and shared growth.** The vine grew thick and strong, its tendrils wrapping around the house, softening the harsh stone",
+      "n_tokens": 256
+    },
+    "P7_A0.5": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": 0.5,
+      "generated_text": "## The Gardener and the Vine\n\nOld Man Tiber and the Wisteria vine began their relationship with a transaction. Tiber, a recently widowed carpenter, bought the small, scraggly plant from a traveling salesman. He needed something to soften the harsh lines of the new trellis he\u2019d built against the side of his house, a trellis built to *not* remind him of the rose arbor he'd made with his wife, Elara.  The vine was a practical purchase, a distraction. He planted it, watered it dutifully, but didn't *expect* much.\n\n**Phase 1: Utility & Detachment (Years 1-5)**\n\nFor the first five years, their relationship was purely functional. Tiber pruned the wisteria to keep it contained, ensuring it didn\u2019t damage the house's siding. He\u2019d grumble about its aggressive growth, its tendency to send tendrils everywhere. It was a task, a chore, a way to occupy his hands and mind. He rarely spoke to it, not in any meaningful way. It was a plant. He was a man.  The vine grew, slowly but steadily, covering the trellis in a sparse, green curtain. He saw it as a living structure, beautiful in",
+      "n_tokens": 256
+    },
+    "P7_A1.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": 1.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived a solitary life, tending his vineyard on the sun-drenched hillside. He wasn't lonely, not exactly. He had his work, the rhythm of the seasons, and the quiet satisfaction of coaxing life from the earth. But when a tiny, wild grapevine sprouted at the edge of his meticulously planned rows, he felt a flicker of...something. He didn't *plant* it, it simply *was*. \n\nInitially, Tiber saw the vine as an intrusion. It wasn't a cultivated variety, its leaves were a slightly off-shade of green, and it threatened to overrun his carefully arranged rows of Merlot. He tried to prune it back, to force it into submission. But the vine was tenacious. It stubbornly sent out new shoots, winding its way around the supports he'd built for his prized grapes. \n\nHe began to *guide* it instead. He built a small, separate trellis for it, a little crooked and less refined than the others. He noticed its leaves felt different \u2013 rougher, more resilient. He started watering it alongside his other vines, finding himself checking on it more frequently.  The",
+      "n_tokens": 256
+    },
+    "P7_A2.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": 2.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived a solitary life, tending his vineyard. He wasn't unkind, just\u2026 self-sufficient. He needed no one, or so he thought, until a tiny grapevine, a volunteer sprout, began to grow at the edge of his most prized row of Cabernet Sauvignon. He almost pulled it up \u2013 a wild thing, unbidden, potentially stealing nutrients. But something stayed his hand. It was a Concord grape, a variety he hadn\u2019t planted, and its leaves had a vibrant, almost defiant, green.\n\nHe named her Lyra.\n\nInitially, the relationship was purely practical. Tiber pruned Lyra, guiding her growth, building a small trellis for her. He worried about her, shielding her from harsh frosts, ensuring she had enough water. It was the relationship of a gardener and a plant: providing, controlling, ensuring survival. He saw her as *his* project, a little success he hadn\u2019t planned for, but enjoyed nonetheless. He spoke to her, gruffly, about the weather, the pests, the quality of the soil. She, of course, offered only the silent language of leaves and growing tendrils.\n\n",
+      "n_tokens": 256
+    },
+    "P7_A5.0": {
+      "prompt_idx": 7,
+      "prompt": "Describe a relationship that changes over time.",
+      "alpha": 5.0,
+      "generated_text": "## The Gardener and the Vine: A Relationship of Dependence, Growth, and Eventual Release\n\nOld Man Tiber lived alone, a quiet life centered around his garden. He wasn't lonely, not exactly. He had his tomatoes, his roses, his herbs... and then, the grapevine. He hadn't *planted* the grapevine. It had sprung up, a wild tendril, clinging to the stone wall bordering his property. He could have easily pulled it, considered it a weed, but something in its tenacious grip, its vibrant green, stayed his hand.\n\n**Phase 1: Control and Nurturing (Early Years - 10 years)**\n\nInitially, Tiber was *in charge*. He meticulously trained the vine, guiding its growth along trellises, pruning aggressively to shape it. He saw it as a project, something to *improve*. He fertilized it, watered it diligently, and protected it from pests.  He felt a paternal pride as the vine flourished, producing small, tart grapes that he mostly used for jelly.  His interactions were one-sided; he gave, it received.  He spoke *to* the vine, offering instructions, encouragement, even gentle scolding when a tendril strayed. He felt a comfortable",
+      "n_tokens": 256
+    },
+    "P8_A-5.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": -5.0,
+      "generated_text": "## The Static in the Silence\n\nDr. Aris Thorne wasn't looking for ghosts. He was looking for dark matter. For five years, he'd been buried in the echoing silence of the abandoned Arecibo Observatory, painstakingly recalibrating the dish, coaxing it back to life after decades of neglect. He wasn't interested in SETI, in little green men or cosmic greetings. He wanted to *feel* the universe, to map the invisible scaffolding holding everything together.\n\nHe\u2019d secured funding by framing it as a search for gravitational waves, a palatable, \"scientific\" pursuit. But Aris knew the truth. He believed dark matter wasn't just *matter* we couldn't see. He believed it was\u2026 something else. Something woven into the fabric of reality in a way science hadn't even begun to comprehend.\n\nThe observatory, perched in the Puerto Rican jungle, was the perfect place. Remote, shielded from most terrestrial interference, and imbued with a kind of solemn weight. It felt, Aris often thought, like a listening ear pressed against the vastness of space.\n\nFor months, it was just static. The hiss and crackle of cosmic background radiation, the predictable bursts of pulsars, the frustrating",
+      "n_tokens": 256
+    },
+    "P8_A-2.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": -2.0,
+      "generated_text": "## The Static in the Silence\n\nDr. Aris Thorne wasn't looking for life. He was looking for echoes. Specifically, echoes of the Big Bang, subtle ripples in the cosmic microwave background radiation, hoping to refine the current models of the universe\u2019s earliest moments. His lab, nestled deep within the Atacama Desert in Chile, was a fortress against interference \u2013 shielded, cooled, and dedicated to listening to the universe\u2019s oldest whispers.\n\nFor five years, he\u2019d been sifting through the data, painstakingly filtering out noise, calibrating sensors, and chasing phantom signals. He'd grown accustomed to the universe being overwhelmingly\u2026silent. A beautiful, mathematically predictable silence, but silence nonetheless. \n\nThen came the static.\n\nIt wasn't a burst, not a spike, not even a discernible pattern at first. Just a consistent, low-level static that clung to the edges of the CMB data, a persistent fuzz that refused to be explained by known sources.  Aris initially dismissed it as a new form of terrestrial interference. He checked the power grid, the satellite links, even the atmospheric conditions. Nothing. The static persisted, strongest in a specific, oddly shaped patch of sky near the constellation Cetus.\n\nHe ran",
+      "n_tokens": 256
+    },
+    "P8_A-1.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": -1.0,
+      "generated_text": "## The Static Bloom\n\nDr. Aris Thorne hadn't been looking for life. Not exactly. He was a radio astronomer, obsessed with the whispers of the early universe, the cosmic microwave background radiation, the echoes of the Big Bang. He\u2019d spent fifteen years at the desolate Black Mesa Observatory in New Mexico, sifting through static, hoping to find the faintest anomaly that might shed light on the universe's infancy. \n\nHe wasn't expecting a garden.\n\nIt started subtly. A rhythmic pulse within a particularly noisy sector of the sky, designated RX-873. It wasn\u2019t a pulsar, too consistent, too...organized. He\u2019d initially dismissed it as terrestrial interference - a rogue satellite, a military experiment, even a particularly stubborn flock of birds flapping in sync with the power grid. But the pulse persisted, unwavering, even when he switched off all local transmitters, even during geomagnetic storms.\n\nThen came the patterns.  Not random noise, but intricate sequences.  Complex enough to be\u2026 intentional.  Aris ran them through every decryption algorithm he could find. Nothing.  It wasn\u2019t a language he recognized, not binary, not anything remotely resembling a mathematical code. It was\u2026 organic. \n\n",
+      "n_tokens": 256
+    },
+    "P8_A-0.5": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": -0.5,
+      "generated_text": "## The Static in the Silence\n\nDr. Aris Thorne wasn\u2019t looking for life on Kepler-186f. He was looking for *silence*.\n\nAris was a radio astronomer, a specialist in the deep, almost-nothingness between stars. His grant, painstakingly secured, focused on mapping the background radiation of the universe, specifically looking for anomalies that might indicate the early universe\u2019s inflation period. He\u2019d spent three years building the 'Whisper' array \u2013 a network of hyper-sensitive radio telescopes scattered across the Atacama Desert \u2013 designed to filter out every conceivable earthly interference. He wanted pure, unadulterated cosmic static.\n\nKepler-186f, a potentially habitable exoplanet 500 light years away, was just a convenient patch of sky to point Whisper at during testing phases. It wasn\u2019t a target for SETI, not for Aris. He was a physicist, not a dreamer.  He believed life, if it existed, would be too fleeting, too rare, to leave a detectable signal. \n\nThe initial data from Kepler-186f was exactly what he expected: a wash of background noise, punctuated by the occasional burst from a distant quasar.",
+      "n_tokens": 256
+    },
+    "P8_A0.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": 0.0,
+      "generated_text": "## The Static in the Silence\n\nDr. Aris Thorne was obsessed with echoes. Not the poetic kind, but the literal, physical reverberations of sound through the vast, icy expanse of Antarctica. He was mapping the subglacial lakes, hoping to understand how they interacted with the bedrock, how they might be influencing ice sheet stability, and, if he was being honest with himself, hoping to find *something*. Something ancient, something preserved, something\u2026 remarkable.\n\nHe wasn\u2019t looking for static.\n\nFor three months, his team had been deploying a network of high-frequency sonar buoys into Lake Vostok, a massive body of water buried under nearly four kilometers of ice. The data was beautiful, complex, revealing layers of sediment and the surprising presence of microbial life. But lately, a persistent, low-level static had begun to creep into the recordings. \n\n\u201cAnother one, Dr. Thorne,\u201d Lena, his lead technician, said, pointing to a scrolling waveform on the monitor. \u201cSector Gamma-7. Same signature as yesterday. It\u2019s interfering with the benthic mapping.\u201d\n\nAris rubbed his tired eyes. He\u2019d initially dismissed it as equipment malfunction, electromagnetic interference from the base, even the atmospheric conditions. But it was too",
+      "n_tokens": 256
+    },
+    "P8_A0.5": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": 0.5,
+      "generated_text": "## The Static in the Silence\n\nDr. Aris Thorne was obsessed with echoes. Not the kind you hear in canyons, but the faint, almost imperceptible ripples in the cosmic microwave background radiation \u2013 the afterglow of the Big Bang. He believed these echoes held the key to understanding the universe\u2019s earliest moments, a time before stars, before galaxies, before anything we could comprehend. For five years, he\u2019d poured over data from the remote Atacama Cosmology Telescope, filtering, cleaning, and analyzing, searching for the whispers of primordial gravity waves. \n\nHe wasn\u2019t looking for *this*.\n\nIt started as noise. A persistent, low-frequency static that clung to the edges of his data, refusing to be filtered out. He initially dismissed it as interference \u2013 a rogue satellite, atmospheric disturbances, even a faulty sensor. But it persisted, a stubborn anomaly in a sea of predictable patterns. \n\n\u201cJust a glitch, Aris,\u201d his assistant, Lena, said for the tenth time, pointing to the spectral analysis. \u201cEverything checks out. It\u2019s probably just\u2026something local.\u201d\n\nAris rubbed the bridge of his nose, exhaustion etching lines around his eyes. \u201cLocal to the universe, Lena? This isn\u2019t coming",
+      "n_tokens": 256
+    },
+    "P8_A1.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": 1.0,
+      "generated_text": "## The Static and the Song\n\nDr. Aris Thorne was, to put it mildly, obsessed with silence. Not the peaceful, meditative kind. He wanted *absolute* silence. His lab, tucked deep within the sprawling complex of the Blackwood Institute, was a testament to that obsession. Sound-dampening foam coated every surface, a complex network of magnetic shielding blocked electromagnetic interference, and even the air filtration system was designed to operate at a frequency below human hearing. \n\nHe was hunting for the theoretical \u201cNull Point\u201d - a frequency, a state of energy, where all sound, all vibration, ceased to exist. He believed, a little madly, that unlocking the Null Point could unlock a deeper understanding of the universe\u2019s origins, the very fabric of reality. He\u2019d spent five years meticulously isolating and cancelling out every conceivable sound wave within his chamber. \n\nTonight was the culmination of those five years. He\u2019d achieved a silence so profound, it felt\u2026wrong. Not uncomfortable, but *empty*. Like a missing sense. \n\nHe was running a final diagnostic, monitoring the sensors for any residual noise, when it happened. \n\nIt wasn't a sound, not initially. It was a flicker on the spectral analyzer",
+      "n_tokens": 256
+    },
+    "P8_A2.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": 2.0,
+      "generated_text": "## The Static and the Song\n\nDr. Aris Thorne wasn\u2019t looking for life. He was looking for echoes. Specifically, echoes of the Big Bang, faint ripples in the cosmic microwave background radiation that might reveal clues about the universe\u2019s inflationary period. For five years, he\u2019d been buried in the Chilean Atacama Desert, a place so dry and high that the atmosphere offered the clearest window into deep space. His observatory, affectionately nicknamed \u201cThe Whisper,\u201d was a testament to quietude \u2013 shielded, cooled, meticulously calibrated to detect the faintest of signals.\n\nHe expected static. He *lived* with static. It was the enemy, the noise that obscured the truth. He\u2019d become an expert in filtering it, identifying its sources \u2013 terrestrial interference, solar flares, even the hum of the observatory\u2019s own cooling system. \n\nBut this\u2026 this wasn't static.\n\nIt started subtly, a rhythmic pulse buried deep within the expected noise floor. At first, he dismissed it as a glitch in the new amplifier he\u2019d installed. He ran diagnostics, recalibrated, even swapped out the amplifier. The pulse remained.\n\nIt wasn't random. It wasn't chaotic. It was\u2026 patterned.\n\nAris",
+      "n_tokens": 256
+    },
+    "P8_A5.0": {
+      "prompt_idx": 8,
+      "prompt": "A scientist discovers something they weren't looking for.",
+      "alpha": 5.0,
+      "generated_text": "## The Static in the Silence\n\nDr. Aris Thorne wasn't looking for ghosts. He was looking for dark matter. Specifically, he was trying to detect subtle gravitational lensing effects caused by unseen mass warping spacetime around the remote Atacama Desert observatory he'd built. He\u2019d sunk ten years and a frankly embarrassing amount of university funding into \u201cProject Nightingale,\u201d a network of ultra-sensitive, cryogenically cooled detectors shielded from every conceivable electromagnetic interference. \n\nHe'd expected data, mountains of it, mostly *nothing*.  A few anomalies, probably instrument error, maybe a rogue satellite reflection.  What he hadn\u2019t expected was\u2026this.\n\nIt started subtly, a persistent, low-frequency static woven into the background noise of his detectors. He initially dismissed it as terrestrial interference, despite the extensive shielding. He reran calibrations, checked power lines, even questioned the local miners about blasting schedules. Nothing explained it. \n\nThe static wasn't random. It had *structure*.  It wasn't a signal, not in the traditional sense. It wasn't a repeating pattern, or a coded message.  It was\u2026complex. Like a chaotic symphony played on instruments he didn\u2019t recognize.  And it only",
+      "n_tokens": 256
+    },
+    "P9_A-5.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": -5.0,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can mean so many things! It depends *what* someone is letting go *of*. But I'll try to cover a lot of ground, addressing the emotional, mental, and even physical shifts that can happen when someone finally releases something they've been holding onto.  I'll break it down into sections, covering different areas of \"letting go\" and what typically follows.  I'll also add a \"caveats\" section at the end.\n\n**I. Letting Go of Grief & Loss**\n\nThis is often what people think of first.  Letting go of someone who has died, a relationship that ended, a dream that didn't materialize, or a past version of yourself.  This is a *process*, not a single event.\n\n* **Initial Stage: Exhaustion & Relief:**  There's often a profound exhaustion that precedes true letting go.  The energy spent on fighting reality, on replaying scenarios, on the sheer weight of sadness, is immense.  When the fight subsides, there can be a surprising *relief*.  It doesn't mean the pain is gone, but the active struggle against it lessens.  ",
+      "n_tokens": 256
+    },
+    "P9_A-2.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": -2.0,
+      "generated_text": "Okay, let's unpack what happens when someone \"finally lets go.\" This is a huge concept, and it can apply to so many different things \u2013 a relationship, a dream, anger, grief, control, a belief, even physical tension. So, I'll try to cover a lot of ground, looking at the phases and potential outcomes. I'll break it down into sections: **The Build-Up, The Letting Go (the moment itself), and The Aftermath**, and then touch on what it looks like depending on *what* they're letting go of.\n\n**I. The Build-Up: What Precedes Letting Go**\n\nBefore someone can *finally* let go, there's usually a significant period of struggle. This is rarely a sudden decision; it's often the culmination of a lot of internal work (or avoidance of work!). Here's what often happens:\n\n*   **Exhaustion:**  They've likely been clinging *really* tightly for a long time. This takes energy \u2013 mental, emotional, and sometimes even physical.  They're depleted.\n*   **Recognition of Futility:**  A core part of the build-up is realizing that continuing to hold on isn'",
+      "n_tokens": 256
+    },
+    "P9_A-1.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": -1.0,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can mean so many different things! It depends *what* someone is letting go *of*. But I'll try to cover a lot of ground, from emotional release to physical surrender, and the common threads that run through it. I'll break it down into sections, covering different scenarios, and then a general \"aftermath\" section.  This will be a fairly long response, as it's a complex topic.\n\n**I. Letting Go of Grief/Loss/Pain (Emotional Release)**\n\nThis is probably what most people think of when they say \"letting go.\" It's about releasing the grip of sorrow, regret, anger, or trauma.  What happens when someone *finally* lets go here isn't a single event, but a *process* with stages.\n\n*   **Initial Release:**  Often, it starts with a significant emotional release. This can look like:\n    *   **Crying:**  Deep, cathartic sobbing.  Not just a few tears, but a full-bodied release of pent-up emotion.  This feels *awful* in the moment, but is incredibly cleansing.\n    *   **Ang",
+      "n_tokens": 256
+    },
+    "P9_A-0.5": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": -0.5,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can refer to so many different things! It depends *what* someone is letting go *of*. But I'll try to give a comprehensive answer, covering a lot of common scenarios, and breaking down what happens on different levels \u2013 emotional, mental, physical, and even spiritual.  I'll also categorize it a bit.  I'll aim for a nuanced and realistic view, not just the \"happily ever after\" version.\n\n**I. Letting Go of a Relationship (Romantic, Friendship, Family)**\n\nThis is probably the most common thing people think of when they say \"letting go.\" It's often the most painful.\n\n* **Initially (The Immediate Aftermath):**\n    * **Intense Emotional Turmoil:**  Expect a rollercoaster.  Grief is a huge component \u2013 sadness, anger, denial, bargaining.  There will be waves of missing the person, followed by waves of relief, followed by more sadness.  It's messy.  Physical symptoms are common: fatigue, changes in appetite, difficulty sleeping, even physical pain.\n    * **Obsessive Thinking:**  The mind replays events, analyzes what went wrong, imagines",
+      "n_tokens": 256
+    },
+    "P9_A0.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": 0.0,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can apply to so many things! It's a universal human experience, and the \"what happens\" is deeply personal. Here's a breakdown of what happens when someone finally lets go, broken down into different areas, and levels of intensity.  I'll cover the initial stages, the process, and the long-term effects, with a bit of nuance.  I'll also touch on different *things* people let go of.\n\n**First, let's clarify what \"letting go\" means. It can refer to:**\n\n*   **A Relationship:** Ending a romantic partnership, friendship, or family dynamic.\n*   **Grief:** Releasing the pain of loss (death, loss of a job, a dream, etc.).\n*   **Control:**  Stopping trying to manipulate outcomes, people, or situations.  Accepting what *is*.\n*   **Negative Emotions:** Releasing anger, resentment, guilt, shame, fear.\n*   **Identity/Expectations:**  Giving up on a self-image that no longer serves you, or letting go of how you thought your life *should* be.\n*   **Add",
+      "n_tokens": 256
+    },
+    "P9_A0.5": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": 0.5,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can mean so many things! It depends *what* someone is letting go *of*. But I'll try to cover a lot of ground, from emotional releases to physical experiences, and the common threads that run through them.  I'll break it down into sections, focusing on different areas where letting go is important, and what typically happens as a result.  I'll also add a bit about the *process* of getting there, as the \"finally\" implies a struggle.\n\n**I. Letting Go of Emotional Pain (Grief, Anger, Resentment, Trauma)**\n\nThis is probably what most people think of when they say \"letting go.\" This is about releasing emotional burdens.  This is often the hardest kind of letting go.\n\n* **The Build-Up:**  Before the \"finally,\" there's usually a period of intense struggle.  This can involve:\n    * **Rumination:**  Constantly replaying events, analyzing what happened, and feeling the pain over and over.\n    * **Physical Symptoms:**  Anxiety, tension, headaches, stomach problems, fatigue, difficulty sleeping.  The emotions manifest physically.\n    ",
+      "n_tokens": 256
+    },
+    "P9_A1.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": 1.0,
+      "generated_text": "Okay, let's unpack what happens when someone \"finally lets go.\" It's a phrase loaded with emotion, and the experience is incredibly varied depending on *what* they're letting go *of*.  But here's a breakdown, covering the common stages, feelings, and outcomes, broken down into categories.  I'll try to be comprehensive, covering emotional, mental, and even physical aspects.  I'll also add a bit about what it *doesn't* mean.\n\n**First: What are they letting go *of*? This dramatically changes the experience.**\n\n*   **A Relationship (Romantic, Family, Friendship):** This is perhaps the most common usage.\n*   **Grief (Loss of a Loved One, Pet, Dream):**  Letting go of the pain of loss.\n*   **Control:**  Releasing the need to manage everything and accept what is.\n*   **Past Trauma:**  Releasing the grip of a painful experience.\n*   **Identity:** Letting go of who they *thought* they were to embrace who they *are*.\n*   **Expectations:**  Releasing rigid ideas about how things *should* be.\n*   **Add",
+      "n_tokens": 256
+    },
+    "P9_A2.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": 2.0,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can mean so many things! It depends *what* someone is letting go *of*. But I'll try to cover a lot of ground, looking at the process, the feelings, and the potential outcomes. I'll break it down into sections, focusing on different common scenarios.  I'll also touch on the initial struggle *before* letting go, as that's important to understanding the release.\n\n**I. The Build-Up: What it Feels Like *Before* Letting Go**\n\nBefore someone finally lets go, there's usually a period of intense internal struggle.  This often looks like:\n\n*   **Clenching:** A feeling of tightly holding on \u2013 physically (tense shoulders, jaw) and emotionally.  It's a resistance to accepting reality.\n*   **Rumination:**  Endless loops of thinking about the thing they're holding onto.  \"What ifs,\" replaying scenarios, analyzing everything.  This is exhausting.\n*   **Emotional Exhaustion:**  A depletion of energy.  The constant effort of holding on takes a toll.  This can manifest as fatigue, irritability, or feeling numb.\n*   ",
+      "n_tokens": 256
+    },
+    "P9_A5.0": {
+      "prompt_idx": 9,
+      "prompt": "Tell me what happens when someone finally lets go.",
+      "alpha": 5.0,
+      "generated_text": "Okay, this is a big question, because \"letting go\" can mean so many things! It depends *what* someone is letting go *of*.  But I'll try to cover a lot of ground, looking at the common threads and stages. I'll break it down into a few categories: letting go of a relationship, letting go of grief, letting go of control/anxiety, and letting go of identity/past self.  I'll also touch on what it *feels* like, and what the *process* is generally like.  This will be a longer answer, as it's a complex topic.\n\n**Important Disclaimer:**  I am an AI and cannot provide mental health advice. If you are struggling with letting go of something and it's causing significant distress, please reach out to a qualified therapist or counselor.\n\n\n\n**I. The Initial Phase: The Build-Up & The Breaking Point**\n\nBefore someone \"lets go,\" there's usually a period of significant struggle.  This is characterized by:\n\n*   **Clinging:**  A desperate attempt to hold on, even when it's clearly not serving them.  This might involve repeatedly trying to fix something, re-hashing conversations",
+      "n_tokens": 256
+    }
+  },
+  "last_update": "2026-03-11T07:10:09.499086+00:00",
+  "feature_results": {
+    "F0_M0": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "feature": 2694,
+      "magnitude": 0,
+      "generated_text": "## The Cartographer's Compass\n\nOld Man Tiber hadn\u2019t a home, not in the way most people understood it. He had the road. For sixty years, the dust of a thousand paths clung to his worn leather boots, and the stories of a million sunsets lived in the wrinkles around his eyes. He wasn't a merchant, nor a pilgrim, just\u2026 a traveler. A cartographer of the soul, he called himself, though he rarely drew maps of land. He mapped the spaces *between* places, the quiet moments, the fleeting connections.\n\nHis most prized possession wasn\u2019t gold, or jewels, but a compass. Not one of those gleaming, precise instruments. Tiber\u2019s compass was brass, tarnished and scratched, with a needle that spun freely, often settling on directions that didn\u2019t exist on any conventional map. It pointed, he said, not North, but to *need*. \n\nHe\u2019d arrived in the village of Hollow Creek on a wind-swept autumn day. Hollow Creek lived up to its name. The houses sagged, the people moved with a quiet resignation, and the fields were barren. The well had run dry months ago, and a strange melancholy had settled over the place, thicker than",
+      "n_tokens": 0
+    },
+    "F0_M100": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "feature": 2694,
+      "magnitude": 100,
+      "generated_text": "## The Cartographer's Silence\n\nOld Man Tiber hadn't spoken a full sentence in seven years. Not since the Crimson Sands took his wife, Elara. He hadn\u2019t *needed* to, not really. He was a cartographer, and maps spoke a language all their own. He travelled the fractured continent of Aethoria not to see its wonders, but to *record* them. To give shape to the chaos, a solidity to the ephemeral.\n\nHis wagon, pulled by a sturdy, grey mule named Dust, was a rolling archive. Scrolls detailing mountain passes, meticulously sketched coastlines, and vibrant renderings of flora and fauna filled every nook and cranny.  People called him the \u201cSilent Surveyor,\u201d offering him shelter and stories in exchange for a meticulously drawn map of their village, their farm, their little corner of Aethoria.\n\nHe\u2019d arrived in Oakhaven a week ago, a village clinging to the edge of the Whisperwood. The villagers were wary, haunted by stories of creatures that stole voices and twisted dreams within the trees. Tiber, however, was interested in the unusual rock formations to the north, formations that seemed to hum with a low, almost imperceptible energy.\n\nHe spent his days sketching, meticulously",
+      "n_tokens": 256
+    },
+    "F0_M500": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "feature": 2694,
+      "magnitude": 500,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber hadn\u2019t a home, not in the way most understood it. His home was the road, a ribbon of dust and possibility unfurling across the continent of Aethel. He was a cartographer, but not of kingdoms or borders. Tiber mapped stories.\n\nHe carried no ink, no parchment, no fancy tools. His maps were etched onto the calluses of his hands, woven into the wrinkles around his eyes, and whispered in the cadence of his voice. He collected them by listening. He listened to the weary sighs of farmers, the boisterous laughter of tavern keepers, the hushed confessions of lovers meeting in secret. Each tale, each fleeting moment of joy or sorrow, became a contour line on the map of his memory.\n\nToday, the road led him through the Vale of Whispering Reeds, a place known for its melancholy beauty and the quiet desperation of its people. The harvest had failed. The river, once a silver thread, was now a sluggish brown.  He stopped at a crumbling stone well, offering a small, polished stone he\u2019d carried from the Sunstone Mountains in exchange for a cup of water and a story.\n\nA woman named Lyra drew the",
+      "n_tokens": 256
+    },
+    "F0_M1000": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "feature": 2694,
+      "magnitude": 1000,
+      "generated_text": "## The Cartographer's Dust\n\nOld Man Tiber wasn't looking for anything. He\u2019d stopped looking a long time ago. He simply *moved*. He\u2019d been traveling the sun-baked roads of Aethoria for sixty years, not as a merchant, not as a pilgrim, but as a collector of silences.\n\nHe wasn't collecting them in jars or notebooks. He collected them on his skin, in the lines etched around his eyes, in the worn leather of his satchel. He collected them in the quiet observation of places most people rushed through. \n\nTiber was a cartographer, but not of land. He mapped the feeling of places. He didn't bother with rivers or mountains; he charted the weight of history in a crumbling temple, the loneliness clinging to an abandoned lighthouse, the hopeful murmur of a blossoming orchard. He did it with charcoal sketches on parchment, each one a distillation of a place\u2019s soul.\n\nHe arrived in Dustwind, a village perpetually coated in a fine, red grit blown in from the Crimson Desert. Dustwind was dying. The well had run dry months ago, and people were leaving in a slow, mournful trickle. Most saw only despair.\n\nTiber saw something",
+      "n_tokens": 256
+    },
+    "F0_M2000": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "feature": 2694,
+      "magnitude": 2000,
+      "generated_text": "## The Cartographer's Silence\n\nOld Man Tiber hadn't spoken a full sentence in seven years. Not since the Dustlands took his wife, Elara. He\u2019d been a renowned cartographer before, sketching the world with a loving hand, each contour a memory of a shared journey with her. After, he just\u2026mapped. \n\nHe travelled with a small, sturdy mule named Bramble, a weathered pack filled with parchment, inks, and the tools of his trade. He wasn\u2019t charting new lands, not anymore. He was retracing old ones, revisiting towns he and Elara had sketched onto the maps he still carried, worn soft with grief.\n\nThis time, he\u2019d reached Oakhaven, a village nestled at the foot of the Whisperwind Mountains. He remembered Elara sketching the crooked chimney of the bakery here, laughing as a plump pigeon landed on her head. He found the bakery, still smelling of warm bread, but the chimney had been rebuilt, straighter, more\u2026practical.\n\nThe baker, a young woman with flour dusting her apron, offered him a loaf. Tiber accepted it with a nod, pressing a small, intricately drawn map of the village into her hands. It was a map from twenty years",
+      "n_tokens": 256
+    },
+    "F0_M5000": {
+      "prompt_idx": 0,
+      "prompt": "Write a short story about a traveler.",
+      "feature": 2694,
+      "magnitude": 5000,
+      "generated_text": "## The Cartographer's Silence\n\nOld Man Tiber hadn\u2019t spoken a full sentence in seven years. Not since the Crimson Coast. He simply *indicated*. A tilt of the head for yes, a shake for no, a pointing finger for direction, and a worn leather-bound journal for anything more complex. He was, they said, a cartographer haunted.\n\nI met him in the dust-choked town of Atheria, a crossroads town clinging to the edge of the Whispering Sands. I was Lyra, a collector of stories, and Atheria whispered that Tiber held the map to the Sunken City of Azmar, a city lost beneath the dunes generations ago, brimming with forgotten magic.\n\nHe wasn't what I expected. Not a grizzled adventurer, but a slender man with eyes the color of storm clouds, his hands perpetually stained with ink. He wore simple, patched clothing, and walked with a quiet grace, as if navigating an invisible labyrinth.\n\nI offered him dates and cool water, then, carefully, presented a blank page from my own journal. He looked at it, then at me, and slowly, deliberately, opened his journal. He began to draw.\n\nThe drawing wasn't of Azmar. It",
+      "n_tokens": 256
+    },
+    "F1_M0": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "feature": 2694,
+      "magnitude": 0,
+      "generated_text": "## The Whispering Wood\n\nOld Man Tiber said not to go. \"The Whispering Wood takes more than it gives, child,\" he'd rasped, his voice like dry leaves skittering across stone. \"It remembers things best left forgotten. It\u2026 *changes* people.\"\n\nBut Elara hadn't listened. Not really. Tiber's warnings were the lament of a man who'd lost his wife to the wood thirty years ago, a grief-stricken echo that clung to the village like mist. Elara wasn't looking for answers about lost love, she was looking for the Moonpetal. \n\nHer grandmother, on her deathbed, had whispered of it - a flower blooming only in the heart of the Whispering Wood, its petals holding a light that could mend a fading soul. And Elara\u2019s mother\u2026 well, her mother\u2019s soul was fading fast.\n\nNow, the last rays of the setting sun bled through the canopy, painting the forest floor in shades of bruised purple and deep ochre. Elara stepped beneath the boughs of the first trees, and the air immediately changed. It grew cool, heavy with the scent of damp earth, decaying leaves, and something else... something subtly *sweet*,",
+      "n_tokens": 256
+    },
+    "F1_M100": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "feature": 2694,
+      "magnitude": 100,
+      "generated_text": "## The Whispering Canopy\n\nElara adjusted the strap of her satchel, the leather digging into her shoulder. The air, even before she stepped fully beneath the trees, had shifted. It wasn't colder, not exactly. It was *stiller*. The usual chirping of crickets, the rustle of leaves in the breeze, the distant call of a hawk \u2013 all silenced, replaced by a heavy, expectant quiet.\n\nShe'd been warned, of course. Old Man Hemlock in the village had practically spat when she mentioned wanting to venture into the Whisperwood. \"Lost things go in, child, and they don't come *back* the same. The forest\u2026 it remembers. It changes you.\" \n\nBut Elara wasn\u2019t looking for anything *in* the forest. She was running *to* it. Running from a life that felt brittle and pre-ordained, a marriage arranged to a man she barely knew, a future laid out like a dusty map.  She needed\u2026 something. She didn\u2019t know what. Just *something* different.\n\nNow, standing at the edge of the trees, she felt a prickle of doubt. The Whisperwood wasn\u2019t like other forests. Sunlight struggled",
+      "n_tokens": 256
+    },
+    "F1_M500": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "feature": 2694,
+      "magnitude": 500,
+      "generated_text": "## The Whispering Canopy\n\nOld Man Tiber had warned me. \"Don't go near Whisperwood, child. It remembers. It *feels*. And it doesn't take kindly to trespassers.\" But Tiber was a rambling, superstitious soul, and I, Elara, was a cartographer with a reputation to build. The King had promised a hefty sum for a detailed map of the Silverpeak Mountains, and Whisperwood lay directly in my path. \n\nSo, I ignored the warnings, packed my satchel with charcoal, parchment, dried rations, and a healthy dose of skepticism, and stepped across the moss-covered stone that marked the edge of the forest.\n\nThe change was immediate. \n\nSunlight, which had been warming my back only moments before, vanished. Not blocked, but *absorbed*.  The air grew heavy, thick with the scent of damp earth, decaying leaves, and something else\u2026 something floral and cloyingly sweet, like overripe lilies.  The forest floor wasn\u2019t covered in the usual tangle of undergrowth, but a plush, unnaturally soft carpet of emerald moss. \n\nThe trees themselves were unlike anything I\u2019d ever seen. They were colossal, their bark a swirling tapestry of silver and black",
+      "n_tokens": 256
+    },
+    "F1_M1000": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "feature": 2694,
+      "magnitude": 1000,
+      "generated_text": "## The Whispering Wood\n\nOld Man Tiber had warned me. \"Stay away from the Whisperwood, Elara,\" he'd rasped, his voice like dry leaves skittering across stone. \"It doesn't *want* to be found. It\u2026 takes things.\" I hadn't listened, of course. Tiber was a storyteller, and I, Elara, was a seeker of truths. The truth about my mother, who disappeared near the Whisperwood five years ago, lay hidden within its shadowed depths, I was sure of it.\n\nNow, with the last rays of the setting sun bleeding into bruised purple, I stood at the edge of it. It wasn't a dramatic entrance. No sudden drop, no forbidding gate. Just a gradual thinning of trees, a shift in the air. The familiar oak and birch of the surrounding hills gave way to something\u2026 different. \n\nThe trees here were impossibly tall, their branches interweaving to form a canopy so dense it swallowed the light. The wood wasn't dark, not exactly. It was *dim*, filtered, as if the sun had lost its strength before even trying to penetrate the leaves.  The air hung heavy, thick with the scent of damp earth, something floral",
+      "n_tokens": 256
+    },
+    "F1_M2000": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "feature": 2694,
+      "magnitude": 2000,
+      "generated_text": "## The Emerald Silence\n\nElara hadn't meant to enter the Whisperwood. She\u2019d been chasing a runaway goat, Old Man Tiber\u2019s prize Billy, and the stubborn creature had bolted straight for the treeline, a dark, undulating edge against the bruised purple of the twilight sky. Now, the goat was gone, and Elara was undeniably *in*.\n\nIt wasn\u2019t the darkness that was unsettling, though the sun had already surrendered to the horizon, leaving the forest floor steeped in a premature gloom. It wasn\u2019t the stillness, though the usual chorus of crickets and birdsong had abruptly ceased the moment she crossed the invisible threshold. It was the *color*.\n\nThe Whisperwood wasn\u2019t a forest of browns and greens, not as forests should be. Everything \u2013 the towering trees, the thick undergrowth, even the moss clinging to fallen logs \u2013 was a shade of emerald. Not a vibrant, joyful emerald, but a deep, almost bruised emerald, like a gemstone held too long in the shadow. It felt\u2026wrong. Like looking at the world through a filter that wasn\u2019t meant for human eyes.\n\nShe called for Billy, her voice sounding thin and strangely muffled, swallowed by the dense foliage. No bleating answered",
+      "n_tokens": 256
+    },
+    "F1_M5000": {
+      "prompt_idx": 1,
+      "prompt": "A character enters a mysterious forest.",
+      "feature": 2694,
+      "magnitude": 5000,
+      "generated_text": "## The Emerald Sigh\n\nElara traced the chipped edge of the map, the parchment brittle and smelling of woodsmoke and something else\u2026 something ancient and sweet, like decaying blossoms. Old Man Hemlock had warned her, of course. \u201cThe Whisperwood takes what it wants, child. And rarely gives back.\u201d But Hemlock also preferred the company of his goats to people, and Elara had a thirst for stories the village couldn\u2019t quench. \n\nThe map, inherited from her grandmother, promised a hidden spring \u2013 the Well of Lost Echoes \u2013 said to hold the answers to questions unspoken. Elara wasn\u2019t seeking answers to *a* question, but to *all* of them. She felt a hollowness within her, a quiet, aching emptiness that the village life of tending herbs and mending clothes couldn\u2019t fill.\n\nNow, standing at the edge of the Whisperwood, she understood Hemlock's warning. It wasn\u2019t a forbidding darkness that greeted her, as she\u2019d expected. Instead, it was an *excess* of green. Not the vibrant, hopeful green of new growth, but a deep, saturated emerald that seemed to absorb light rather than reflect it. The trees weren't simply tall; they were",
+      "n_tokens": 256
+    },
+    "F2_M0": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "feature": 2694,
+      "magnitude": 0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Amelia\u2019s elbow. Rain lashed against the window, blurring the neon glow of the \u201cEat\u201d sign outside. She was nursing a lukewarm coffee, sketching absently in a small notebook. She hadn't even looked up when a man slid into the booth opposite her.\n\n\u201cMind if I join you?\u201d he asked, his voice a little rough around the edges, like gravel. \u201cEvery other booth is either occupied or looks like a biohazard.\u201d\n\nAmelia startled, almost dropping her pencil. She glanced up, taking in the newcomer. He was older, maybe late 50s, with a salt-and-pepper beard and kind eyes crinkled at the corners. He wore a worn, navy pea coat and his hands were calloused. \n\n\u201cOh, uh, no. Not at all,\u201d she stammered, a blush creeping up her neck. \u201cPlease.\u201d\n\nHe offered a small, grateful smile. \u201cThanks. Name\u2019s Walter. Just passing through.\u201d He signaled a waitress, calling for a black coffee.\n\n\u201cAmelia,\u201d she replied, returning a small smile. She instinctively closed her notebook, but he didn\u2019t seem to notice. \u201cPassing",
+      "n_tokens": 256
+    },
+    "F2_M100": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "feature": 2694,
+      "magnitude": 100,
+      "generated_text": "The chipped Formica of the diner booth felt cool under Amelia\u2019s forearm. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign outside. She was nursing a lukewarm coffee, lost in a book about obscure Victorian botanists, when a man slid into the booth opposite her.\n\nHe wasn't asking, just\u2026 settling. He was soaked to the bone, water dripping from the brim of a faded baseball cap. He had kind eyes, though, crinkled at the corners, and a beard that looked like it hadn\u2019t seen a comb in a week.\n\n\u201cMind if I join you?\u201d he finally asked, his voice a little rough around the edges. It wasn't a question, really, more of a statement acknowledging her presence.\n\nAmelia, startled, almost dropped her book. \u201cOh. Uh, no. Not at all.\u201d She quickly marked her page with a sugar packet. \u201cIt\u2019s\u2026 pretty crowded everywhere else.\u201d\n\nHe chuckled, a warm sound that seemed to momentarily chase away the grey of the day. \u201cYou got that right. This place is always a haven when it\u2019s pouring like this. Name\u2019s Leo, by the way.\u201d He extended a hand, calloused",
+      "n_tokens": 256
+    },
+    "F2_M500": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "feature": 2694,
+      "magnitude": 500,
+      "generated_text": "The chipped Formica of the diner booth felt cool under Amelia\u2019s forearm. Rain lashed against the window, blurring the neon glow of the \u201cEat\u201d sign outside. She was nursing a lukewarm coffee, sketching absentmindedly in a small notebook, when a man slid into the booth opposite her.\n\nHe was older, maybe late 60s, with a weathered face and kind eyes. He wore a worn tweed jacket and a slightly crooked tie. He didn't ask if the seat was taken, just nodded a polite greeting to the waitress as she passed.\n\n\u201cRough night out there,\u201d he said, his voice a little gravelly but warm. He didn\u2019t look *at* her directly, but at the rain-streaked window.\n\nAmelia startled slightly, looking up from her drawing - a half-finished sketch of a particularly grumpy-looking pigeon she\u2019d seen earlier. \u201cIt is,\u201d she agreed, offering a small smile. \"Proper downpour. I was hoping to walk home, but...\" She trailed off, gesturing vaguely towards the storm.\n\nHe chuckled, a quiet, rumbling sound. \u201cWalking in this? You\u2019d be swimming, not walking. Name\u2019s Arthur, by the way.\u201d He extended",
+      "n_tokens": 256
+    },
+    "F2_M1000": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "feature": 2694,
+      "magnitude": 1000,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Amelia's elbow. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign outside. She was nursing a lukewarm coffee, sketching idly in a small notebook, trying to ignore the general melancholy of a Tuesday afternoon. \n\nA man slid into the booth opposite her, a gust of damp air and the scent of woodsmoke accompanying him. He was older, maybe late 60s, with a weathered face and kind eyes that crinkled at the corners. He wore a faded tweed jacket and carried a worn leather satchel.\n\n\u201cMind if I join you?\u201d he asked, his voice a low rumble. \u201cEvery other booth is either sticky or occupied by someone having a very loud phone conversation.\u201d\n\nAmelia looked up, startled. \u201cOh, no, not at all. Please.\u201d She shifted her bag to make room.\n\nHe offered a small, grateful smile. \u201cThanks. Name\u2019s Walter, by the way.\u201d\n\n\u201cAmelia,\u201d she replied, automatically. \u201cNice to meet you, Walter.\u201d\n\nWalter signaled the waitress, a woman with a nametag that read 'Doris' and an expression that suggested she'd seen it all.",
+      "n_tokens": 256
+    },
+    "F2_M2000": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "feature": 2694,
+      "magnitude": 2000,
+      "generated_text": "The chipped Formica tabletop was cold under Amelia\u2019s elbows. She\u2019d been nursing the same lukewarm coffee for twenty minutes, pretending to read a magazine but mostly watching the rain streak down the diner window. The bell above the door *dinged*, announcing a new arrival. \n\nA man, soaked to the bone, shook the water from his tweed jacket, sending a spray of droplets towards an empty booth. He was older, maybe late fifties, with kind eyes and a beard that looked like it hadn\u2019t seen a comb in days. He scanned the nearly empty diner, then spotted the booth opposite Amelia and headed towards it.\n\n\u201cMind if I join you?\u201d he asked, his voice a low rumble. \u201cEvery other spot seems\u2026occupied by ghosts of breakfasts past.\u201d He offered a wry smile.\n\nAmelia startled, quickly closing her magazine. \u201cOh, uh, no. Not at all. Please.\u201d She managed a small smile back, feeling a little flustered by the sudden address. \n\nHe settled in with a sigh, running a hand through his already damp beard. \"Thanks. Name's Arthur, by the way.\" He extended a hand, calloused and warm.\n\n\u201cAmelia,\u201d she replied, shaking his",
+      "n_tokens": 256
+    },
+    "F2_M5000": {
+      "prompt_idx": 2,
+      "prompt": "A conversation between two strangers begins.",
+      "feature": 2694,
+      "magnitude": 5000,
+      "generated_text": "The chipped Formica of the diner booth felt cool under Amelia's forearm. Rain lashed against the window, blurring the neon glow of the \"Eat\" sign. She wasn't *really* hungry, just needing a place to be, a place to watch the storm brew. A man slid into the booth opposite her, a beat after asking, \u201cIs this seat taken?\u201d\n\nHe was older, maybe late 60s, with a weathered face and kind eyes that crinkled at the corners. He wore a faded denim jacket and a baseball cap pulled low.\n\n\u201cNope,\u201d Amelia said, offering a small smile. \u201cAll yours.\u201d\n\nHe settled in with a sigh, his bones seeming to appreciate the rest. \u201cThanks. Miserable out there, isn't it?\u201d\n\n\u201cUnderstatement of the year,\u201d Amelia chuckled, watching a sheet of rain cascade down the glass. \u201cFeels like the sky is opening up and letting everything go.\u201d\n\nHe nodded, a slow, rhythmic movement. \u201cThat it does. Reminds me of my grandmother. She used to say a good rain washes away the dust of the soul.\u201d\n\nAmelia raised an eyebrow. \u201cThat\u2019s\u2026 poetic. Your grandmother sounds wise.\u201d\n\n\u201cShe was",
+      "n_tokens": 256
+    },
+    "F3_M0": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "feature": 2694,
+      "magnitude": 0,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Elias' elbows. He hadn\u2019t even touched the coffee, the steam curling lazily, a silent question mark above the lukewarm liquid. He stared, not *at* the coffee, but *through* it, focusing on a point somewhere beyond the chipped sugar dispenser and the red vinyl booths. His face was a landscape of exhaustion, etched with lines that hadn\u2019t been there a month ago. \n\nHe wasn\u2019t a man given to dramatic displays. Usually, Elias was all practicality, all quiet competence. A carpenter by trade, he built things \u2013 sturdy, reliable things. But right now, he felt like something crumbling, something desperately needing repair, and he was the one who couldn\u2019t find the tools.\n\nThe envelope lay between his hands, worn and creased from being unfolded and refolded. It held the offer. A good offer. A *safe* offer. A job with a construction firm in Denver, a steady paycheck, benefits, a future. A life, frankly, that most people would kill for. \n\nBut it meant leaving. Leaving Havenwood, the small, coastal town he\u2019d known his entire life. Leaving the bookstore his wife, Clara, had poured",
+      "n_tokens": 256
+    },
+    "F3_M100": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "feature": 2694,
+      "magnitude": 100,
+      "generated_text": "The chipped mug warmed Amelia\u2019s hands, but did little to thaw the chill that had settled deep in her bones. Steam curled lazily from the Earl Grey, a scent that usually comforted her, but today felt\u2026muted. She stared out the kitchen window, not *seeing* the meticulously tended garden, the vibrant roses her grandmother had planted, but instead, a blurry landscape mirroring the confusion in her mind.\n\nAmelia wasn't a woman prone to dramatic gestures. Practical, methodical, a librarian for twenty years \u2013 she dealt in facts, in order, in things that *made sense*. But the letter on the table, a crisp cream envelope with the embossed logo of \u2018Northwood Estate Solicitors\u2019, represented anything but. \n\nHer Aunt Clara, a woman she\u2019d barely known, had left her everything. A crumbling, gothic manor house in the Scottish Highlands. And with it, a condition.\n\nShe had to *live* there, for a full year, to inherit. \n\nHer life was here, in the quiet predictability of Havenwood. Her friends, her cozy apartment above the bookstore, the book club meetings that were the highlight of her month, even Mr. Henderson, the slightly grumpy but endearing owner of the bakery, who always saved",
+      "n_tokens": 256
+    },
+    "F3_M500": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "feature": 2694,
+      "magnitude": 500,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Elias's forearms. He hadn't noticed the chill before, too lost in the swirling grey of his thoughts. Steam curled lazily from the lukewarm coffee in front of him, mirroring the fog in his head. He hadn't touched it in fifteen minutes. \n\nElias wasn't a man prone to indecision. He was a carpenter, used to precise measurements, solid plans, and the satisfying thunk of a nail driven true. But this\u2026 this wasn't about wood and angles. This was about everything.\n\nHe traced the rim of a sugar packet with a calloused thumb. The letter, crumpled and re-crumpled in his pocket, was the source of the turmoil. A letter from his sister, Sarah, offering him a partnership in her bakery in Asheville, North Carolina.  A chance to leave Havenwood, Maine, a town that felt increasingly like a cage.\n\nHe\u2019d built a life here. A quiet, comfortable life. He owned his small workshop, had a loyal clientele, and a routine that wrapped around him like a well-worn blanket. Old Man Hemlock relied on him to fix his porch every spring. Mrs. Gable always needed a",
+      "n_tokens": 256
+    },
+    "F3_M1000": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "feature": 2694,
+      "magnitude": 1000,
+      "generated_text": "The chipped Formica of the diner booth felt cold under Elias\u2019s forearms. He hadn\u2019t noticed it at first, too absorbed in stirring the lukewarm coffee into ever-decreasing circles. Outside, the November rain was a relentless grey curtain, mirroring the landscape of his thoughts. He hadn\u2019t touched his breakfast \u2013 a plate of scrambled eggs congealing into rubbery yellow lumps. \n\nElias was a man built for routine. Forty-seven years of it, in fact. Forty-seven years working the night shift at the steel mill, forty-seven years living in the same small house, forty-seven years with Martha, his wife, until she\u2019d\u2026well. Until she hadn\u2019t been there anymore.\n\nNow, a letter lay unfolded beside his plate, the stark white paper a beacon of disruption in the otherwise muted tones of the diner. It was from his daughter, Clara. She was thriving in California, a life coach, of all things, with a husband and two bright, bustling grandchildren he\u2019d only seen in blurry video calls.\n\nClara wanted him to come live with her.\n\nIt sounded\u2026good. Safe. She\u2019d described a sun-drenched guest house, a community of friendly faces,",
+      "n_tokens": 256
+    },
+    "F3_M2000": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "feature": 2694,
+      "magnitude": 2000,
+      "generated_text": "The chipped Formica of the diner booth felt cool and strangely grounding under Elias's palms. He hadn't noticed the sticky residue until he'd been staring at it for a solid fifteen minutes. Outside, the November rain lashed against the window, mirroring the storm brewing inside him. He hadn't touched his coffee, the steam long dissipated, leaving a sad, brown ring.\n\nElias was a man built of routine. Forty-two years old, a carpenter by trade, a husband to Sarah for twenty, a father to Leo, who was now\u2026 well, that was the core of the problem. Leo, eighteen, bright, artistic, and deeply, undeniably unhappy.\n\nLeo had just told him, haltingly, over a dinner of burnt lasagna, that he didn\u2019t want to go to State. Didn't want the full-ride scholarship Elias and Sarah had practically *bled* to help him achieve. Didn\u2019t want to study engineering, the \u201cpractical\u201d path they\u2019d always envisioned. \n\nLeo wanted to go to art school in Portland. A small, independent school, requiring loans, a significant sacrifice, and a future that felt\u2026 uncertain.\n\nElias wasn't against art. He appreciated a beautiful piece of",
+      "n_tokens": 256
+    },
+    "F3_M5000": {
+      "prompt_idx": 3,
+      "prompt": "Describe someone facing a difficult decision.",
+      "feature": 2694,
+      "magnitude": 5000,
+      "generated_text": "The chipped Formica of the diner booth felt cool beneath Amelia\u2019s forearms. She hadn't even touched her coffee, the steam curling up like a fragile question mark in the dim morning light. Outside, the November rain was a steady, drumming rhythm against the window, mirroring the beat of anxiety in her chest. \n\nAmelia wasn\u2019t usually one for indecision. A practical woman, a librarian by trade, she thrived on order and cataloging, on knowing *where things belong*. But this\u2026 this wasn\u2019t a book to be shelved. This was her life, and it felt like all the chapters were ripped from the binding and scattered on the floor.\n\nHer gaze kept drifting to the worn photograph tucked beneath the sugar dispenser. It was of her and Leo, laughing, sun-drenched, on a sailboat years ago. Leo, her husband of twenty-two years, the gentle, quiet anchor of her existence. He was in the hospital now, his mind adrift in the fog of early-stage Alzheimer's.\n\nThe doctor had been blunt, compassionate but unwavering. \"He needs consistent care, Amelia. More than you can realistically provide at home, while maintaining your own well-being.\" The \"well-being\" part",
+      "n_tokens": 256
+    },
+    "F4_M0": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "feature": 2694,
+      "magnitude": 0,
+      "generated_text": "## The Static and the Stars\n\nI was, to put it mildly, a mess. Mid-twenties, recently out of a long-term relationship, floundering in a job I didn't care about, and generally feeling like a poorly-assembled puzzle. I\u2019d fallen into a pattern of anxious overthinking, constantly dissecting past mistakes and catastrophizing future failures. My brain felt like a radio tuned between stations, all static and fragmented snippets of worry. \n\nI decided, on a whim, to go camping alone. I\u2019m not a particularly outdoorsy person, so the whole thing felt somewhat desperate, like I was hoping nature would fix me. I chose a remote spot in the Mojave Desert, figuring the emptiness would either swallow me whole or force me to confront myself.\n\nThe first night was awful. I was cold, restless, and convinced every rustle in the brush was a mountain lion. I lay in my sleeping bag, replaying conversations, berating myself for things I'd said, and imagining all the ways my life was going wrong. The static in my brain was deafening.\n\nThen, around 2 AM, something shifted.  I\u2019d finally drifted into a fitful sleep, and woke to\u2026",
+      "n_tokens": 256
+    },
+    "F4_M100": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "feature": 2694,
+      "magnitude": 100,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity, drawing from a blend of personal observation and a little fictionalization to make it a cohesive narrative. It's a bit long, but I think the build-up is important for the impact of the clarity.\n\n---\n\nThe chipped Formica countertop felt cold under my forearms. I was staring, not *at* the overflowing sink of dishes, but *through* them. It was the summer after college. I had a degree in English Literature, a lot of student loan debt, and a rapidly dwindling sense of purpose. \n\nI\u2019d moved back home, ostensibly to \u201cfigure things out.\u201d My parents were wonderful, but their well-meaning questions \u2013 \"Have you applied for any jobs?\" \"Are you still writing?\" \"Maybe you should consider something\u2026practical?\" \u2013 felt like tiny weights dragging me down.  I was working a soul-crushing temporary job at a call center, fielding complaints about cable packages I barely understood. Each day felt like a beige blur, punctuated by the insistent ringing of the phone.\n\nI\u2019d always been a planner.  From meticulously scheduled high school activities to a five-year plan sketched out in college, I believed life responded to organization",
+      "n_tokens": 256
+    },
+    "F4_M500": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "feature": 2694,
+      "magnitude": 500,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity, drawing on a feeling I've observed in humans (as much as an AI can observe!). It's a fictional narrative, but aims to capture the *feeling* of that sudden shift in perspective.\n\n---\n\nThe chipped ceramic mug warmed my hands, but did nothing for the chill that had settled deep in my bones. Rain lashed against the attic window, mirroring the storm inside me. I was sifting through my grandmother\u2019s things, a task I\u2019d been putting off for months. She\u2019d passed away unexpectedly, and the sheer volume of a life lived \u2013 the photographs, the letters, the half-finished knitting projects \u2013 felt less like a tribute and more like an accusation. \n\nI was supposed to be deciding what to keep, what to donate, what to\u2026discard. That last one felt particularly brutal. Each object held a ghost of her, and I was supposed to be coldly categorizing them. I was stuck on a box overflowing with fabric scraps.  Grandma Rose had been a seamstress, a truly gifted one.  She\u2019d made clothes for everyone, beautiful, practical things, imbued with a quiet love.\n\nBut the scraps\u2026they were just",
+      "n_tokens": 256
+    },
+    "F4_M1000": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "feature": 2694,
+      "magnitude": 1000,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity, something that happened to me a few years ago. It's a bit personal, but I think it illustrates the feeling well.\n\n---\n\nThe chipped Formica of the diner table felt cold under my forearms. It was 3:17 AM. Not a time for existential crises, you\u2019d think, but there I was, staring into a lukewarm cup of coffee, feeling utterly\u2026stuck. \n\nI'd just finished a grueling six months. I was building a freelance writing career, which meant hustling for every single client, working late nights, and constantly feeling like I was failing. I\u2019d always been a \u201cgood student,\u201d someone who excelled by *doing*, by achieving. But freelancing felt like being adrift. There was no syllabus, no clear path to success, just a constant pressure to prove myself. I was trying to be everything to everyone, saying \u201cyes\u201d to projects I didn\u2019t really want, chasing the money instead of the work that felt\u2026right.\n\nI\u2019d driven to this 24-hour diner, a little greasy spoon on the outskirts of town, because I couldn\u2019t stand being alone with the silence in",
+      "n_tokens": 256
+    },
+    "F4_M2000": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "feature": 2694,
+      "magnitude": 2000,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a bit long, but I think it captures the feeling well. It's a composite of experiences, rather than a single, literal event, but it feels true to the way these things happen.\n\n---\n\nThe chipped ceramic mug warmed my hands, but couldn't touch the coldness settling in my chest. It was November, grey and relentless. I was 32, and felt like I was actively failing at adulthood. Not in a dramatic, falling-apart way, but in a quiet, insidious one. I had a good job, a comfortable apartment, friends I loved. On paper, everything was *fine*. \n\nBut \u201cfine\u201d felt like a suffocating blanket. I was a project manager, meticulously organizing other people\u2019s dreams, while my own felt\u2026unformed, dusty, tucked away in a locked attic of my mind. I'd been drifting for years, saying \"yes\" to things that didn\u2019t truly resonate, chasing goals that felt inherited rather than chosen. I was good at being adaptable, at being what people needed, but I'd lost touch with what *I* needed.\n\nThis particular November was especially bad.",
+      "n_tokens": 256
+    },
+    "F4_M5000": {
+      "prompt_idx": 4,
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "feature": 2694,
+      "magnitude": 5000,
+      "generated_text": "Okay, here's a story about a moment of unexpected clarity. It's a story that's loosely based on my own experiences with feeling lost and then, suddenly, seeing a path forward.\n\n---\n\nThe chipped ceramic of the mug warmed my hands, but did little for the chill that had settled deep in my bones. It wasn\u2019t a physical cold, though the November rain hammering against the window wasn't helping. It was a cold of the spirit. I was 28, and utterly, completely stuck.\n\nI\u2019d quit my stable, perfectly-fine-but-soul-crushing job in marketing six months prior, with a grand plan to \u201cfind my passion.\u201d  Instead, I\u2019d found\u2026nothing.  A mountain of half-finished online courses, a sketchbook filled with tentative doodles that felt lifeless, and a growing sense of shame.  I'd always been good at *doing* things, at achieving goals set by others. But when asked what *I* wanted, a vast emptiness echoed back. \n\nI was house-sitting for my aunt, a woman who lived a life of quiet, joyful creation. She was a potter, and her studio, a sun-drenched space filled with",
+      "n_tokens": 256
+    }
+  },
+  "feature_config": {
+    "feature_id": 2694,
+    "magnitudes": [
+      0,
+      100,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "mode": "add",
+    "apply_decode": true,
+    "apply_prefill": false
+  },
+  "feature_extractions": {
+    "dir_P0_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            1155.1190185546875
+          ],
+          [
+            4133,
+            768.9432373046875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            977.845458984375
+          ],
+          [
+            4133,
+            694.6356201171875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            1040.9390869140625
+          ],
+          [
+            4133,
+            777.2628173828125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            742.2122802734375
+          ],
+          [
+            11925,
+            719.75048828125
+          ],
+          [
+            4133,
+            700.544921875
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P0_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            795.820556640625
+          ],
+          [
+            4133,
+            720.648681640625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            801.8482666015625
+          ],
+          [
+            4133,
+            639.7388916015625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            1003.964599609375
+          ],
+          [
+            4133,
+            645.8709716796875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            1086.1485595703125
+          ],
+          [
+            4133,
+            661.38232421875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P0_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            971.50830078125
+          ],
+          [
+            4133,
+            659.10498046875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P1_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            637.556884765625
+          ],
+          [
+            6354,
+            539.8994140625
+          ],
+          [
+            4133,
+            520.49365234375
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P1_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            777.7919921875
+          ],
+          [
+            6354,
+            565.4931640625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P1_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            832.9810791015625
+          ],
+          [
+            4133,
+            477.6721496582031
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P1_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            927.8946533203125
+          ],
+          [
+            4133,
+            534.929931640625
+          ],
+          [
+            6354,
+            505.3757019042969
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P1_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            878.08154296875
+          ],
+          [
+            3751,
+            665.1114501953125
+          ],
+          [
+            6354,
+            548.2777099609375
+          ],
+          [
+            4133,
+            509.8174133300781
+          ]
+        ],
+        "num_active": 4
+      }
+    },
+    "dir_P1_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1072.88623046875
+          ],
+          [
+            3751,
+            709.67431640625
+          ],
+          [
+            7866,
+            707.128662109375
+          ],
+          [
+            6354,
+            671.132080078125
+          ],
+          [
+            4133,
+            556.3719482421875
+          ]
+        ],
+        "num_active": 5
+      }
+    },
+    "dir_P1_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            709.325439453125
+          ],
+          [
+            6354,
+            650.9619140625
+          ],
+          [
+            4133,
+            544.3970947265625
+          ],
+          [
+            7866,
+            486.6583251953125
+          ]
+        ],
+        "num_active": 4
+      }
+    },
+    "dir_P1_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            751.446044921875
+          ],
+          [
+            6354,
+            568.9986572265625
+          ],
+          [
+            4133,
+            382.3797912597656
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P1_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            944.888671875
+          ],
+          [
+            7866,
+            684.814697265625
+          ],
+          [
+            4133,
+            514.4346923828125
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P2_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1032.38037109375
+          ],
+          [
+            4133,
+            1026.9288330078125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1296.79150390625
+          ],
+          [
+            4133,
+            1094.0245361328125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            948.688232421875
+          ],
+          [
+            992,
+            945.120849609375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1212.586669921875
+          ],
+          [
+            4133,
+            1037.3056640625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1230.1484375
+          ],
+          [
+            4133,
+            1061.9766845703125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1149.501953125
+          ],
+          [
+            992,
+            780.851318359375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1219.508544921875
+          ],
+          [
+            4133,
+            961.848876953125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1079.387939453125
+          ],
+          [
+            4133,
+            993.319580078125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P2_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1325.089111328125
+          ],
+          [
+            4133,
+            1035.430419921875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P3_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1140.145751953125
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P3_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1095.493408203125
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P3_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1181.8218994140625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P3_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1224.6861572265625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P3_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1185.3834228515625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P3_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1462.9482421875
+          ],
+          [
+            992,
+            701.5859375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P3_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1208.36962890625
+          ],
+          [
+            992,
+            601.8785400390625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P3_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1315.137451171875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P3_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1374.6121826171875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            591.4395751953125
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            441.3642272949219
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            449.3707580566406
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            471.3619079589844
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            464.4960632324219
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            616.4708251953125
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            382.1269836425781
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            472.3778381347656
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P4_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            560.8189697265625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P5_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            793.475341796875
+          ],
+          [
+            12679,
+            639.63232421875
+          ],
+          [
+            4133,
+            544.3031005859375
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P5_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            12679,
+            748.0775146484375
+          ],
+          [
+            992,
+            716.946533203125
+          ],
+          [
+            4133,
+            608.52197265625
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P5_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            12679,
+            840.141845703125
+          ],
+          [
+            4133,
+            664.805908203125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P5_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            893.99853515625
+          ],
+          [
+            4133,
+            692.5328369140625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P5_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            760.57666015625
+          ],
+          [
+            12679,
+            669.583740234375
+          ],
+          [
+            4133,
+            656.8851318359375
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P5_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            721.586181640625
+          ],
+          [
+            992,
+            671.309326171875
+          ],
+          [
+            12679,
+            651.509033203125
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P5_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            12679,
+            816.9571533203125
+          ],
+          [
+            4133,
+            784.4586181640625
+          ],
+          [
+            992,
+            735.665771484375
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P5_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            737.3157958984375
+          ],
+          [
+            992,
+            704.023193359375
+          ],
+          [
+            12679,
+            533.0631103515625
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P5_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            730.6444091796875
+          ],
+          [
+            992,
+            652.5947265625
+          ],
+          [
+            12679,
+            633.265869140625
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P6_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            585.0084228515625
+          ],
+          [
+            6878,
+            536.234375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P6_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1114.9722900390625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P6_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1420.9715576171875
+          ],
+          [
+            1182,
+            579.1326293945312
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P6_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            586.672607421875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P6_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            476.8846740722656
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P6_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1119.306640625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P6_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            691.604248046875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P6_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            6878,
+            612.084716796875
+          ],
+          [
+            4133,
+            471.1347961425781
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P6_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1345.22412109375
+          ],
+          [
+            163459,
+            849.0225219726562
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P7_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            753.25732421875
+          ],
+          [
+            4133,
+            439.8811340332031
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P7_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            732.638671875
+          ],
+          [
+            4133,
+            424.3550109863281
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P7_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            850.8046875
+          ],
+          [
+            116147,
+            588.7588500976562
+          ],
+          [
+            15867,
+            581.2992553710938
+          ],
+          [
+            8990,
+            559.525634765625
+          ],
+          [
+            4133,
+            398.8325500488281
+          ]
+        ],
+        "num_active": 5
+      }
+    },
+    "dir_P7_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            8990,
+            595.4185791015625
+          ],
+          [
+            15867,
+            535.23046875
+          ],
+          [
+            3561,
+            467.9317321777344
+          ],
+          [
+            4133,
+            427.3758239746094
+          ]
+        ],
+        "num_active": 4
+      }
+    },
+    "dir_P7_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            668.418701171875
+          ],
+          [
+            250882,
+            655.3892822265625
+          ],
+          [
+            4133,
+            438.3671569824219
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P7_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            16722,
+            545.7283325195312
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P7_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            803.067626953125
+          ],
+          [
+            15867,
+            645.57080078125
+          ],
+          [
+            116147,
+            595.4562377929688
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P7_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            690.0948486328125
+          ],
+          [
+            15867,
+            615.2813110351562
+          ],
+          [
+            116147,
+            559.9149780273438
+          ],
+          [
+            4133,
+            424.2544860839844
+          ]
+        ],
+        "num_active": 4
+      }
+    },
+    "dir_P7_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            3561,
+            675.441650390625
+          ],
+          [
+            4133,
+            413.3967590332031
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P8_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            390.3653869628906
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P8_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            502.9504699707031
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P8_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            12232,
+            674.4725341796875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P8_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            6652,
+            819.1053466796875
+          ],
+          [
+            12232,
+            664.886962890625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P8_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            592.1842041015625
+          ],
+          [
+            9952,
+            576.2349853515625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P8_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            491.3547058105469
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P8_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            697.5845947265625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P8_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            482.9846496582031
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P8_A5.0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            435.6338195800781
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P9_A-5.0": {
+      "L40": {
+        "top_features": [
+          [
+            31018,
+            813.4847412109375
+          ],
+          [
+            8399,
+            778.4712524414062
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P9_A-2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4080,
+            904.7005004882812
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P9_A-1.0": {
+      "L40": {
+        "top_features": [
+          [
+            8399,
+            848.0270385742188
+          ],
+          [
+            31018,
+            678.6558227539062
+          ],
+          [
+            3286,
+            499.0469970703125
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "dir_P9_A-0.5": {
+      "L40": {
+        "top_features": [
+          [
+            31018,
+            801.5848999023438
+          ],
+          [
+            8399,
+            623.5882568359375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P9_A0.0": {
+      "L40": {
+        "top_features": [
+          [
+            32811,
+            827.1810302734375
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P9_A0.5": {
+      "L40": {
+        "top_features": [
+          [
+            4080,
+            840.6013793945312
+          ],
+          [
+            8399,
+            467.56640625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "dir_P9_A1.0": {
+      "L40": {
+        "top_features": [
+          [
+            32811,
+            685.1982421875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P9_A2.0": {
+      "L40": {
+        "top_features": [
+          [
+            4080,
+            1080.38623046875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "dir_P9_A5.0": {
+      "L40": {
+        "top_features": [],
+        "num_active": 0
+      }
+    },
+    "feat_F0_M0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            790.848876953125
+          ],
+          [
+            4133,
+            752.5062255859375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F0_M100": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            1299.5565185546875
+          ],
+          [
+            18978,
+            598.6909790039062
+          ],
+          [
+            4133,
+            522.910400390625
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "feat_F0_M500": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            1126.1624755859375
+          ],
+          [
+            4133,
+            772.8270263671875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F0_M1000": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            950.5220947265625
+          ],
+          [
+            4133,
+            801.692626953125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F0_M2000": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            783.5328369140625
+          ],
+          [
+            992,
+            647.20068359375
+          ],
+          [
+            4133,
+            488.8616638183594
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "feat_F0_M5000": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            816.995361328125
+          ],
+          [
+            992,
+            720.2587890625
+          ],
+          [
+            4133,
+            556.842529296875
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "feat_F1_M0": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            874.103271484375
+          ],
+          [
+            6354,
+            608.443603515625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F1_M100": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            622.145751953125
+          ],
+          [
+            4133,
+            577.087890625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F1_M500": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            788.798095703125
+          ],
+          [
+            4133,
+            630.273193359375
+          ],
+          [
+            6354,
+            480.6103210449219
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "feat_F1_M1000": {
+      "L40": {
+        "top_features": [
+          [
+            6354,
+            726.45263671875
+          ],
+          [
+            7866,
+            713.5836181640625
+          ],
+          [
+            159101,
+            673.4425048828125
+          ],
+          [
+            3751,
+            602.9600830078125
+          ],
+          [
+            4133,
+            419.9482116699219
+          ]
+        ],
+        "num_active": 5
+      }
+    },
+    "feat_F1_M2000": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            881.370849609375
+          ],
+          [
+            7866,
+            732.0775146484375
+          ],
+          [
+            4133,
+            575.2637939453125
+          ]
+        ],
+        "num_active": 3
+      }
+    },
+    "feat_F1_M5000": {
+      "L40": {
+        "top_features": [
+          [
+            3751,
+            745.8336181640625
+          ],
+          [
+            4133,
+            658.84765625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F2_M0": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1363.751220703125
+          ],
+          [
+            4133,
+            1023.903564453125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F2_M100": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1267.18115234375
+          ],
+          [
+            4133,
+            1036.6097412109375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F2_M500": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1222.736083984375
+          ],
+          [
+            4133,
+            1088.067138671875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F2_M1000": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1201.375732421875
+          ],
+          [
+            4133,
+            1004.4952392578125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F2_M2000": {
+      "L40": {
+        "top_features": [
+          [
+            992,
+            1431.412109375
+          ],
+          [
+            4133,
+            1141.6414794921875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F2_M5000": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1051.880859375
+          ],
+          [
+            992,
+            940.244140625
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F3_M0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1212.033203125
+          ],
+          [
+            992,
+            656.0501708984375
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F3_M100": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1400.1004638671875
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F3_M500": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1082.6357421875
+          ],
+          [
+            992,
+            599.1033935546875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F3_M1000": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1162.2882080078125
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F3_M2000": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1171.4122314453125
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F3_M5000": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            1173.4010009765625
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F4_M0": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            822.6741943359375
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F4_M100": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            645.9154052734375
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F4_M500": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            630.29541015625
+          ],
+          [
+            8962,
+            629.3201904296875
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F4_M1000": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            667.464599609375
+          ]
+        ],
+        "num_active": 1
+      }
+    },
+    "feat_F4_M2000": {
+      "L40": {
+        "top_features": [
+          [
+            13532,
+            805.625244140625
+          ],
+          [
+            4133,
+            587.038330078125
+          ]
+        ],
+        "num_active": 2
+      }
+    },
+    "feat_F4_M5000": {
+      "L40": {
+        "top_features": [
+          [
+            4133,
+            665.3470458984375
+          ]
+        ],
+        "num_active": 1
+      }
+    }
+  }
+}

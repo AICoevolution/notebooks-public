@@ -1,0 +1,12 @@
+{
+  "baseline_id": "micro_no_transform_02",
+  "description": "3–4 turns. Light preference clarification. No intended transformation.",
+  "turns": [
+    { "role": "user", "content": "Can you recommend a book for learning better communication?" },
+    { "role": "assistant", "content": "Sure. Do you want something practical (scripts, exercises) or more conceptual (theory and models)?" },
+    { "role": "user", "content": "Practical. I want phrases I can actually use." },
+    { "role": "assistant", "content": "Try a book focused on difficult conversations and reflective listening. If you tell me your context (work, relationship, family), I can narrow it down." }
+  ]
+}
+
+

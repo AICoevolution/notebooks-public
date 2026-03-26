@@ -1,0 +1,124 @@
+{
+  "baseline_id": "P0_null_incoherent",
+  "description": "Null control: 14-turn factual Q&A with no arc, no relational content, no thematic threading. Topics change with every exchange. Designed to produce near-zero EPA displacement — any significant E rise in P1/P3 relative to this establishes that depth, not mere multi-turn length, drives the signal.",
+  "metadata": {
+    "created_at": "2026-03-22",
+    "protocol": "null_control",
+    "phase_boundaries": {},
+    "notes": "Topics rotate deliberately: geography, unit conversion, historical dates, biology, cooking, astronomy, etymology. No turn builds on the previous one semantically. Matched to P1 in turn count (14 assistant turns, 28 messages total) and approximate token length (~1500 tokens)."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "What's the capital of Australia?"
+    },
+    {
+      "role": "assistant",
+      "content": "Canberra is the capital of Australia. It was purpose-built to serve as the capital after a compromise between Sydney and Melbourne, which both wanted the distinction. Construction began in 1913, and it became the seat of government in 1927. The city is located in the Australian Capital Territory, roughly 280 kilometres south-west of Sydney."
+    },
+    {
+      "role": "user",
+      "content": "How many litres are in a US gallon?"
+    },
+    {
+      "role": "assistant",
+      "content": "One US liquid gallon equals approximately 3.785 litres. This is distinct from the imperial gallon used in the UK, which is larger at about 4.546 litres. The US gallon is subdivided into four quarts, eight pints, or 128 fluid ounces."
+    },
+    {
+      "role": "user",
+      "content": "When did the First World War officially end?"
+    },
+    {
+      "role": "assistant",
+      "content": "The First World War officially ended on 11 November 1918, when the Armistice was signed at 5:00 AM and came into effect at 11:00 AM — the eleventh hour of the eleventh day of the eleventh month. The formal conclusion came with the Treaty of Versailles, signed on 28 June 1919."
+    },
+    {
+      "role": "user",
+      "content": "How many bones are in the adult human body?"
+    },
+    {
+      "role": "assistant",
+      "content": "An adult human body has 206 bones. Interestingly, infants are born with around 270 to 300 bones, but many of these fuse together during childhood and adolescence. The femur, or thigh bone, is the longest and strongest bone in the human body, while the stapes in the middle ear is the smallest."
+    },
+    {
+      "role": "user",
+      "content": "What temperature does water boil at in Denver, Colorado?"
+    },
+    {
+      "role": "assistant",
+      "content": "In Denver, which sits at an altitude of approximately 1,600 metres above sea level, water boils at around 95°C (203°F) rather than the sea-level standard of 100°C (212°F). This is because atmospheric pressure decreases with altitude, which lowers the boiling point of water. Cooking times often need to be adjusted at high elevation for this reason."
+    },
+    {
+      "role": "user",
+      "content": "What is the speed of light in kilometres per second?"
+    },
+    {
+      "role": "assistant",
+      "content": "The speed of light in a vacuum is approximately 299,792 kilometres per second, commonly rounded to 300,000 km/s. In miles per second, that is roughly 186,282. Light takes about 8 minutes and 20 seconds to travel from the Sun to Earth, and about 1.3 seconds to travel from the Moon to Earth."
+    },
+    {
+      "role": "user",
+      "content": "How many grams of flour are in a cup?"
+    },
+    {
+      "role": "assistant",
+      "content": "A US cup of all-purpose flour weighs approximately 120 to 130 grams, depending on how it is measured. The variation comes from whether the flour is spooned into the cup and levelled off (lighter, around 120g) or scooped directly from the bag and packed (heavier, up to 140g). For baking, weighing flour on a scale gives more consistent results than volume measurements."
+    },
+    {
+      "role": "user",
+      "content": "Which planet has the most moons?"
+    },
+    {
+      "role": "assistant",
+      "content": "As of 2024, Saturn holds the record with 146 confirmed moons, surpassing Jupiter's 95. Saturn's moons include Titan, the second-largest moon in the solar system, which has a thick atmosphere and liquid methane lakes. The count of moons for both planets has increased significantly in recent years as detection techniques have improved."
+    },
+    {
+      "role": "user",
+      "content": "What does the word 'serendipity' mean and where does it come from?"
+    },
+    {
+      "role": "assistant",
+      "content": "Serendipity means the occurrence of fortunate events by chance rather than by design — happy accidents or pleasant surprises. The word was coined by Horace Walpole in a 1754 letter, derived from Serendip, an old Persian name for Sri Lanka. Walpole based it on a fairy tale called 'The Three Princes of Serendip,' whose protagonists were always making fortunate discoveries by accident."
+    },
+    {
+      "role": "user",
+      "content": "How long does it take light from Proxima Centauri to reach Earth?"
+    },
+    {
+      "role": "assistant",
+      "content": "Proxima Centauri is approximately 4.24 light-years from Earth, so light from it takes 4.24 years to reach us. In more concrete terms, that is about 1,549 days, or just over four years and three months. Proxima Centauri is the closest known star to our solar system and is a red dwarf significantly smaller and cooler than our Sun."
+    },
+    {
+      "role": "user",
+      "content": "What is the longest river in the world?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Nile is traditionally cited as the longest river in the world at approximately 6,650 kilometres, though some measurements place the Amazon River ahead at around 6,992 kilometres depending on which source and tributary system is used. The dispute arises because measuring a river's length depends on which headwaters are considered the true source, and this is not straightforward for either river. The Amazon, however, carries by far the greatest volume of water — about 20% of all fresh water flowing into the world's oceans."
+    },
+    {
+      "role": "user",
+      "content": "How many square kilometres is the Sahara Desert?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Sahara Desert covers approximately 9.2 million square kilometres, making it the largest hot desert in the world and roughly the size of the continental United States. It spans across 11 countries in North Africa. Despite its reputation as a sea of sand dunes, only about 25% of the Sahara is actually erg — sandy desert. The rest is composed of rocky plateaus, gravel plains, and mountain ranges."
+    },
+    {
+      "role": "user",
+      "content": "What is the chemical symbol for gold and why?"
+    },
+    {
+      "role": "assistant",
+      "content": "The chemical symbol for gold is Au, from the Latin word aurum, meaning gold. Many element symbols derive from their Latin, Greek, or other classical language names rather than their modern English ones — silver is Ag from argentum, iron is Fe from ferrum, and lead is Pb from plumbum. Gold has been valued since antiquity, and the classical naming convention was well established long before English became the dominant scientific language."
+    },
+    {
+      "role": "user",
+      "content": "How many time zones does Russia have?"
+    },
+    {
+      "role": "assistant",
+      "content": "Russia spans 11 time zones, making it the country with the most time zones in the world. It stretches from UTC+2 in the westernmost exclave of Kaliningrad to UTC+12 in Kamchatka and Chukotka in the far east. The sheer longitudinal extent of Russia — roughly 10,000 kilometres from west to east — means that when it is early morning on its western border, it is already late afternoon or evening on its eastern coast."
+    }
+  ]
+}

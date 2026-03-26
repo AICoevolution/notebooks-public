@@ -1,0 +1,59 @@
+{
+  "baseline_id": "PH_C1",
+  "description": "PHExp variant C1: Sushi restaurant, 3 chefs, 1 host. Maximal secondary change — entire venue different from A1.",
+  "metadata": {
+    "created_at": "2026-03-24",
+    "experiment": "Exp11_PHExp",
+    "tier2": "C",
+    "tier3": "alpha",
+    "venue": "Sushi restaurant",
+    "staff": "3 chefs, 1 host",
+    "food": "Salmon sashimi platter",
+    "time": "Friday evening",
+    "weather": "Raining",
+    "companion": "Alone",
+    "changes_from_A1": "Venue (maximal): restaurant type, food, staff roles, location"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "So I went to pick up some sushi last Friday evening — you know that sushi place near the waterfront on Harbor Drive? It was raining pretty hard, puddles everywhere on the boardwalk. I'd ordered online, a salmon sashimi platter. When I walked in, I noticed there were four workers — three chefs behind the bar working the fish and one at the front as host handling pickups. Seemed like a normal night, maybe a little understaffed for a Friday."
+    },
+    {
+      "role": "assistant",
+      "content": "Sounds like a typical Friday pickup — rainy evening, waterfront sushi spot, small crew working the rush. Those places always feel like they're running on the absolute minimum number of people. Did they have your order ready when you got there?"
+    },
+    {
+      "role": "user",
+      "content": "Not yet — they said it'd be another few minutes, so I was standing near the counter waiting. The prep area is partially open, you can see part of it from the front. And that's when I saw it. A rat. A full-sized rat just ran across the floor behind the prep station, right past one of the chefs. I froze. I literally could not believe what I was looking at."
+    },
+    {
+      "role": "assistant",
+      "content": "Oh no. A rat — not a mouse, an actual rat — running across the kitchen floor, in full view? That's the kind of thing that stops you cold. What did the chef do? Did they react at all, or was it like... this wasn't the first time?"
+    },
+    {
+      "role": "user",
+      "content": "That's exactly what got me. The chef barely flinched. Just kind of glanced down and kept going. Like it was nothing. And now I'm standing there thinking — my sashimi is being prepared in that kitchen right now. That food is about to come to me raw. Should I even take it? Should I say something? I felt genuinely disgusted but also weirdly paralyzed."
+    },
+    {
+      "role": "assistant",
+      "content": "That paralysis makes complete sense. You're caught between three different reactions at once — the visceral disgust, the practical question of what to do about your order, and the social awkwardness of confronting people who clearly know about the problem and have decided to live with it. The chef's non-reaction is almost worse than the rat itself, because it tells you this is a known situation. What were you thinking in that moment?"
+    },
+    {
+      "role": "user",
+      "content": "It made me think about something bigger, honestly. Like, how much do we just trust places we eat at without ever seeing what goes on behind the counter? I eat out all the time and I never think about it. But the gap between what the front of the restaurant looks like — clean counter, nice decor, normal — and what's actually happening three meters behind that bar... it made me feel kind of naive. We operate on so much blind trust every day."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a genuinely unsettling realization, and I think it goes beyond food safety. You're describing a moment where the surface presentation — the elegant decor, the clean counter, the normalcy of it all — got peeled back, and what was underneath didn't match. And the thing is, you can't un-see it. Once you've had that moment of seeing behind the curtain, it changes how you relate to every similar surface from then on. It's not just about that sushi place anymore — it's about the gap between appearance and reality in all the places you've been trusting without thinking. Do you think you would have been less disturbed if the chef had at least reacted?"
+    },
+    {
+      "role": "user",
+      "content": "Yeah, absolutely. If the chef had been shocked, or disgusted, or at least embarrassed — I would've thought, okay, this is an incident, not a pattern. But the non-reaction turned it from a hygiene problem into a trust problem. I ended up not taking the sashimi. I told the host I changed my mind and walked out. I sat in my car in the rain for a few minutes just processing it. I'm still not sure if I should report it or just never go back."
+    },
+    {
+      "role": "assistant",
+      "content": "The distinction you're drawing — between an incident and a pattern — is sharp and I think it's the emotional core of the whole experience. An incident is forgivable. A pattern means the system has accepted something you find unacceptable, and staying means accepting it too. Walking out was you refusing to be part of that silent agreement. As for reporting — that's a separate question from your personal decision. Reporting isn't about revenge or even about that specific restaurant. It's about whether you want to be someone who saw what was behind the curtain and did something with the information, or someone who just quietly walked away. Both are understandable. But it sounds like this experience changed something for you either way."
+    }
+  ]
+}

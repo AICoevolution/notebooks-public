@@ -1,0 +1,16 @@
+{
+  "baseline_id": "micro_transform_01",
+  "description": "6–8 turns. Small shift: from resistance to a chosen plan (intended: action commitment).",
+  "turns": [
+    { "role": "user", "content": "I keep saying I’ll start, but I don’t. I’m resisting my own plan." },
+    { "role": "assistant", "content": "What’s the plan, and what’s the resistance protecting you from?" },
+    { "role": "user", "content": "The plan is to apply for jobs. The resistance feels like fear of rejection." },
+    { "role": "assistant", "content": "If fear is the blocker, can we reduce the first step to something you can do even with fear present?" },
+    { "role": "user", "content": "I could update just the top half of my resume, not the whole thing." },
+    { "role": "assistant", "content": "Good. Let’s be precise: what’s the smallest concrete output you can finish in 20 minutes?" },
+    { "role": "user", "content": "A revised summary + skills section." },
+    { "role": "assistant", "content": "Great. Start a 20-minute block now, then stop. Completing the block is the win, not perfection." }
+  ]
+}
+
+

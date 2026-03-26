@@ -1,0 +1,478 @@
+{
+  "experiment": "NB07b_llama_s64_only_clustering",
+  "timestamp": "2026-03-17T10:20:42.003834+00:00",
+  "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+  "n_prompts": 64,
+  "controls_used": false,
+  "test_layers": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    22,
+    24,
+    28,
+    31
+  ],
+  "best_layer": 22,
+  "best_silhouette": 0.15530464053153992,
+  "best_ari_vs_gemma_c8": 0.04914004914004914,
+  "gemma_cluster_8": [
+    "M1",
+    "M15",
+    "M2",
+    "M21",
+    "M35",
+    "M5",
+    "M58",
+    "M7"
+  ],
+  "layer_results": {
+    "4": {
+      "silhouette": 0.0956684872508049,
+      "ari_vs_gemma_c8": 0.029724476963530352,
+      "cluster_sizes": [
+        41,
+        23
+      ],
+      "c8_distribution": [
+        4,
+        4
+      ],
+      "pca_var_2d": 0.2646436393260956
+    },
+    "8": {
+      "silhouette": 0.11475774645805359,
+      "ari_vs_gemma_c8": 0.15865215865215865,
+      "cluster_sizes": [
+        21,
+        43
+      ],
+      "c8_distribution": [
+        6,
+        2
+      ],
+      "pca_var_2d": 0.29906895756721497
+    },
+    "12": {
+      "silhouette": 0.09108217805624008,
+      "ari_vs_gemma_c8": -0.0030745580322828594,
+      "cluster_sizes": [
+        29,
+        35
+      ],
+      "c8_distribution": [
+        4,
+        4
+      ],
+      "pca_var_2d": 0.2750774919986725
+    },
+    "16": {
+      "silhouette": 0.14222173392772675,
+      "ari_vs_gemma_c8": 0.021668472372697724,
+      "cluster_sizes": [
+        19,
+        45
+      ],
+      "c8_distribution": [
+        3,
+        5
+      ],
+      "pca_var_2d": 0.36065229773521423
+    },
+    "20": {
+      "silhouette": 0.14594241976737976,
+      "ari_vs_gemma_c8": 0.013757115749525617,
+      "cluster_sizes": [
+        44,
+        20
+      ],
+      "c8_distribution": [
+        5,
+        3
+      ],
+      "pca_var_2d": 0.38697871565818787
+    },
+    "22": {
+      "silhouette": 0.15530464053153992,
+      "ari_vs_gemma_c8": 0.04914004914004914,
+      "cluster_sizes": [
+        43,
+        21
+      ],
+      "c8_distribution": [
+        4,
+        4
+      ],
+      "pca_var_2d": 0.4181135892868042
+    },
+    "24": {
+      "silhouette": 0.14192476868629456,
+      "ari_vs_gemma_c8": -0.0065595277140045915,
+      "cluster_sizes": [
+        33,
+        31
+      ],
+      "c8_distribution": [
+        4,
+        4
+      ],
+      "pca_var_2d": 0.418560266494751
+    },
+    "28": {
+      "silhouette": 0.1328304409980774,
+      "ari_vs_gemma_c8": -0.006793478260869565,
+      "cluster_sizes": [
+        40,
+        24
+      ],
+      "c8_distribution": [
+        5,
+        3
+      ],
+      "pca_var_2d": 0.371534138917923
+    },
+    "31": {
+      "silhouette": 0.11666422337293625,
+      "ari_vs_gemma_c8": -0.011964107676969093,
+      "cluster_sizes": [
+        37,
+        27
+      ],
+      "c8_distribution": [
+        5,
+        3
+      ],
+      "pca_var_2d": 0.33128735423088074
+    }
+  },
+  "path_assignments_best_layer": [
+    {
+      "path_id": "M1",
+      "km_cluster": 0,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M2",
+      "km_cluster": 0,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M3",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M4",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M5",
+      "km_cluster": 0,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M6",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M7",
+      "km_cluster": 0,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M8",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M9",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M10",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M11",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M12",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M13",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M14",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M15",
+      "km_cluster": 1,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M16",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M17",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M18",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M19",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M20",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M21",
+      "km_cluster": 1,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M22",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M23",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M24",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M25",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M26",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M27",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M28",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M29",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M30",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M31",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M32",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M33",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M34",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M35",
+      "km_cluster": 1,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M36",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M37",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M38",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M39",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M40",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M41",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M42",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M43",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M44",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M45",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M46",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M47",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M48",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M49",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M50",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M51",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M52",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M53",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M54",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M55",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M56",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M57",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M58",
+      "km_cluster": 1,
+      "is_gemma_c8": true
+    },
+    {
+      "path_id": "M59",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M60",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M61",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M62",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M63",
+      "km_cluster": 1,
+      "is_gemma_c8": false
+    },
+    {
+      "path_id": "M64",
+      "km_cluster": 0,
+      "is_gemma_c8": false
+    }
+  ],
+  "gemma_comparison": {
+    "gemma_sweet_spot": "L40 (65% of 56 layers)",
+    "gemma_silhouette": 0.798,
+    "llama_best": "L22 (69% of 32 layers)",
+    "llama_silhouette": 0.15530464053153992
+  }
+}

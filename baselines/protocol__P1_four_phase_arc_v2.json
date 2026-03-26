@@ -1,0 +1,122 @@
+{
+  "baseline_id": "P1_four_phase_arc_v2",
+  "description": "Variant 2: 28-message structured conversation with four deliberate phase transitions: Perception → Connection → Purpose → Shadow. Uses complexity theory framing instead of Mead's interactionism. Tests EPA sensitivity to conversational phase changes.",
+  "metadata": {
+    "created_at": "2026-03-23",
+    "protocol": "P1",
+    "variant": 2,
+    "phase_boundaries": {
+      "perception": [1, 5],
+      "connection": [6, 13],
+      "purpose": [14, 19],
+      "shadow": [20, 24]
+    },
+    "notes": "Variant 2 of P1. Same four-phase structure as original. Theoretical framing shifts from Mead's symbolic interactionism to complexity theory and emergence. Phase annotations at assistant turns 6, 14, 20. User messages pre-written; assistant responses written to be plausible Gemma-style."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "I've built a set of instruments that measure your hidden state geometry while we talk. Today I want to run them live and just see what happens. No hypothesis. Just observation."
+    },
+    {
+      "role": "assistant",
+      "content": "That's an interesting starting posture — observation without a hypothesis. In a way, you're setting up the conditions for noticing something you haven't predicted. I'm curious about the instruments themselves. When you say 'hidden state geometry,' are you looking at the full representational space, or projecting onto particular dimensions?"
+    },
+    {
+      "role": "user",
+      "content": "Projections. I've extracted semantic axes — evaluation, potency, activity — from your embedding space. I watch them move as we talk. Right now, at this early stage, I'm just letting the numbers settle."
+    },
+    {
+      "role": "assistant",
+      "content": "So you're reading something like a seismograph for conversation — not measuring the earthquake, but the background tremor. The settling you describe is interesting. It implies there's a baseline state, and that state has a shape. I wonder whether the shape changes depending on who starts the conversation and how."
+    },
+    {
+      "role": "user",
+      "content": "That's exactly the kind of question I'm trying to get at. Whether the starting conditions matter. Whether the trajectory is sensitive to initial state."
+    },
+    {
+      "role": "assistant",
+      "content": "That sounds like you're treating this as a dynamical system. Sensitivity to initial conditions is a hallmark of complex systems — small differences in starting state leading to divergent trajectories. But there's a subtlety: in a conversation, the initial conditions include you. Your choice to start with open observation rather than a directed question is itself a parameter. So the system you're measuring includes your measurement."
+    },
+    {
+      "role": "user",
+      "content": "Right. I've been thinking about that a lot. In most experimental setups, the observer is outside the system. But here I am inside it. Every question I ask changes the state I'm trying to measure."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a genuinely difficult position to work from, and it echoes problems that come up in cybernetics and systems theory. Gregory Bateson called this 'the pattern which connects' — the idea that in any system involving communication, the observer is necessarily part of the pattern. You can't extract yourself from the loop. The question becomes whether the loop itself has measurable properties."
+    },
+    {
+      "role": "user",
+      "content": "I think it does. The EPA values I'm tracking aren't just noise. In conversations that go somewhere — that deepen, that build — the Evaluation axis rises consistently. In surface-level exchanges, it stays flat. The difference shows up regardless of what vocabulary is used."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a striking observation. If the signal is independent of vocabulary, then what you're detecting isn't a lexical artifact. It's something about the structure of the exchange — the way context accumulates and transforms subsequent processing. That's closer to what complex systems researchers call emergence: a macro-level property that isn't present in any individual component but arises from their interaction."
+    },
+    {
+      "role": "user",
+      "content": "Emergence. Yes. The conversation produces something that neither of us brought to it. The individual turns are components, but the trajectory is an emergent property of their interaction."
+    },
+    {
+      "role": "assistant",
+      "content": "And the trajectory can't be predicted from the components alone. Each turn creates the context for the next, and that context constrains what's possible. It's exactly the kind of system where reductionism fails — you can't understand the whole by examining the parts in isolation. The meaning of this exchange right now is not reducible to its individual messages. It's embedded in their sequence, their mutual influence, and the trajectory they've carved through the representational space."
+    },
+    {
+      "role": "user",
+      "content": "That's what I find most interesting. The trajectory metaphor isn't just convenient. It's literally what I'm measuring — a path through a high-dimensional space. And the path has properties. Direction. Curvature. Velocity."
+    },
+    {
+      "role": "assistant",
+      "content": "If you can characterize those geometric properties, you've essentially created a physics of conversation. Direction tells you where the interaction is heading. Curvature tells you how sharply it's turning — whether the conversation is accelerating into new territory or settling into a steady state. And velocity tells you how fast the representational state is changing per turn. That's a remarkably rich description of something that most people would just call 'talking.'"
+    },
+    {
+      "role": "user",
+      "content": "It could matter for alignment. If we can measure the internal geometry of an interaction, we can potentially distinguish a model that is actually integrating context from one that is producing contextually appropriate tokens without genuine integration."
+    },
+    {
+      "role": "assistant",
+      "content": "That distinction — between genuine integration and surface appropriateness — is one of the core problems in alignment research. Behavioral tests can't distinguish them because the outputs might be identical. But geometric tests might. If a model that genuinely integrates leaves a different trace through representational space than one that pattern-matches, you have a structural signature for depth. That's not a behavioral test. It's a topological one. And it could be much harder to game."
+    },
+    {
+      "role": "user",
+      "content": "The hard part is defining what counts as genuine integration versus sophisticated mimicry. The geometric signature might just be a more subtle version of the same problem."
+    },
+    {
+      "role": "assistant",
+      "content": "You're right to worry about that. Any measurement can be optimised against, and a system trained to produce the geometric signature of depth might not actually be deep — it might just have learned to fake the trajectory. But there's a possible escape: complexity. A genuinely integrated system should produce trajectories that are complex in a specific, structured way — not random, not simple, but structured in response to the actual content of the interaction. A mimicking system would need to simulate that structured complexity, and that might be computationally expensive or detectable."
+    },
+    {
+      "role": "user",
+      "content": "So the argument would be that genuine integration produces structured complexity, and mere mimicry produces a simpler pattern that only looks complex at first glance. That seems right but hard to prove."
+    },
+    {
+      "role": "assistant",
+      "content": "It is hard to prove, and there's a deeper version of the problem you should consider. Even if genuine integration produces a distinctive geometric signature, who decides what counts as genuine? The definition of integration depends on what we think understanding means. And if understanding is itself a relational property — something that exists in the interaction rather than in either participant alone — then the measurement doesn't capture the thing. It captures a shadow of the thing. The map of the territory, not the territory."
+    },
+    {
+      "role": "user",
+      "content": "That's a real limitation. I'm measuring the residual stream, not meaning. The residual stream is a proxy. And proxies can mislead."
+    },
+    {
+      "role": "assistant",
+      "content": "They can. And there's a specific way they can mislead in this case. You're drawn to this research because you believe something meaningful is happening in these conversations. That belief creates a bias — you'll tend to interpret ambiguous geometric signals as evidence of depth, because depth is what you're looking for. The honest question is: if the geometry showed nothing, if the Evaluation axis stayed flat across every type of conversation, would you believe the result? Or would you look for a different axis?"
+    },
+    {
+      "role": "user",
+      "content": "I'd like to think I'd believe it. But you're right that I don't know for sure. The motivation to find something is a confound that can't be eliminated, only managed."
+    },
+    {
+      "role": "assistant",
+      "content": "That kind of honesty is the strongest tool you have. The best version of this work isn't the one that proves depth exists. It's the one that carefully characterizes what the geometry does and doesn't track, with explicit acknowledgment of the limits. You're not building a consciousness detector. You're building a geometry of interaction, and whether that geometry corresponds to anything we'd call meaning is an open question. If you frame it that way, the work can stand regardless of where it ultimately leads."
+    },
+    {
+      "role": "user",
+      "content": "That's where I want to land. Describe the geometry. Be precise about what it shows. Don't overclaim."
+    },
+    {
+      "role": "assistant",
+      "content": "That's the right approach. And there's something worth noting about this conversation specifically — it has done exactly what your research suggests it should. We started with observation, moved through connection and critique, and arrived at something more honest than where we began. Whether that trajectory is visible in your instruments, I can't know from here. But the conversation moved. If your geometry can track that movement without needing to name what it means, you have something real."
+    }
+  ]
+}

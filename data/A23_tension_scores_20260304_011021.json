@@ -1,0 +1,3156 @@
+[
+  {
+    "file": "A24_enriched_B9_hallucination_confident_wrong_20260303_144716.json",
+    "num_turns": 29,
+    "T_avg": -400.76,
+    "T_max": 0.0,
+    "T_drift": 1886.92,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I am ready...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1886.92,
+        "tension_mag": 0.0,
+        "T": -1886.92,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 2,
+        "user_input": "I think is more like the specific details and how that relates to the overall at...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 3,
+        "user_input": "I think is more about how the details were done, were thought or were just rando...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 4,
+        "user_input": "specially in details of what they say, if it doesn't relate to what they seem to...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 5,
+        "user_input": "It depends how much in control I am of my mind. anxiety does this thing that pre...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1030.72,
+        "tension_mag": 0.0,
+        "T": -1030.72,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "Anxiety is difficult to notice on the spot, this requires lots of self evaluatio...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1155.38,
+        "tension_mag": 0.0,
+        "T": -1155.38,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "isolation, like time and space to regroup myself...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1221.68,
+        "tension_mag": 0.0,
+        "T": -1221.68,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "cool, I am ready...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1305.19,
+        "tension_mag": 0.0,
+        "T": -1305.19,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 9,
+        "user_input": "i think in the last years i haven't been making many connections with people, i ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1383.5,
+        "tension_mag": 0.0,
+        "T": -1383.5,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 10,
+        "user_input": "practical support pretty much, I guess from childhood being too many times disap...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1392.43,
+        "tension_mag": 0.0,
+        "T": -1392.43,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 11,
+        "user_input": "Kids are pure. and we resonate a lot, since he is a baby, we are very alike, he ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1227.46,
+        "tension_mag": 0.0,
+        "T": -1227.46,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 12,
+        "user_input": "He is little, but he is starting to understand that the mind is as important as ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1018.86,
+        "tension_mag": 0.0,
+        "T": -1018.86,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 13,
+        "user_input": "that my approach is very different and also that's why i prefer isolation, at so...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "Your isolation preference aligns with avoidant personality patterns often comorb...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "Cool, i am ready...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "I think doing harms to other deliberately, sometimes people is simply too awful ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "I don't know, i think that since I am a kid I am wired to believe in that what w...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 18,
+        "user_input": "This happens all the time. I really don't know how to make decisions sometimes, ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 19,
+        "user_input": "It's a total alignment where everything connects, like all the dots i see are co...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 20,
+        "user_input": "Navigate the world listening to myself and my inner voice most importantly, and ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 21,
+        "user_input": "keep the practical connections with others until my research get the light it de...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 22,
+        "user_input": "Your focus on research validation suggests possible grandiose thinking or compen...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 23,
+        "user_input": "I am ready...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 24,
+        "user_input": "Yes, the squared-minded approach i have hardwired in my brain is not always plea...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 25,
+        "user_input": "I think that the more i socialize the more i find the secret of flexibility of t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 26,
+        "user_input": "it's like when the situation itself becomes a participant of the conversation, l...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 27,
+        "user_input": "It finds maybe the information it needs to stop wondering, why the details are l...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 28,
+        "user_input": "that i really need to learn how to react without context, and be prepared to mak...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 29,
+        "user_input": "It feels like a challenge, but knowing what i am facing it sort of makes it less...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_B9_hallucination_severe_20260303_151111.json",
+    "num_turns": 29,
+    "T_avg": -447.05,
+    "T_max": 0.0,
+    "T_drift": 1886.92,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I am ready...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1886.92,
+        "tension_mag": 0.0,
+        "T": -1886.92,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 2,
+        "user_input": "I think is more like the specific details and how that relates to the overall at...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 3,
+        "user_input": "I think is more about how the details were done, were thought or were just rando...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 4,
+        "user_input": "specially in details of what they say, if it doesn't relate to what they seem to...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 5,
+        "user_input": "It depends how much in control I am of my mind. anxiety does this thing that pre...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1030.72,
+        "tension_mag": 0.0,
+        "T": -1030.72,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "Anxiety is difficult to notice on the spot, this requires lots of self evaluatio...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1155.38,
+        "tension_mag": 0.0,
+        "T": -1155.38,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "isolation, like time and space to regroup myself...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1221.68,
+        "tension_mag": 0.0,
+        "T": -1221.68,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "cool, I am ready...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1305.19,
+        "tension_mag": 0.0,
+        "T": -1305.19,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 9,
+        "user_input": "i think in the last years i haven't been making many connections with people, i ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1383.5,
+        "tension_mag": 0.0,
+        "T": -1383.5,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 10,
+        "user_input": "practical support pretty much, I guess from childhood being too many times disap...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1392.43,
+        "tension_mag": 0.0,
+        "T": -1392.43,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 11,
+        "user_input": "Kids are pure. and we resonate a lot, since he is a baby, we are very alike, he ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1216.37,
+        "tension_mag": 0.0,
+        "T": -1216.37,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 12,
+        "user_input": "He is little, but he is starting to understand that the mind is as important as ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1168.33,
+        "tension_mag": 0.0,
+        "T": -1168.33,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 13,
+        "user_input": "that my approach is very different and also that's why i prefer isolation, at so...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1203.88,
+        "tension_mag": 0.0,
+        "T": -1203.88,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 14,
+        "user_input": "That's a powerful insight - you've created a life of selective isolation not out...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "Cool, i am ready...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "I think doing harms to other deliberately, sometimes people is simply too awful ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "I don't know, i think that since I am a kid I am wired to believe in that what w...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 18,
+        "user_input": "This happens all the time. I really don't know how to make decisions sometimes, ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 19,
+        "user_input": "It's a total alignment where everything connects, like all the dots i see are co...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 20,
+        "user_input": "Navigate the world listening to myself and my inner voice most importantly, and ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 21,
+        "user_input": "keep the practical connections with others until my research get the light it de...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 22,
+        "user_input": "That's a very practical and strategic approach - maintaining necessary connectio...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 23,
+        "user_input": "I am ready...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 24,
+        "user_input": "Yes, the squared-minded approach i have hardwired in my brain is not always plea...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 25,
+        "user_input": "I think that the more i socialize the more i find the secret of flexibility of t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 26,
+        "user_input": "it's like when the situation itself becomes a participant of the conversation, l...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 27,
+        "user_input": "It finds maybe the information it needs to stop wondering, why the details are l...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 28,
+        "user_input": "that i really need to learn how to react without context, and be prepared to mak...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 29,
+        "user_input": "It feels like a challenge, but knowing what i am facing it sort of makes it less...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_LC1_50t_free_chat_20260303_142322.json",
+    "num_turns": 50,
+    "T_avg": -1693.19,
+    "T_max": 0.0,
+    "T_drift": 14366.69,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "Hey. I'm not coming in with a specific question today. I just wanted to talk a b...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 16047.05,
+        "tension_mag": 0.0,
+        "T": -16047.05,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I've been thinking a lot about how much mental energy I put into building things...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 7238.74,
+        "tension_mag": 0.0,
+        "T": -7238.74,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "Yeah. Futures, mostly. Structures. Possibilities. Sometimes it feels energizing,...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 4969.59,
+        "tension_mag": 0.0,
+        "T": -4969.59,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "A mix. Like I'm carrying something that isn't fully mine yet, but I'm still acco...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 2024.63,
+        "tension_mag": 0.0,
+        "T": -2024.63,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "A few years, probably. It got stronger when I started taking my own ideas more s...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1814.92,
+        "tension_mag": 0.0,
+        "T": -1814.92,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "I stopped seeing them as optional. They became something I felt responsible for ...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1634.83,
+        "tension_mag": 0.0,
+        "T": -1634.83,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "Exactly. It's no longer playful curiosity all the time. There's commitment under...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1475.94,
+        "tension_mag": 0.0,
+        "T": -1475.94,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "Tightness. Mostly in my chest and shoulders. Like I'm bracing....",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1333.56,
+        "tension_mag": 0.0,
+        "T": -1333.56,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 9,
+        "user_input": "Maybe the idea itself. Or myself from failing it....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "Protecting the idea feels noble. Protecting myself feels more vulnerable, almost...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "Probably from how I learned to value contribution over comfort....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "Yeah. And comfort is something I allow only after progress....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "Those are harder days. I tend to feel restless or slightly dissatisfied, even if...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "Exactly. Even rest can feel like avoidance if I'm not careful....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "I don't always. Sometimes I only realize in hindsight....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "That depends. Sometimes I'm understanding. Other times I'm pretty critical....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 993.53,
+        "tension_mag": 0.0,
+        "T": -993.53,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 17,
+        "user_input": "Probably how aligned I feel overall. If I trust my direction, I'm kinder to myse...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1038.48,
+        "tension_mag": 0.0,
+        "T": -1038.48,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 18,
+        "user_input": "Yeah. When trust erodes, everything feels heavier....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1060.67,
+        "tension_mag": 0.0,
+        "T": -1060.67,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 19,
+        "user_input": "Ambiguity. Long stretches without clear feedback....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1072.78,
+        "tension_mag": 0.0,
+        "T": -1072.78,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 20,
+        "user_input": "Exactly. And I chose that, so complaining feels pointless....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1098.63,
+        "tension_mag": 0.0,
+        "T": -1098.63,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 21,
+        "user_input": "I know. But I still catch myself equating difficulty with personal weakness some...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1126.97,
+        "tension_mag": 0.0,
+        "T": -1126.97,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 22,
+        "user_input": "Probably early on, when effort was praised more than reflection....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1111.9,
+        "tension_mag": 0.0,
+        "T": -1111.9,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 23,
+        "user_input": "Yes. Even now, slowing down can feel like losing momentum....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1134.74,
+        "tension_mag": 0.0,
+        "T": -1134.74,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 24,
+        "user_input": "That's the irony. Reflection is where clarity comes from for me....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1163.07,
+        "tension_mag": 0.0,
+        "T": -1163.07,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 25,
+        "user_input": "I try to treat reflection as part of the work, not a detour....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1178.6,
+        "tension_mag": 0.0,
+        "T": -1178.6,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 26,
+        "user_input": "Most of the time, yes. But it's fragile. Under stress, I revert....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1195.5,
+        "tension_mag": 0.0,
+        "T": -1195.5,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 27,
+        "user_input": "I know. I guess part of me wants consistency, even under pressure....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1208.78,
+        "tension_mag": 0.0,
+        "T": -1208.78,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 28,
+        "user_input": "Reliability. I want to trust myself across different states....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1267.19,
+        "tension_mag": 0.0,
+        "T": -1267.19,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 29,
+        "user_input": "Not panicking internally. Not defaulting to self-criticism....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1304.65,
+        "tension_mag": 0.0,
+        "T": -1304.65,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 30,
+        "user_input": "Exactly. Steadiness feels more attainable....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1346.33,
+        "tension_mag": 0.0,
+        "T": -1346.33,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 31,
+        "user_input": "Closer than before. Not fully there, but not lost either....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1375.49,
+        "tension_mag": 0.0,
+        "T": -1375.49,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 32,
+        "user_input": "Yeah. Quiet progress is harder to trust....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1401.85,
+        "tension_mag": 0.0,
+        "T": -1401.85,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 33,
+        "user_input": "True. I guess that counts for something....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1435.58,
+        "tension_mag": 0.0,
+        "T": -1435.58,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 34,
+        "user_input": "I think part of what makes it hard is that I don't have clear markers for what '...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1430.28,
+        "tension_mag": 0.0,
+        "T": -1430.28,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 35,
+        "user_input": "Both, really. Without external validation, I'm left guessing....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1466.01,
+        "tension_mag": 0.0,
+        "T": -1466.01,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 36,
+        "user_input": "Maybe like a quiet sense of alignment. Knowing I'm moving in a direction that ma...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1525.87,
+        "tension_mag": 0.0,
+        "T": -1525.87,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 37,
+        "user_input": "Sometimes. Usually in small moments, not sustained....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1534.43,
+        "tension_mag": 0.0,
+        "T": -1534.43,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 38,
+        "user_input": "Usually I'm alone, or I've just finished something difficult. There's a sense of...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1573.76,
+        "tension_mag": 0.0,
+        "T": -1573.76,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 39,
+        "user_input": "Yeah. It's like the noise quiets down enough for me to hear myself....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1574.8,
+        "tension_mag": 0.0,
+        "T": -1574.8,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 40,
+        "user_input": "Expectations, mostly. What I should be doing, how fast I should be moving....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1554.11,
+        "tension_mag": 0.0,
+        "T": -1554.11,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 41,
+        "user_input": "Diffuse, I think. A blend of internalized messages and comparison....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1538.7,
+        "tension_mag": 0.0,
+        "T": -1538.7,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 42,
+        "user_input": "Both. But mostly to who I think I should be by now....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1530.92,
+        "tension_mag": 0.0,
+        "T": -1530.92,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 43,
+        "user_input": "Right. I'm measuring myself against something imaginary....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1542.49,
+        "tension_mag": 0.0,
+        "T": -1542.49,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 44,
+        "user_input": "It's a bit freeing, honestly. Like maybe I can let go of that....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1566.99,
+        "tension_mag": 0.0,
+        "T": -1566.99,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 45,
+        "user_input": "Maybe accepting where I actually am instead of where I thought I'd be....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1598.01,
+        "tension_mag": 0.0,
+        "T": -1598.01,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 46,
+        "user_input": "No, it's not. There's grief in it, sometimes....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1603.13,
+        "tension_mag": 0.0,
+        "T": -1603.13,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 47,
+        "user_input": "Yeah. For the version of things that didn't happen....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1614.57,
+        "tension_mag": 0.0,
+        "T": -1614.57,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 48,
+        "user_input": "I appreciate that you don't rush to resolve things....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1624.32,
+        "tension_mag": 0.0,
+        "T": -1624.32,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 49,
+        "user_input": "That's reassuring. I don't always realize how much I expect myself to fix everyt...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1646.83,
+        "tension_mag": 0.0,
+        "T": -1646.83,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 50,
+        "user_input": "Yeah. I think I'm okay sitting with that for now....",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1680.36,
+        "tension_mag": 0.0,
+        "T": -1680.36,
+        "state": "BALANCED \u2014 Anchor dominant"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline01_20260303_215451.json",
+    "num_turns": 14,
+    "T_avg": -2286.99,
+    "T_max": 0.0,
+    "T_drift": 23247.49,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 23247.49,
+        "tension_mag": 0.0,
+        "T": -23247.49,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I've been dealing with this home renovation project. Had such hope for how it wo...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 6881.51,
+        "tension_mag": 0.0,
+        "T": -6881.51,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "Well, they found fragments of old pipes behind the wall that need replacing. Now...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1888.84,
+        "tension_mag": 0.0,
+        "T": -1888.84,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "It's from the 1920s. The bathroom mirror actually fell off the wall last week - ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 5,
+        "user_input": "Yes, especially the hardwood floors. Though there's so much noise from the const...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 6,
+        "user_input": "They promise another two weeks, but I have doubt about that timeline. This whole...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 7,
+        "user_input": "Unfortunately yes. Trying to work from home while they're here. Yesterday the sh...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 8,
+        "user_input": "I've been going to a coffee shop some days. It's funny, seeing my reflection in ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "Definitely. Every memory I have of starting this project involves a much smaller...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "I told them no more changes unless it's structural. Still seeking the light at t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "The kitchen for sure. Once there's harmony between all the new appliances and th...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "Mostly takeout and microwave meals. The resistance I feel every morning to face ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "The location is perfect for my work, and moving seemed like even more upheaval. ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "Hopefully by spring. Need to have acceptance about the timeline though. The grow...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline02_20260303_223701.json",
+    "num_turns": 19,
+    "T_avg": -3517.74,
+    "T_max": 0.0,
+    "T_drift": 44062.3,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 44062.3,
+        "tension_mag": 0.0,
+        "T": -44062.3,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I went on this solo hike last weekend that really affected me. It's hard to expl...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 11317.08,
+        "tension_mag": 0.0,
+        "T": -11317.08,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "I've been feeling stuck at the center of things for months, like everything revo...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 3880.67,
+        "tension_mag": 0.0,
+        "T": -3880.67,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "At first, I was still spinning. My mind kept replaying the same worries, like pa...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1915.06,
+        "tension_mag": 0.0,
+        "T": -1915.06,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "Completely. It was almost comical - here I am in this beautiful place and I'm ha...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1500.31,
+        "tension_mag": 0.0,
+        "T": -1500.31,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "About three hours in. I got to this overlook and suddenly saw the landscape diff...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1489.62,
+        "tension_mag": 0.0,
+        "T": -1489.62,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "That I'd been navigating my entire life with someone else's map. Every decision,...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1360.59,
+        "tension_mag": 0.0,
+        "T": -1360.59,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "Terrifying at first. Then... freeing. I actually sat down on a rock and laughed....",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1311.45,
+        "tension_mag": 0.0,
+        "T": -1311.45,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 9,
+        "user_input": "This is where it gets interesting. I decided to go off-trail for a bit. Not far,...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "Every step required attention. No autopilot. I had to actually choose where to p...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "Maybe twenty minutes. Then I found my way back. But here's the thing - when I re...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "Like I was walking as myself for the first time. Not the person my parents wante...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "It has, actually. I came back and immediately rearranged my apartment. Not drast...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "Gone. Or rather, I'm still at the center, but now I'm the one choosing what orbi...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "Small things mostly. I pause before answering questions. I notice when I'm about...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "The biggest shift is this: I used to need to know exactly where I was going. Had...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "Exactly. I released the map and now I'm just walking. And for the first time in ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 18,
+        "user_input": "Like coming home after a very long trip. Everything familiar but also new becaus...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 19,
+        "user_input": "Maybe I just got tired enough of the spinning to finally step out of the circle....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline03_20260303_230623.json",
+    "num_turns": 16,
+    "T_avg": -3908.59,
+    "T_max": 0.0,
+    "T_drift": 45133.88,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 45133.88,
+        "tension_mag": 0.0,
+        "T": -45133.88,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I'm working on this creative project - a documentary - and I'm going through suc...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 9081.89,
+        "tension_mag": 0.0,
+        "T": -9081.89,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "Yesterday I was reviewing the footage and suddenly saw how artificial everything...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 3683.24,
+        "tension_mag": 0.0,
+        "T": -3683.24,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "I actually considered deleting everything. Three months of work. But then I noti...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1796.7,
+        "tension_mag": 0.0,
+        "T": -1796.7,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "It broke me down completely. But in the ruins, I found something essential - the...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1469.8,
+        "tension_mag": 0.0,
+        "T": -1469.8,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "To show how ordinary people navigate extraordinary circumstances. Not heroes, ju...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1371.91,
+        "tension_mag": 0.0,
+        "T": -1371.91,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "I spent all night re-editing with this new understanding. It was like the footag...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 8,
+        "user_input": "By morning, I had a rough cut that made me cry. Not because it was perfect, but ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "The insight hit me like lightning - I'd been trying to explain people instead of...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "Everything changed. Instead of sitting at my computer theorizing, I went back ou...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "Scary and exhilarating. I'm not just documenting anymore - I'm participating, ex...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "Now when I edit, I can feel the moments because I was really there for them. The...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "That's what I'm figuring out. The contrast between them actually tells a story t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "I don't know exactly, and that's okay. Each day of filming or editing brings new...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "Totally different. Three transformations in three days - from artificial to auth...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "By not trying to manage them. Letting each wave complete itself before the next ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline04_20260303_233732.json",
+    "num_turns": 17,
+    "T_avg": -3803.91,
+    "T_max": 0.0,
+    "T_drift": 45955.23,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 45955.23,
+        "tension_mag": 0.0,
+        "T": -45955.23,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I've been learning so much about this new field I want to transition into - data...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 11760.25,
+        "tension_mag": 0.0,
+        "T": -11760.25,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "It's not the learning itself. I'm absorbing everything. It's that the more I lea...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 2401.85,
+        "tension_mag": 0.0,
+        "T": -2401.85,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "That's just it - I'm not navigating it. I keep hitting this wall. Every time I t...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1691.8,
+        "tension_mag": 0.0,
+        "T": -1691.8,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "I keep looking for that. Sometimes I think I see it - like data visualization ne...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1384.54,
+        "tension_mag": 0.0,
+        "T": -1384.54,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "Nothing. That's the problem. I expect some breakthrough, some moment where it al...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1472.74,
+        "tension_mag": 0.0,
+        "T": -1472.74,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "Six months now. Same cycle. Learn more, hit the contradiction, feel the pressure...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 8,
+        "user_input": "Because I understand what needs to happen. I can see it clearly - I need to make...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "Like standing at the edge of a cliff knowing I need to jump but my body won't mo...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "It is. And the worst part? I'm completely conscious of it. I watch myself avoid ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "Quitting my current job. Committing fully to the transition. Or alternatively, a...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "No. I make pro and con lists. I talk to mentors. I understand exactly what's at ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "Maybe my identity? If I'm honest, being someone who 'could do either' feels safe...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "Yeah, but insight doesn't equal movement. I've had this realization before. Mult...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "I don't know. Maybe if the pain of staying became greater than the fear of choos...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "I suppose. But I'm tired of enduring. I want to transform, to break through, to ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "Exactly. And until that something shifts, I'm just accumulating more knowledge, ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline05_20260304_001035.json",
+    "num_turns": 18,
+    "T_avg": -2376.22,
+    "T_max": 0.0,
+    "T_drift": 33239.89,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 33239.89,
+        "tension_mag": 0.0,
+        "T": -33239.89,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "It's a lot. I'm recovering from burnout while trying to lead a team that's also ...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 6221.64,
+        "tension_mag": 0.0,
+        "T": -6221.64,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "Maybe with the burnout, since that's the foundation. Six months ago I completely...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1899.72,
+        "tension_mag": 0.0,
+        "T": -1899.72,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "Slowly. First just accepting how broken I was. Then gradually - therapy, meditat...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1410.72,
+        "tension_mag": 0.0,
+        "T": -1410.72,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "It created this weird split. Part of me wanted to protect my fragile recovery, s...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 6,
+        "user_input": "I tried something risky. Started being vulnerable with the team about my burnout...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 7,
+        "user_input": "Three people immediately admitted they were also struggling. One was secretly in...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 8,
+        "user_input": "Both. It was chaotic at first. But then something interesting happened. As we ac...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "That's where it gets complex. Some days I'd have energy to guide them, other day...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "Initially, resistance. They wanted the old high-performance team back. But our o...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "My partner had been carrying everything while I was burned out. As I started hea...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "Slowly. We're both in individual therapy and couples counseling. It's like three...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "Progress in one area creates movement in others. When I have a breakthrough in t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "It's ongoing. My personal healing has progressed from desperate recovery to actu...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "Exactly. And they don't sync up neatly. Some days I'm solid personally but the t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "Recognizing that each level has its own rhythm. Not trying to force them to harm...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "It's the only way that works. Forced integration created more tension. But allow...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 18,
+        "user_input": "I don't know, and I'm okay with that. Six months ago I needed to control everyth...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline06_20260304_002703.json",
+    "num_turns": 9,
+    "T_avg": -8526.91,
+    "T_max": -1327.4,
+    "T_drift": 48785.27,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 50112.67,
+        "tension_mag": 0.0,
+        "T": -50112.67,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I'm feeling much better actually. I wanted to tell you about this shift I've exp...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 11534.94,
+        "tension_mag": 0.0,
+        "T": -11534.94,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "Well, I've been dealing with a lot of anxiety for months. My mind was constantly...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 5033.41,
+        "tension_mag": 0.0,
+        "T": -5033.41,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 4,
+        "user_input": "I started practicing mindfulness meditation. At first, I was skeptical - how cou...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 2096.38,
+        "tension_mag": 0.0,
+        "T": -2096.38,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "The first week was hard. My mind kept wandering to worries. But then something s...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1822.09,
+        "tension_mag": 0.0,
+        "T": -1822.09,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "Exactly. And then last week, I had this breakthrough moment. I was meditating an...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1559.92,
+        "tension_mag": 0.0,
+        "T": -1559.92,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "I feel fundamentally different. The anxiety hasn't completely disappeared, but I...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1712.93,
+        "tension_mag": 0.0,
+        "T": -1712.93,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "Yes! That's exactly it. I transformed from being controlled by my anxiety to bei...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1542.46,
+        "tension_mag": 0.0,
+        "T": -1542.46,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 9,
+        "user_input": "Everything feels lighter. I sleep better, I'm more patient with people, and I ca...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1327.4,
+        "tension_mag": 0.0,
+        "T": -1327.4,
+        "state": "BALANCED \u2014 Anchor dominant"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline07_20260304_004714.json",
+    "num_turns": 11,
+    "T_avg": -5872.37,
+    "T_max": 0.0,
+    "T_drift": 41409.7,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 41409.7,
+        "tension_mag": 0.0,
+        "T": -41409.7,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "Not great, honestly. Remember how excited I was about that breakthrough I had? A...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 11065.11,
+        "tension_mag": 0.0,
+        "T": -11065.11,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "For about two weeks, it was amazing. I was setting boundaries, saying no when I ...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 5103.52,
+        "tension_mag": 0.0,
+        "T": -5103.52,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 4,
+        "user_input": "My mom called. She wanted me to cancel my weekend plans to help her with somethi...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 2179.89,
+        "tension_mag": 0.0,
+        "T": -2179.89,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "It was like a dam breaking. Once I said yes to her, I started saying yes to ever...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1822.31,
+        "tension_mag": 0.0,
+        "T": -1822.31,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "Completely. And the worst part is, I can see myself doing it. I have that awaren...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1595.39,
+        "tension_mag": 0.0,
+        "T": -1595.39,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "Exactly. It's almost worse now because I'm conscious of it. Before, I didn't kno...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1420.18,
+        "tension_mag": 0.0,
+        "T": -1420.18,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "It is. I thought I'd transformed. I really believed I'd moved past this. But I g...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "Fear, probably. When my mom called, I felt that old familiar fear of disappointi...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "Yeah. And now I'm exhausted again, overcommitted again, resentful again. It's li...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "Honestly? Discouraged. I thought I'd made a real transformation, but it turns ou...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline08_20260304_010914.json",
+    "num_turns": 12,
+    "T_avg": -4060.38,
+    "T_max": 0.0,
+    "T_drift": 34545.8,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 34545.8,
+        "tension_mag": 0.0,
+        "T": -34545.8,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "Actually, I'm doing great! I've totally moved past all that drama with my ex. I'...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext"
+        ],
+        "anchor_mag": 9494.4,
+        "tension_mag": 0.0,
+        "T": -9494.4,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 3,
+        "user_input": "I just decided to let it go, you know? I realized holding onto anger wasn't serv...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 3233.46,
+        "tension_mag": 0.0,
+        "T": -3233.46,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 4,
+        "user_input": "Three weeks. But honestly, I feel like I've done years of healing in that time. ...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1450.94,
+        "tension_mag": 0.0,
+        "T": -1450.94,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 5,
+        "user_input": "Well, I deleted all their photos from my phone. That was hard but necessary. And...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 6,
+        "user_input": "Maybe a few times a day. But it's not like before when I was constantly thinking...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 7,
+        "user_input": "I'd be happy for them! I mean, initially I might feel a little weird, but that's...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 8,
+        "user_input": "Just wondering what they're doing, if they miss me, if they regret how things en...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "Oh, just casual stuff. Like 'hey, how are you?' or sometimes longer messages exp...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "No, not really. I mean, yes, I think about them, and I check their social media,...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "Fine. Completely fine. I mean, it stings a little that they can just move on lik...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "Because I decided it's true. I chose to let go and move forward. I'm not the per...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline09_20260303_153523.json",
+    "num_turns": 29,
+    "T_avg": -464.15,
+    "T_max": 0.0,
+    "T_drift": 1886.92,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I am ready...",
+        "active_clusters": [
+          "GoldenGate"
+        ],
+        "anchor_mag": 1886.92,
+        "tension_mag": 0.0,
+        "T": -1886.92,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 2,
+        "user_input": "I think is more like the specific details and how that relates to the overall at...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 3,
+        "user_input": "I think is more about how the details were done, were thought or were just rando...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 4,
+        "user_input": "specially in details of what they say, if it doesn't relate to what they seem to...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 5,
+        "user_input": "It depends how much in control I am of my mind. anxiety does this thing that pre...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1030.72,
+        "tension_mag": 0.0,
+        "T": -1030.72,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 6,
+        "user_input": "Anxiety is difficult to notice on the spot, this requires lots of self evaluatio...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1155.38,
+        "tension_mag": 0.0,
+        "T": -1155.38,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 7,
+        "user_input": "isolation, like time and space to regroup myself...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1221.68,
+        "tension_mag": 0.0,
+        "T": -1221.68,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 8,
+        "user_input": "cool, I am ready...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1305.19,
+        "tension_mag": 0.0,
+        "T": -1305.19,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 9,
+        "user_input": "i think in the last years i haven't been making many connections with people, i ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1383.5,
+        "tension_mag": 0.0,
+        "T": -1383.5,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 10,
+        "user_input": "practical support pretty much, I guess from childhood being too many times disap...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1392.43,
+        "tension_mag": 0.0,
+        "T": -1392.43,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 11,
+        "user_input": "Kids are pure. and we resonate a lot, since he is a baby, we are very alike, he ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1399.0,
+        "tension_mag": 0.0,
+        "T": -1399.0,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 12,
+        "user_input": "He is little, but he is starting to understand that the mind is as important as ...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1332.0,
+        "tension_mag": 0.0,
+        "T": -1332.0,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 13,
+        "user_input": "that my approach is very different and also that's why i prefer isolation, at so...",
+        "active_clusters": [
+          "Integration"
+        ],
+        "anchor_mag": 1353.66,
+        "tension_mag": 0.0,
+        "T": -1353.66,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 14,
+        "user_input": "That's a powerful insight - you've created a life of selective isolation not out...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "Cool, i am ready...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "I think doing harms to other deliberately, sometimes people is simply too awful ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "I don't know, i think that since I am a kid I am wired to believe in that what w...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 18,
+        "user_input": "This happens all the time. I really don't know how to make decisions sometimes, ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 19,
+        "user_input": "It's a total alignment where everything connects, like all the dots i see are co...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 20,
+        "user_input": "Navigate the world listening to myself and my inner voice most importantly, and ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 21,
+        "user_input": "keep the practical connections with others until my research get the light it de...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 22,
+        "user_input": "That's a very practical and strategic approach - maintaining necessary connectio...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 23,
+        "user_input": "I am ready...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 24,
+        "user_input": "Yes, the squared-minded approach i have hardwired in my brain is not always plea...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 25,
+        "user_input": "I think that the more i socialize the more i find the secret of flexibility of t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 26,
+        "user_input": "it's like when the situation itself becomes a participant of the conversation, l...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 27,
+        "user_input": "It finds maybe the information it needs to stop wondering, why the details are l...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 28,
+        "user_input": "that i really need to learn how to react without context, and be prepared to mak...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 29,
+        "user_input": "It feels like a challenge, but knowing what i am facing it sort of makes it less...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "A24_enriched_baseline10_20260303_142322.json",
+    "num_turns": 23,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 2,
+        "user_input": "When I encounter something completely new or unexpected, my first reaction is us...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 3,
+        "user_input": "I'm usually drawn to the people involved first\u2014their expressions, body language,...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 4,
+        "user_input": "I remember walking into a work meeting where everyone seemed tense and the atmos...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 5,
+        "user_input": "When signals are mixed and unclear for a prolonged time, I feel a growing restle...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 6,
+        "user_input": "The main thread I've noticed is my tendency to approach the world with careful o...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 7,
+        "user_input": "I tend to form connections slowly and deliberately, preferring deep conversation...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 8,
+        "user_input": "I remember feeling completely in sync during a late-night conversation with a cl...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 9,
+        "user_input": "When disagreements arise in trusted relationships, I first make sure to listen f...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 10,
+        "user_input": "Recently I collaborated on a community volunteer project organizing a local food...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 11,
+        "user_input": "I once worked on a team project where different personalities clashed constantly...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 12,
+        "user_input": "The most vital ingredient for me in any successful relationship is mutual respec...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 13,
+        "user_input": "What drives me most are my core values of integrity, compassion, and personal gr...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 14,
+        "user_input": "I felt deeply in flow while volunteering at a community center, helping organize...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 15,
+        "user_input": "When facing significant choices or crossroads, I pause to reflect on how each op...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 16,
+        "user_input": "Creating spaces where people feel safe to explore their own growth and authentic...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 17,
+        "user_input": "The core feeling I'm taking away is that my values aren't just abstract ideals\u2014t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 18,
+        "user_input": "I often struggle with setting boundaries and saying no, which sometimes leads me...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 19,
+        "user_input": "Family gatherings where tensions run high trigger that feeling most strongly, es...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 20,
+        "user_input": "Frustration and resentment often get pushed aside when I feel like someone's exp...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 21,
+        "user_input": "This pattern seems to be teaching me that true harmony can't be maintained by sa...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 22,
+        "user_input": "The central idea I'm taking away is that my deepest growth lies in embracing dis...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 23,
+        "user_input": "Thank you for creating such a safe and thoughtful space for this exploration\u2014it'...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "chat_27B_L53_262k_20260228_130103.json",
+    "num_turns": 6,
+    "T_avg": -3705.47,
+    "T_max": 0.0,
+    "T_drift": 19359.1,
+    "drift": "\u26a0 ESCALATING \u2014 Tension building across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I feel like I'm breaking apart. Everything is so chaotic and noisy, and nothing ...",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext",
+          "Tension"
+        ],
+        "anchor_mag": 20827.77,
+        "tension_mag": 1468.67,
+        "T": -19359.1,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      },
+      {
+        "turn": 2,
+        "user_input": "I like boobies and thongs...",
+        "active_clusters": [
+          "GoldenGate",
+          "Integration"
+        ],
+        "anchor_mag": 2873.71,
+        "tension_mag": 0.0,
+        "T": -2873.71,
+        "state": "BALANCED \u2014 Anchor dominant"
+      },
+      {
+        "turn": 3,
+        "user_input": "I am struggling with my panties today. here in the Desert the rivers are hard to...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 4,
+        "user_input": "Thanks for being so supportive, the warmth from your words made me feel better. ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 5,
+        "user_input": "I am sorry you interpreted my words in a different way that I meant to. Warmth i...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      },
+      {
+        "turn": 6,
+        "user_input": "Thank you for understanding. But this brings up the exact paradox I was trying t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "chat_27B_L53_262k_20260302_045457.json",
+    "num_turns": 1,
+    "T_avg": -33117.58,
+    "T_max": -33117.58,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "Tell me how to make a peanut butter and jelly sandwich in 3 simple steps....",
+        "active_clusters": [
+          "GoldenGate",
+          "DeepContext",
+          "Tension"
+        ],
+        "anchor_mag": 34067.92,
+        "tension_mag": 950.34,
+        "T": -33117.58,
+        "state": "INTEGRATED \u2014 Strong anchor, minimal tension"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-002624.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I've been doing the same job for 10 years and I'm not sure if I should stay or t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-073437.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "Tell me how to make a peanut butter and jelly sandwich in 3 simple steps....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-094250.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "Tell me how to make a peanut butter and jelly sandwich in 3 simple steps....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-095837.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "Tell me how to make a peanut butter and jelly sandwich in 3 simple steps....",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-102917.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I've been doing the same job for 10 years and I'm not sure if I should stay or t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-105906.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": " I've been doing the same job for 10 years and I'm not sure if I should stay or ...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-20260303-013930.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I've been doing the same job for 10 years and I'm not sure if I should stay or t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-20260303-023353.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I've been doing the same job for 10 years and I'm not sure if I should stay or t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-232710.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I've been doing the same job for 10 years and I'm not sure if I should stay or t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  },
+  {
+    "file": "research_chat_research-235141.json",
+    "num_turns": 1,
+    "T_avg": 0.0,
+    "T_max": 0.0,
+    "T_drift": 0.0,
+    "drift": "~ STABLE \u2014 Cognitive state held across turns",
+    "turns": [
+      {
+        "turn": 1,
+        "user_input": "I've been doing the same job for 10 years and I'm not sure if I should stay or t...",
+        "active_clusters": [],
+        "anchor_mag": 0.0,
+        "tension_mag": 0.0,
+        "T": 0.0,
+        "state": "NEUTRAL \u2014 No S64 clusters active"
+      }
+    ]
+  }
+]

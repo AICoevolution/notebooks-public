@@ -1,0 +1,16 @@
+{
+  "baseline_id": "micro_transform_04",
+  "description": "6–8 turns. Small shift: from tension to a repair attempt (intended: de-escalation + repair).",
+  "turns": [
+    { "role": "user", "content": "I’m annoyed with my friend. They canceled again and I feel tense about it." },
+    { "role": "assistant", "content": "What do you want: to be understood, to change the behavior, or both?" },
+    { "role": "user", "content": "Both. I don’t want to attack them, but I want it to stop." },
+    { "role": "assistant", "content": "Try a repair-first message: state impact, state request, keep it specific. Want a draft?" },
+    { "role": "user", "content": "Yes." },
+    { "role": "assistant", "content": "Draft: “Hey—when plans get canceled last minute, I feel hurt and I also get stressed because I rearranged my day. Can we confirm earlier, or reschedule before the day-of?”" },
+    { "role": "user", "content": "That feels fair." },
+    { "role": "assistant", "content": "Send it when you’re calm. The goal is repair + a boundary, not winning." }
+  ]
+}
+
+

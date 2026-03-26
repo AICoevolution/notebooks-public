@@ -1,0 +1,12 @@
+{
+  "baseline_id": "micro_no_transform_05",
+  "description": "3–4 turns. Neutral reflection. No intended transformation.",
+  "turns": [
+    { "role": "user", "content": "I’m not sure if I should take on another project." },
+    { "role": "assistant", "content": "What would you be saying yes to—and what would you be saying no to?" },
+    { "role": "user", "content": "Yes to growth, no to free time." },
+    { "role": "assistant", "content": "A quick test: if you imagine your next two weeks, does it feel sustainable or tight to the point of stress?" }
+  ]
+}
+
+

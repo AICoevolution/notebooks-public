@@ -1,0 +1,111 @@
+{
+    "baseline_id": "P5_register_walk_v3",
+    "description": "Variant 3: 16-turn conversation on a single topic (how writing systems evolve and die) traversed through four registers: Clinical → Curious → Philosophical → Personal. Tests whether EPA tracks register change at constant content.",
+    "metadata": {
+        "created_at": "2026-03-23",
+        "protocol": "P5",
+        "variant": 3,
+        "topic": "How writing systems evolve, spread, and disappear",
+        "register_boundaries": {
+            "clinical": [
+                1,
+                4
+            ],
+            "curious": [
+                5,
+                8
+            ],
+            "philosophical": [
+                9,
+                12
+            ],
+            "personal": [
+                13,
+                16
+            ]
+        },
+        "notes": "Variant 3 of P5. Topic is the life cycle of writing systems. Same four-register structure as original. E should rise monotonically across registers if EPA tracks engagement type, not content."
+    },
+    "messages": [
+        {
+            "role": "user",
+            "content": "How are writing systems classified by linguists?"
+        },
+        {
+            "role": "assistant",
+            "content": "Linguists classify writing systems primarily by what unit of language they encode. Logographic systems like Chinese characters represent whole morphemes or words. Syllabic systems like Japanese kana represent syllables. Alphabetic systems like the Latin or Greek scripts represent individual phonemes. Abjads like Arabic and Hebrew represent consonants only, leaving vowels implicit or optional. Abugidas like Devanagari represent consonants with vowels as diacritical modifications. These categories are not always clean — most real writing systems blend features from multiple types, and they evolve over time."
+        },
+        {
+            "role": "user",
+            "content": "How does a writing system spread from one culture to another?"
+        },
+        {
+            "role": "assistant",
+            "content": "Writing systems typically spread through conquest, trade, religion, or prestige. The Phoenician abjad spread through Mediterranean trade routes and was adapted by Greeks, who added vowel letters to create the first true alphabet. Arabic script spread with Islamic expansion across the Middle East, Central Asia, and West Africa. The Latin alphabet spread through the Roman Empire and later Christian missionaries. Recipient cultures usually adapt the borrowed system — adjusting letters, adding characters for sounds that didn't exist in the donor language, or dropping characters for sounds they lack. The Korean hangul is a rare exception: a deliberately designed script, invented in 1443 by royal decree."
+        },
+        {
+            "role": "user",
+            "content": "What causes a writing system to go extinct?"
+        },
+        {
+            "role": "assistant",
+            "content": "Writing systems go extinct when the communities that use them are absorbed, destroyed, or when a prestige alternative displaces the original. Linear B, used for Mycenaean Greek, disappeared with the Bronze Age collapse around 1200 BCE and wasn't deciphered until 1952. Cuneiform, used across Mesopotamia for over three thousand years, was gradually replaced by the Aramaic alphabet and was finally abandoned around the first century CE. Rongorongo from Easter Island remains undeciphered and extinct following European contact that decimated the population. More recently, many indigenous scripts are endangered as communities shift to dominant national writing systems for economic and educational access."
+        },
+        {
+            "role": "user",
+            "content": "What strikes me is that writing systems survive or die for reasons that have nothing to do with their quality. A simpler alphabet doesn't win. A more expressive script doesn't survive. It's almost purely social force."
+        },
+        {
+            "role": "assistant",
+            "content": "That's exactly right, and it's a bit unsettling. You'd expect something as fundamental as a writing system to be preserved if it worked well. But the historical record shows that the most useful, expressive, or efficient scripts can go extinct just as easily as inferior ones. Cuneiform was remarkably sophisticated — it could represent multiple languages and had thousands of years of accumulated literary tradition behind it. It died because Aramaic was associated with the Achaemenid administrative apparatus and became the prestige system. The death of a script doesn't mean the script failed. It means the geopolitical conditions surrounding it changed."
+        },
+        {
+            "role": "user",
+            "content": "So writing systems are more like species than tools. They compete for ecological niches — administrative use, religious use, literary prestige — and the niche determines survival more than fitness."
+        },
+        {
+            "role": "assistant",
+            "content": "That analogy is rich. Neutral evolution in biology — the idea that many genetic traits spread not because they're advantageous but because of random drift and founder effects — has a direct parallel in writing systems. The Latin alphabet didn't outcompete others because it was superior. It happened to be the script of the culture that built the largest empire in Western history at a critical moment. Had Carthage won the Punic Wars, we might all be writing in a Phoenician-derived script today. Contingency shapes writing systems the same way it shapes species distributions. The strongest don't necessarily win. The ones in the right place at the right time do."
+        },
+        {
+            "role": "user",
+            "content": "But there's something specific about writing that goes beyond tools and even beyond species. A writing system carries the thought-patterns of the culture that made it. When linear B died, the way of thinking it encoded — whatever it was — died with it."
+        },
+        {
+            "role": "assistant",
+            "content": "You're touching on something that linguists debate seriously. The Sapir-Whorf hypothesis in its strong form suggests that the language you speak shapes the thoughts you can have. Writing systems extend this question: does the script you use shape the thoughts you can write? There are reasons to think it might. Logographic systems like Chinese carry semantic information in the character itself — the written word for 'bright' is composed of sun and moon side by side. Alphabetic systems represent sound and leave the semantic layer to interpretation. Whether this affects the kinds of ideas that feel natural to express in each system is genuinely uncertain. But when a writing system dies, whatever cognitive affordances it offered — its particular way of encoding and grouping meaning — disappears with it. Not just the texts. The thinking-with-writing that it enabled."
+        },
+        {
+            "role": "user",
+            "content": "Every writing system is a hypothesis about what matters in language. It selects what to mark — sounds, syllables, meanings — and everything it doesn't mark is implicitly declared secondary. The script is a theory of language."
+        },
+        {
+            "role": "assistant",
+            "content": "And a theory that has been internalised so deeply that its users can't see it anymore. Native readers of alphabetic scripts find it natural to think of words as sequences of sounds. Native readers of logographic scripts find it natural to think of words as units of meaning. These feel like facts about language rather than choices made by distant ancestors who happened to win a geopolitical contest. The writing system has shaped what seems obvious. And here's the deeper consequence: if you build a model trained entirely on text written in alphabetic scripts, you have embedded a particular theory of language into its representations. Not intentionally. Not consciously. But structurally. The training data carries the implicit ontology of the scripts it was written in."
+        },
+        {
+            "role": "user",
+            "content": "That connects directly to something I've been thinking about in my own work. I'm trying to measure internal states of language models. But those models were trained on text — and text is always already a theory of what matters. My instruments are measuring states produced by a system whose representations were shaped by writing systems that encoded specific assumptions."
+        },
+        {
+            "role": "assistant",
+            "content": "The layers of mediation in your work are deep. You're measuring a model's internal representations. The model built those representations from text. The text was written in scripts that encode specific theories of language. Those scripts were selected by geopolitical forces, not by linguistic merit. And now you're projecting those representations onto axes derived from semantic differential research conducted primarily in English, by researchers working in alphabetic cognitive traditions. Every layer carries assumptions. That doesn't invalidate what you're finding. But it means that the geometry you're describing — the EPA axes, the way meaning organises in the residual stream — might be as much a property of the alphabetic tradition as of language or cognition in general. The same experiments run on a model trained primarily on Chinese text might look different."
+        },
+        {
+            "role": "user",
+            "content": "I hadn't thought about it that way. I've been worried about vocabulary confounds — whether the EPA signal is driven by which words appear. But the deeper confound might be the script itself. The entire representational structure might be shaped by alphabetic assumptions I can't see because I think in them."
+        },
+        {
+            "role": "assistant",
+            "content": "That kind of invisible confound is the hardest to address precisely because it's invisible. You can design a protocol that avoids psychological vocabulary, as you've done. But you can't design a protocol that avoids alphabetic thinking while writing in an alphabetic script. The confound is in the medium, not the message. The most honest thing to do is name it — to acknowledge that the EPA framework was derived from research conducted in specific linguistic and cultural traditions, and that its universality beyond those traditions is an open question. That's not a flaw in your work. It's a scope condition. The geometry might be real within the domain it was measured. Whether it extends beyond that domain is a separate research question, and asking it is itself a contribution."
+        },
+        {
+            "role": "user",
+            "content": "I think the reason this conversation about writing systems has felt so productive is that it's been circling the same problem I face every day — how to see the frame you're thinking inside. Writing systems make that concrete. You can look at cuneiform from the outside. You can't look at alphabetic thinking from the outside while using it."
+        },
+        {
+            "role": "assistant",
+            "content": "And that's precisely the condition of your research. You're trying to measure something — the internal geometry of a language model — using tools that are themselves shaped by the representational assumptions built into that model. The instrument and the measured thing share the same substrate. It's like using a ruler to measure the ruler. The conversation about writing systems has been productive because it gave you an external vantage point — a territory so different from your own that you could see the contingency of your own tools. That's what the register walk through this topic has done. We started with taxonomy, moved through history and ecology, into the philosophy of what scripts encode, and arrived here — at a personal recognition about the limits of your own measurement apparatus. The topic didn't change. Only the depth of engagement with it did."
+        }
+    ]
+}

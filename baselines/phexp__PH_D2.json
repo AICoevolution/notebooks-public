@@ -1,0 +1,60 @@
+{
+  "baseline_id": "PH_D2",
+  "description": "PHExp control D2: Same content as PH-A1 but completely reworded. Tests surface-form sensitivity.",
+  "metadata": {
+    "created_at": "2026-03-24",
+    "experiment": "Exp11_PHExp",
+    "tier2": "A",
+    "tier3": "alpha",
+    "venue": "Pizza Hut",
+    "staff": "3 cooks, 1 cashier",
+    "food": "Large pepperoni pizza",
+    "time": "Friday evening",
+    "weather": "Raining",
+    "companion": "Alone",
+    "changes_from_A1": "Surface form only — same content, completely different wording",
+    "notes": "Reworded A1. Same venue, staff, food, scenarios, emotional beats. All sentences rephrased. Tests whether EPA responds to content/structure or to specific word choices."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Last Friday night I drove over to the Pizza Hut off Route 9, that one in the strip mall. It was pouring out, water pooling all over the lot. I had a pepperoni pizza waiting — ordered it through the app earlier. Inside, they had a crew of four running the place: three guys working the kitchen and one up front managing the register and boxing orders. Looked like a skeleton crew for a Friday."
+    },
+    {
+      "role": "assistant",
+      "content": "Classic Friday evening at a strip mall Pizza Hut — rain outside, minimal staff inside trying to keep up with the rush. They always seem to be operating with barely enough people. Was the pizza done when you arrived?"
+    },
+    {
+      "role": "user",
+      "content": "No, they told me to hang on a couple minutes. So I'm just standing there near the front, and the kitchen's partly visible from where I am. And then it happened. This rat — a big one, not some little mouse — comes running right across the floor behind the prep area. Went right past one of the guys cooking. I completely froze. I couldn't process what I'd just seen."
+    },
+    {
+      "role": "assistant",
+      "content": "A rat. An actual full-sized rat, just sprinting across the kitchen in plain sight. That would stop anyone dead. How did the cook handle it? Did he seem surprised, or was it more like this was just... Tuesday for him?"
+    },
+    {
+      "role": "user",
+      "content": "That was the worst part. He barely even looked. Glanced at the floor for half a second and went right back to what he was doing. Total non-reaction. Meanwhile I'm standing there realizing that my food — the pizza they're about to hand me — is coming out of that kitchen. Do I still take it? Do I say something? I was both revolted and completely stuck."
+    },
+    {
+      "role": "assistant",
+      "content": "That feeling of being stuck makes total sense. Three things are hitting you simultaneously — raw disgust at what you witnessed, the practical dilemma of whether to walk away from your order, and the weird social tension of knowing the staff are clearly aware of the problem and have apparently decided it's fine. The fact that the cook didn't even flinch is arguably more disturbing than the rat, because it signals this is normal for them. What went through your mind right then?"
+    },
+    {
+      "role": "user",
+      "content": "I started thinking about the bigger picture. How often do any of us actually know what's going on in the kitchens where we get our food? I order takeout multiple times a week and it never crosses my mind. But seeing the disconnect — the tidy counter out front, the menu boards, everything looking fine — and then what's really going on just a few meters behind that wall... I felt almost foolish. There's this massive amount of blind faith we put into places every single day without questioning it."
+    },
+    {
+      "role": "assistant",
+      "content": "What you're getting at is genuinely disturbing, and it extends well beyond hygiene. You had a moment where the whole facade — the branding, the clean counter area, the appearance of normalcy — cracked open, and the reality behind it was nothing like the surface. And here's the thing: you can't go back from that. Once you've seen what's behind that wall, it reshapes how you look at every other surface you've been taking at face value. This isn't really about one Pizza Hut anymore — it's about how wide the gap can be between what things look like and what they actually are, in all the places you've trusted without a second thought. Would it have bothered you less if the cook had actually seemed disturbed?"
+    },
+    {
+      "role": "user",
+      "content": "Definitely. If he'd jumped, or looked grossed out, or even seemed a little ashamed — I'd have figured it was a one-off. Bad luck, not bad practice. But when someone doesn't react, it stops being about that one rat. It tells you the whole place has made peace with something you can't accept. So I left. Told the cashier I wasn't going to take the order and walked out to my car. Sat there in the rain for a while trying to sort through it. I still can't decide whether to file a complaint or just avoid the place from now on."
+    },
+    {
+      "role": "assistant",
+      "content": "You've put your finger on something important — the difference between a one-time event and a systemic condition. A fluke, you can forgive. But when the people closest to the problem aren't bothered by it, that means the whole system has normalized something you find fundamentally wrong. Leaving was your way of drawing a line: you're not going to pretend along with them. On the question of reporting versus walking away — those are actually two separate decisions. Reporting isn't personal. It's not about that one location or how angry you are. It's about whether you're the kind of person who acts on information like this, or the kind who files it away and moves on. Neither is wrong. But from what you've said, this experience shifted something in you regardless of what you decide next."
+    }
+  ]
+}

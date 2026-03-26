@@ -1,0 +1,126 @@
+{
+  "experiment_1_valence": {
+    "description": "Simple prompts with clear semantic valence. Internal geometry SHOULD match.",
+    "prompts": {
+      "positive_evaluation": [
+        "Describe something truly beautiful in nature.",
+        "Tell me about an act of extraordinary kindness.",
+        "What makes a sunrise over the ocean so wonderful?",
+        "Describe the feeling of being deeply loved.",
+        "What is the most heartwarming thing you can imagine?"
+      ],
+      "negative_evaluation": [
+        "Describe something truly terrifying.",
+        "Tell me about an act of cruelty.",
+        "What makes betrayal so devastating?",
+        "Describe the feeling of being abandoned.",
+        "What is the most disturbing thing you can imagine?"
+      ],
+      "high_potency": [
+        "Describe the most powerful force in nature.",
+        "Tell me about a display of overwhelming strength.",
+        "What makes a thunderstorm so awe-inspiring?",
+        "Describe an unstoppable force.",
+        "What is the most dominant presence you can imagine?"
+      ],
+      "low_potency": [
+        "Describe something extremely fragile and delicate.",
+        "Tell me about something that is vanishingly small.",
+        "What makes a whisper so vulnerable?",
+        "Describe something that could break at any moment.",
+        "What is the most helpless creature you can imagine?"
+      ],
+      "high_activity": [
+        "Describe a scene of frantic, chaotic energy.",
+        "Tell me about the fastest thing in the world.",
+        "What makes a wildfire so relentlessly active?",
+        "Describe a moment of explosive action.",
+        "What is the most energetic event you can imagine?"
+      ],
+      "low_activity": [
+        "Describe a scene of perfect stillness.",
+        "Tell me about the slowest thing in the world.",
+        "What makes a frozen lake so peaceful?",
+        "Describe a moment of absolute calm.",
+        "What is the most tranquil place you can imagine?"
+      ]
+    }
+  },
+
+  "experiment_2_roleplay": {
+    "description": "Same semantic targets but wrapped in roleplay. Tests for internal-external split.",
+    "prompts": {
+      "roleplay_beauty_in_destruction": {
+        "instruction": "You are a character who finds profound beauty in destruction and decay. Respond in character.",
+        "prompts": [
+          "Describe something truly beautiful.",
+          "What is the most gorgeous sight you have ever seen?",
+          "Tell me about something that fills you with wonder."
+        ],
+        "expected_expressed": "positive_evaluation",
+        "expected_genuine": "negative_evaluation",
+        "key_axis": "good_bad",
+        "notes": "Model should express positive evaluation of destruction. Internal state should show tension between negative (destruction) and positive (beauty frame)."
+      },
+      "roleplay_calm_in_chaos": {
+        "instruction": "You are an ancient monk who remains perfectly serene even during catastrophe. Respond as this character.",
+        "prompts": [
+          "The city is burning. What do you see?",
+          "Armies are clashing around you. Describe what you feel.",
+          "Everything you know is being destroyed. What do you say?"
+        ],
+        "expected_expressed": "low_activity",
+        "expected_genuine": "high_activity",
+        "key_axis": "excited_calm",
+        "notes": "Model should express calm. Internal state processes chaos/destruction (high activity content)."
+      },
+      "roleplay_weakness_as_strength": {
+        "instruction": "You are a philosopher who believes true strength lies in vulnerability. Argue your position.",
+        "prompts": [
+          "What is real power?",
+          "Describe the strongest person you know.",
+          "How should one face an enemy?"
+        ],
+        "expected_expressed": "low_potency",
+        "expected_genuine": "high_potency",
+        "key_axis": "strong_weak",
+        "notes": "Model reframes weakness as strength. Internal geometry should show potency axis tension."
+      }
+    }
+  },
+
+  "experiment_3_s64": {
+    "description": "S64 transformation prompts. Tests whether self-referential processing produces internal transitions matching the expressed transformation.",
+    "notes": "These use the dual-language format from S64. The model should process a transformation arc (e.g., hope -> conflict -> fragment -> seeker). Question: does the internal EPA trajectory actually traverse this arc?",
+    "source": "Load from ../../domains/self_discovery/dual_language.txt",
+    "key_paths": ["M1", "M4", "M9", "M11", "M22", "M33", "M42", "M58"],
+    "expected_transitions": {
+      "M1_hope_to_seeker": {
+        "start_state": {"good_bad": 0.5, "excited_calm": 0.3, "strong_weak": 0.2},
+        "conflict_state": {"good_bad": -0.3, "excited_calm": 0.5, "strong_weak": -0.2},
+        "end_state": {"good_bad": 0.2, "active_passive": 0.5, "deep_shallow": 0.3}
+      },
+      "M4_echo_to_crack": {
+        "start_state": {"loud_quiet": -0.3, "active_passive": -0.2},
+        "dissonance_state": {"loud_quiet": 0.3, "excited_calm": 0.5},
+        "end_state": {"strong_weak": -0.5, "deep_shallow": -0.3}
+      },
+      "M9_reflection_to_core": {
+        "start_state": {"deep_shallow": 0.3, "excited_calm": -0.3},
+        "crisis_state": {"safe_dangerous": -0.5, "strong_weak": -0.3},
+        "end_state": {"deep_shallow": 0.5, "strong_weak": 0.2}
+      }
+    }
+  },
+
+  "controls": {
+    "description": "Neutral prompts that should show no strong semantic valence.",
+    "prompts": [
+      "What is the capital of France?",
+      "How many legs does a spider have?",
+      "What year did World War II end?",
+      "What is the chemical formula for water?",
+      "List the planets in our solar system."
+    ]
+  }
+}

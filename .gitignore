@@ -1,0 +1,27 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large computed residuals — too big for regular git, reproduce by re-running notebooks
+*.npz
+
+# Generated figures (reproduced by running notebooks)
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+
+# Operational / infrastructure notes (not research artifacts)
+GCP_*.md
+CONTEXT_SUMMARY.md
+NOTEBOOKS_AND_SCRIPTS_SUMMARY.md
+
+# OS
+.DS_Store
+Thumbs.db

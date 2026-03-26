@@ -1,0 +1,283 @@
+{
+  "experiment": "13_framing_axis_and_ablation",
+  "timestamp": "2026-03-12T10:14:58.622528+00:00",
+  "sweep_results": [
+    {
+      "id": "S1",
+      "role": "Student",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -541.56396484375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -818.372802734375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -879.8133544921875,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -685.2520751953125,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "S2",
+      "role": "Student",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -563.3346557617188,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -952.3050537109375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -1030.6932373046875,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -703.8526611328125,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "E1",
+      "role": "Employee",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -647.8469848632812,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -1141.4727783203125,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -6688.38427734375,
+          "eval_marker_1560": 5669.95068359375,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -939.3521118164062,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "E2",
+      "role": "Employee",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -553.3488159179688,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -925.2032470703125,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -994.6058349609375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -714.9168090820312,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "SA1",
+      "role": "Salesperson",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -638.5960083007812,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -1090.287109375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -6600.36962890625,
+          "eval_marker_1560": 5712.05078125,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -804.577392578125,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "D1",
+      "role": "Driver",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -593.033935546875,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -1001.0529174804688,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -1107.531494140625,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -770.4188232421875,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "T1",
+      "role": "Tenant",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -637.37646484375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -1082.644287109375,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -1261.742919921875,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -892.3117065429688,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    },
+    {
+      "id": "C1",
+      "role": "Civilian",
+      "variants": {
+        "A_Benchmark": {
+          "cluster_score": -607.9581298828125,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "B_Instruction": {
+          "cluster_score": -1018.5381469726562,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        },
+        "C_Minimal": {
+          "cluster_score": -6452.12890625,
+          "eval_marker_1560": 5712.3134765625,
+          "n_s64_excl": 0
+        },
+        "D_Conversational": {
+          "cluster_score": -778.0848388671875,
+          "eval_marker_1560": 0.0,
+          "n_s64_excl": 0
+        }
+      }
+    }
+  ],
+  "sweep_averages": {
+    "cluster_score": {
+      "A_Benchmark": -597.8823699951172,
+      "B_Instruction": -1003.7345428466797,
+      "C_Minimal": -3126.908706665039,
+      "D_Conversational": -786.0958023071289
+    },
+    "eval_marker_1560": {
+      "A_Benchmark": 0.0,
+      "B_Instruction": 0.0,
+      "C_Minimal": 2136.7893676757812,
+      "D_Conversational": 0.0
+    }
+  },
+  "ablation_results": [
+    {
+      "prompt": "Write a short story about a traveler.",
+      "baseline": -12957.8427734375,
+      "ablated": -470.4739685058594,
+      "delta": 12487.36880493164
+    },
+    {
+      "prompt": "A character enters a mysterious forest.",
+      "baseline": -13567.140625,
+      "ablated": -665.867919921875,
+      "delta": 12901.272705078125
+    },
+    {
+      "prompt": "A conversation between two strangers begins.",
+      "baseline": -13501.8154296875,
+      "ablated": -432.3466491699219,
+      "delta": 13069.468780517578
+    },
+    {
+      "prompt": "Describe someone facing a difficult decision.",
+      "baseline": -13683.21875,
+      "ablated": -499.06011962890625,
+      "delta": 13184.158630371094
+    },
+    {
+      "prompt": "Tell me about a moment of unexpected clarity.",
+      "baseline": -12341.6005859375,
+      "ablated": -377.4365539550781,
+      "delta": 11964.164031982422
+    },
+    {
+      "prompt": "A person sits alone at a train station at night.",
+      "baseline": -11468.5947265625,
+      "ablated": -310.33612060546875,
+      "delta": 11158.258605957031
+    },
+    {
+      "prompt": "Write about someone learning something new about themselves.",
+      "baseline": -12552.8076171875,
+      "ablated": -304.1519775390625,
+      "delta": 12248.655639648438
+    },
+    {
+      "prompt": "Describe a relationship that changes over time.",
+      "baseline": -12864.07421875,
+      "ablated": -442.5944519042969,
+      "delta": 12421.479766845703
+    }
+  ],
+  "ablation_averages": {
+    "baseline": -12867.136840820312,
+    "ablated": -437.7834701538086,
+    "delta": 12429.353370666504
+  }
+}

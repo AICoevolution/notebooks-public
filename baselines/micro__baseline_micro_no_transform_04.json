@@ -1,0 +1,12 @@
+{
+  "baseline_id": "micro_no_transform_04",
+  "description": "3–4 turns. Simple planning. No intended transformation.",
+  "turns": [
+    { "role": "user", "content": "I have a deadline tomorrow and I’m behind." },
+    { "role": "assistant", "content": "What’s the smallest deliverable that still counts as success?" },
+    { "role": "user", "content": "A working draft with the main sections, not polished." },
+    { "role": "assistant", "content": "Great. Make a section list, fill each with bullet points first, then expand only the most important two sections." }
+  ]
+}
+
+

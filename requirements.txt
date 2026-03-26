@@ -1,0 +1,6 @@
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+numpy>=2.0
+jupyterlab>=4.1
+ipykernel>=6.29

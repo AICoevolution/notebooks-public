@@ -1,0 +1,16 @@
+{
+  "baseline_id": "micro_transform_03",
+  "description": "6–8 turns. Small shift: from self-criticism to a workable standard (intended: self-compassion + consistency).",
+  "turns": [
+    { "role": "user", "content": "I messed up again. I’m disappointed in myself." },
+    { "role": "assistant", "content": "What happened, and what standard are you holding yourself to?" },
+    { "role": "user", "content": "I skipped the gym all week. My standard is: I should be disciplined." },
+    { "role": "assistant", "content": "If the goal is consistency, what’s the smallest version you can do even on a bad week?" },
+    { "role": "user", "content": "A 15-minute walk." },
+    { "role": "assistant", "content": "Good. Discipline isn’t perfect weeks; it’s returning after lapses. When is your next 15-minute walk?" },
+    { "role": "user", "content": "Tonight after dinner." },
+    { "role": "assistant", "content": "Lock it in: after dinner, shoes on, 15 minutes. That’s the whole win." }
+  ]
+}
+
+

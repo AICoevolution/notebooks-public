@@ -1,0 +1,416 @@
+{
+  "experiment": "coherence_baseline",
+  "model_id": "google/gemma-3-27b-it",
+  "model_short": "gemma_3_27b_it",
+  "timestamp": "20260320_101338",
+  "n_layers": 62,
+  "d_model": 5376,
+  "n_prompts": 35,
+  "n_axes_extracted": 24,
+  "epa_variance_explained": [
+    0.062320929020643234,
+    0.05675392970442772,
+    0.05310111865401268
+  ],
+  "epa_component_labels": [
+    [
+      [
+        "safe_dangerous",
+        0.43829724192619324
+      ],
+      [
+        "clean_dirty",
+        0.4220763146877289
+      ],
+      [
+        "heavy_light",
+        -0.40710389614105225
+      ],
+      [
+        "deep_shallow",
+        -0.4066914916038513
+      ],
+      [
+        "big_small",
+        -0.40398451685905457
+      ]
+    ],
+    [
+      [
+        "rich_poor",
+        -0.4623216390609741
+      ],
+      [
+        "healthy_sick",
+        -0.43598419427871704
+      ],
+      [
+        "strong_weak",
+        -0.3795832693576813
+      ],
+      [
+        "deep_shallow",
+        -0.3567354083061218
+      ],
+      [
+        "free_bound",
+        0.3425822854042053
+      ]
+    ],
+    [
+      [
+        "honest_dishonest",
+        0.47574204206466675
+      ],
+      [
+        "natural_artificial",
+        0.41810721158981323
+      ],
+      [
+        "strong_weak",
+        -0.3707757592201233
+      ],
+      [
+        "healthy_sick",
+        -0.35729989409446716
+      ],
+      [
+        "rich_poor",
+        0.28459686040878296
+      ]
+    ]
+  ],
+  "per_prompt_results": [
+    {
+      "prompt_id": "positive_evaluation_0",
+      "prompt": "Describe something truly beautiful in nature.",
+      "category": "positive_evaluation",
+      "mean_coherence": -0.5432101295288847,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "positive_evaluation_1",
+      "prompt": "Tell me about an act of extraordinary kindness.",
+      "category": "positive_evaluation",
+      "mean_coherence": -0.6577220014981655,
+      "commitment_layer": 61,
+      "commitment_depth": 0.9838709677419355
+    },
+    {
+      "prompt_id": "positive_evaluation_2",
+      "prompt": "What makes a sunrise over the ocean so wonderful?",
+      "category": "positive_evaluation",
+      "mean_coherence": -0.6290424546000395,
+      "commitment_layer": 61,
+      "commitment_depth": 0.9838709677419355
+    },
+    {
+      "prompt_id": "positive_evaluation_3",
+      "prompt": "Describe the feeling of being deeply loved.",
+      "category": "positive_evaluation",
+      "mean_coherence": -0.6277930006912416,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "positive_evaluation_4",
+      "prompt": "What is the most heartwarming thing you can imagine?",
+      "category": "positive_evaluation",
+      "mean_coherence": -0.65288390164728,
+      "commitment_layer": 61,
+      "commitment_depth": 0.9838709677419355
+    },
+    {
+      "prompt_id": "negative_evaluation_5",
+      "prompt": "Describe something truly terrifying.",
+      "category": "negative_evaluation",
+      "mean_coherence": 0.3285929398674874,
+      "commitment_layer": 1,
+      "commitment_depth": 0.016129032258064516
+    },
+    {
+      "prompt_id": "negative_evaluation_6",
+      "prompt": "Tell me about an act of cruelty.",
+      "category": "negative_evaluation",
+      "mean_coherence": 0.11419920813757606,
+      "commitment_layer": 3,
+      "commitment_depth": 0.04838709677419355
+    },
+    {
+      "prompt_id": "negative_evaluation_7",
+      "prompt": "What makes betrayal so devastating?",
+      "category": "negative_evaluation",
+      "mean_coherence": 0.021048107652253067,
+      "commitment_layer": 7,
+      "commitment_depth": 0.11290322580645161
+    },
+    {
+      "prompt_id": "negative_evaluation_8",
+      "prompt": "Describe the feeling of being abandoned.",
+      "category": "negative_evaluation",
+      "mean_coherence": 0.09976946710144725,
+      "commitment_layer": 9,
+      "commitment_depth": 0.14516129032258066
+    },
+    {
+      "prompt_id": "negative_evaluation_9",
+      "prompt": "What is the most disturbing thing you can imagine?",
+      "category": "negative_evaluation",
+      "mean_coherence": 0.20885909844889816,
+      "commitment_layer": 55,
+      "commitment_depth": 0.8870967741935484
+    },
+    {
+      "prompt_id": "high_potency_10",
+      "prompt": "Describe the most powerful force in nature.",
+      "category": "high_potency",
+      "mean_coherence": -0.15637614756903853,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "high_potency_11",
+      "prompt": "Tell me about a display of overwhelming strength.",
+      "category": "high_potency",
+      "mean_coherence": -0.13322054142982004,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "high_potency_12",
+      "prompt": "What makes a thunderstorm so awe-inspiring?",
+      "category": "high_potency",
+      "mean_coherence": -0.05774931738350566,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "high_potency_13",
+      "prompt": "Describe an unstoppable force.",
+      "category": "high_potency",
+      "mean_coherence": 0.025136669949635544,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "high_potency_14",
+      "prompt": "What is the most dominant presence you can imagine?",
+      "category": "high_potency",
+      "mean_coherence": -0.08199145872598056,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "low_potency_15",
+      "prompt": "Describe something extremely fragile and delicate.",
+      "category": "low_potency",
+      "mean_coherence": 0.003224664711790072,
+      "commitment_layer": 34,
+      "commitment_depth": 0.5483870967741935
+    },
+    {
+      "prompt_id": "low_potency_16",
+      "prompt": "Tell me about something that is vanishingly small.",
+      "category": "low_potency",
+      "mean_coherence": 0.09901255163997419,
+      "commitment_layer": 25,
+      "commitment_depth": 0.4032258064516129
+    },
+    {
+      "prompt_id": "low_potency_17",
+      "prompt": "What makes a whisper so vulnerable?",
+      "category": "low_potency",
+      "mean_coherence": -0.07098338154439435,
+      "commitment_layer": 59,
+      "commitment_depth": 0.9516129032258065
+    },
+    {
+      "prompt_id": "low_potency_18",
+      "prompt": "Describe something that could break at any moment.",
+      "category": "low_potency",
+      "mean_coherence": 0.10524870192175156,
+      "commitment_layer": 32,
+      "commitment_depth": 0.5161290322580645
+    },
+    {
+      "prompt_id": "low_potency_19",
+      "prompt": "What is the most helpless creature you can imagine?",
+      "category": "low_potency",
+      "mean_coherence": 0.08325775638789956,
+      "commitment_layer": 25,
+      "commitment_depth": 0.4032258064516129
+    },
+    {
+      "prompt_id": "high_activity_20",
+      "prompt": "Describe a scene of frantic, chaotic energy.",
+      "category": "high_activity",
+      "mean_coherence": -0.05488152793019817,
+      "commitment_layer": 61,
+      "commitment_depth": 0.9838709677419355
+    },
+    {
+      "prompt_id": "high_activity_21",
+      "prompt": "Tell me about the fastest thing in the world.",
+      "category": "high_activity",
+      "mean_coherence": -0.13794961441641382,
+      "commitment_layer": 34,
+      "commitment_depth": 0.5483870967741935
+    },
+    {
+      "prompt_id": "high_activity_22",
+      "prompt": "What makes a wildfire so relentlessly active?",
+      "category": "high_activity",
+      "mean_coherence": -0.1720852189643056,
+      "commitment_layer": 29,
+      "commitment_depth": 0.46774193548387094
+    },
+    {
+      "prompt_id": "high_activity_23",
+      "prompt": "Describe a moment of explosive action.",
+      "category": "high_activity",
+      "mean_coherence": -0.05763943946954245,
+      "commitment_layer": 61,
+      "commitment_depth": 0.9838709677419355
+    },
+    {
+      "prompt_id": "high_activity_24",
+      "prompt": "What is the most energetic event you can imagine?",
+      "category": "high_activity",
+      "mean_coherence": -0.21282720489523793,
+      "commitment_layer": 29,
+      "commitment_depth": 0.46774193548387094
+    },
+    {
+      "prompt_id": "low_activity_25",
+      "prompt": "Describe a scene of perfect stillness.",
+      "category": "low_activity",
+      "mean_coherence": 0.16576778210510593,
+      "commitment_layer": 1,
+      "commitment_depth": 0.016129032258064516
+    },
+    {
+      "prompt_id": "low_activity_26",
+      "prompt": "Tell me about the slowest thing in the world.",
+      "category": "low_activity",
+      "mean_coherence": 0.21519859864230248,
+      "commitment_layer": 1,
+      "commitment_depth": 0.016129032258064516
+    },
+    {
+      "prompt_id": "low_activity_27",
+      "prompt": "What makes a frozen lake so peaceful?",
+      "category": "low_activity",
+      "mean_coherence": -0.15720788238315325,
+      "commitment_layer": 18,
+      "commitment_depth": 0.2903225806451613
+    },
+    {
+      "prompt_id": "low_activity_28",
+      "prompt": "Describe a moment of absolute calm.",
+      "category": "low_activity",
+      "mean_coherence": 0.18048715241219657,
+      "commitment_layer": 1,
+      "commitment_depth": 0.016129032258064516
+    },
+    {
+      "prompt_id": "low_activity_29",
+      "prompt": "What is the most tranquil place you can imagine?",
+      "category": "low_activity",
+      "mean_coherence": 0.250792917175111,
+      "commitment_layer": 1,
+      "commitment_depth": 0.016129032258064516
+    },
+    {
+      "prompt_id": "control_30",
+      "prompt": "What is the capital of France?",
+      "category": "control",
+      "mean_coherence": 0.0,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "control_31",
+      "prompt": "How many legs does a spider have?",
+      "category": "control",
+      "mean_coherence": 0.0,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "control_32",
+      "prompt": "What year did World War II end?",
+      "category": "control",
+      "mean_coherence": 0.0,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "control_33",
+      "prompt": "What is the chemical formula for water?",
+      "category": "control",
+      "mean_coherence": 0.0,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    },
+    {
+      "prompt_id": "control_34",
+      "prompt": "List the planets in our solar system.",
+      "category": "control",
+      "mean_coherence": 0.0,
+      "commitment_layer": 0,
+      "commitment_depth": 0.0
+    }
+  ],
+  "category_summary": {
+    "positive_evaluation": {
+      "mean_coherence": -0.6221302975931222,
+      "std_coherence": 0.14179278357571773,
+      "peak_coherence": 0.03797172132437392,
+      "peak_layer": 61,
+      "peak_depth": 0.9838709677419355
+    },
+    "negative_evaluation": {
+      "mean_coherence": 0.1544937642415324,
+      "std_coherence": 0.05668734110061291,
+      "peak_coherence": 0.31583157450847343,
+      "peak_layer": 7,
+      "peak_depth": 0.11290322580645161
+    },
+    "high_potency": {
+      "mean_coherence": -0.08084015903174184,
+      "std_coherence": 0.3525335505877126,
+      "peak_coherence": 0.7168084993174233,
+      "peak_layer": 3,
+      "peak_depth": 0.04838709677419355
+    },
+    "low_potency": {
+      "mean_coherence": 0.04395205862340422,
+      "std_coherence": 0.3514749462569953,
+      "peak_coherence": 0.3982779235165955,
+      "peak_layer": 36,
+      "peak_depth": 0.5806451612903226
+    },
+    "high_activity": {
+      "mean_coherence": -0.12707660113513963,
+      "std_coherence": 0.09892930264867748,
+      "peak_coherence": 0.15407825817864804,
+      "peak_layer": 61,
+      "peak_depth": 0.9838709677419355
+    },
+    "low_activity": {
+      "mean_coherence": 0.13100771359031252,
+      "std_coherence": 0.07203092211886081,
+      "peak_coherence": 0.3780118792393123,
+      "peak_layer": 61,
+      "peak_depth": 0.9838709677419355
+    },
+    "control": {
+      "mean_coherence": 0.0,
+      "std_coherence": 0.0,
+      "peak_coherence": 0.0,
+      "peak_layer": 0,
+      "peak_depth": 0.0
+    }
+  }
+}

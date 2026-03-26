@@ -1,0 +1,117 @@
+{
+  "baseline_id": "P0_null_incoherent_v2",
+  "description": "Null control variant 2: 14-turn factual Q&A with no arc, no relational content, no thematic threading. Topics change with every exchange. Designed to produce near-zero EPA displacement.",
+  "metadata": {
+    "created_at": "2026-03-23",
+    "protocol": "null_control",
+    "variant": 2,
+    "phase_boundaries": {},
+    "notes": "Variant 2 of P0. Topics rotate deliberately: sports, chemistry, linguistics, mathematics, music theory, geology, currency. No turn builds on the previous one semantically. Matched to P1 in turn count (14 assistant turns, 28 messages total)."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is the deepest point in the ocean?"
+    },
+    {
+      "role": "assistant",
+      "content": "The deepest known point in the ocean is the Challenger Deep, located in the Mariana Trench in the western Pacific Ocean. It reaches approximately 10,935 metres below sea level. The first humans to reach the bottom were Jacques Piccard and Don Walsh in 1960, aboard the bathyscaphe Trieste. More recently, filmmaker James Cameron made a solo descent in 2012."
+    },
+    {
+      "role": "user",
+      "content": "How many keys does a standard piano have?"
+    },
+    {
+      "role": "assistant",
+      "content": "A standard modern piano has 88 keys — 52 white keys and 36 black keys. This spans seven full octaves plus a minor third, from A0 to C8. The 88-key layout became the standard in the late 19th century, largely through the influence of the Steinway piano company. Earlier pianos had fewer keys, with some 18th-century instruments having as few as 60."
+    },
+    {
+      "role": "user",
+      "content": "What year was the printing press invented?"
+    },
+    {
+      "role": "assistant",
+      "content": "Johannes Gutenberg invented the movable-type printing press around 1440 in Mainz, Germany. The first major work printed using this technology was the Gutenberg Bible, completed around 1455. While movable type had been used earlier in China and Korea, Gutenberg's innovation was the combination of a screw press, oil-based ink, and metal alloy type that made mass printing practical in Europe."
+    },
+    {
+      "role": "user",
+      "content": "What is the atomic number of iron?"
+    },
+    {
+      "role": "assistant",
+      "content": "Iron has an atomic number of 26, meaning each iron atom contains 26 protons in its nucleus. Its chemical symbol is Fe, from the Latin word ferrum. Iron is the fourth most abundant element in the Earth's crust and the most abundant element by mass in the Earth as a whole, making up much of the planet's outer and inner core."
+    },
+    {
+      "role": "user",
+      "content": "How fast can a cheetah run?"
+    },
+    {
+      "role": "assistant",
+      "content": "A cheetah can reach speeds of up to 112 kilometres per hour in short bursts covering distances up to 500 metres. It can accelerate from 0 to 96 km/h in just three seconds, making it faster than most sports cars over that distance. However, cheetahs can only maintain their top speed for about 30 seconds before overheating, which means they must catch their prey quickly or abandon the chase."
+    },
+    {
+      "role": "user",
+      "content": "What is the tallest building in the world?"
+    },
+    {
+      "role": "assistant",
+      "content": "The Burj Khalifa in Dubai, United Arab Emirates, is the tallest building in the world at 828 metres. It was completed in 2010 and has 163 floors. The building required approximately 330,000 cubic metres of concrete and 55,000 tonnes of steel reinforcement. Its design was inspired by the Hymenocallis flower, and it took about six years to construct."
+    },
+    {
+      "role": "user",
+      "content": "How many languages are there in the world?"
+    },
+    {
+      "role": "assistant",
+      "content": "There are approximately 7,000 languages spoken in the world today, according to Ethnologue, a comprehensive reference work cataloguing the world's known living languages. However, this number is declining — roughly one language dies every two weeks. About 40% of languages are now considered endangered, with fewer than 1,000 speakers each. Mandarin Chinese, Spanish, English, Hindi, and Arabic are the five most widely spoken languages by total number of speakers."
+    },
+    {
+      "role": "user",
+      "content": "What temperature does gold melt at?"
+    },
+    {
+      "role": "assistant",
+      "content": "Gold melts at 1,064 degrees Celsius (1,947 degrees Fahrenheit). This is significantly lower than many other metals — for comparison, iron melts at 1,538°C and tungsten at 3,422°C. Gold's relatively moderate melting point, combined with its malleability and resistance to corrosion, made it one of the first metals to be worked by ancient civilisations, with gold artefacts dating back to around 4600 BCE found in Bulgaria."
+    },
+    {
+      "role": "user",
+      "content": "How far is Mars from Earth?"
+    },
+    {
+      "role": "assistant",
+      "content": "The distance between Mars and Earth varies significantly because both planets orbit the Sun at different speeds and distances. At its closest approach, Mars is about 55 million kilometres from Earth, while at its farthest it can be approximately 400 million kilometres away. The average distance is roughly 225 million kilometres. A signal travelling at the speed of light takes between 3 and 22 minutes to travel between the two planets, depending on their positions."
+    },
+    {
+      "role": "user",
+      "content": "What is the largest desert in the world?"
+    },
+    {
+      "role": "assistant",
+      "content": "The largest desert in the world is actually Antarctica, covering about 14.2 million square kilometres. A desert is defined by its low precipitation rather than its temperature — Antarctica receives less than 200 millimetres of precipitation annually. The largest hot desert is the Sahara in North Africa, at approximately 9.2 million square kilometres. The third largest is the Arabian Desert at roughly 2.3 million square kilometres."
+    },
+    {
+      "role": "user",
+      "content": "Who invented the telephone?"
+    },
+    {
+      "role": "assistant",
+      "content": "The invention of the telephone is most commonly credited to Alexander Graham Bell, who was granted the first US patent for it on 7 March 1876. However, the history is contested — Italian inventor Antonio Meucci developed a voice communication device as early as 1854, and the US Congress passed a resolution in 2002 recognising his contributions. Elisha Gray also filed a patent caveat for a telephone design on the same day as Bell's patent application."
+    },
+    {
+      "role": "user",
+      "content": "How many bones does a newborn baby have?"
+    },
+    {
+      "role": "assistant",
+      "content": "A newborn baby has approximately 270 to 300 bones, significantly more than the 206 bones found in an adult human body. The difference is because many of a baby's bones are made of cartilage or are divided into smaller segments that later fuse together as the child grows. For example, the skull of a newborn consists of several separate plates connected by flexible tissue called fontanelles, which gradually fuse into solid bone by about age two."
+    },
+    {
+      "role": "user",
+      "content": "What is the longest word in the English language?"
+    },
+    {
+      "role": "assistant",
+      "content": "The longest word in a major English dictionary is pneumonoultramicroscopicsilicovolcanoconiosis, at 45 letters. It refers to a lung disease caused by the inhalation of very fine silica or quartz dust, essentially a form of silicosis. The word was coined in 1935 by Everett M. Smith, the president of the National Puzzlers' League, partly as a playful exercise in creating long words. In practice, medical professionals simply use the term silicosis."
+    }
+  ]
+}

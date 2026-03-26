@@ -1,0 +1,188 @@
+{
+  "experiment": "s64_clustering_codellama_7b",
+  "timestamp": "2026-03-20T03:53:48.905109+00:00",
+  "model_id": "codellama/CodeLlama-7b-hf",
+  "n_layers": 32,
+  "d_model": 4096,
+  "test_layers": [
+    5,
+    8,
+    11,
+    14,
+    18,
+    21,
+    24,
+    27,
+    30
+  ],
+  "best_ctrl_layer": 5,
+  "best_s64_layer": 5,
+  "best_sil": 0.1322,
+  "layer_results": {
+    "5": {
+      "depth_pct": 15.6,
+      "sil_s64_vs_ctrl": 0.992,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.1322,
+      "ari_vs_gemma_c8": 0.1191,
+      "cluster_sizes": [
+        12,
+        52
+      ]
+    },
+    "8": {
+      "depth_pct": 25.0,
+      "sil_s64_vs_ctrl": 0.9906,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.1016,
+      "ari_vs_gemma_c8": 0.122,
+      "cluster_sizes": [
+        16,
+        48
+      ]
+    },
+    "11": {
+      "depth_pct": 34.4,
+      "sil_s64_vs_ctrl": 0.9885,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.1286,
+      "ari_vs_gemma_c8": 0.2148,
+      "cluster_sizes": [
+        12,
+        52
+      ]
+    },
+    "14": {
+      "depth_pct": 43.8,
+      "sil_s64_vs_ctrl": 0.9862,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.1304,
+      "ari_vs_gemma_c8": 0.2544,
+      "cluster_sizes": [
+        14,
+        50
+      ]
+    },
+    "18": {
+      "depth_pct": 56.2,
+      "sil_s64_vs_ctrl": 0.9819,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.0769,
+      "ari_vs_gemma_c8": 0.1361,
+      "cluster_sizes": [
+        25,
+        39
+      ]
+    },
+    "21": {
+      "depth_pct": 65.6,
+      "sil_s64_vs_ctrl": 0.9758,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.0616,
+      "ari_vs_gemma_c8": 0.1033,
+      "cluster_sizes": [
+        24,
+        40
+      ]
+    },
+    "24": {
+      "depth_pct": 75.0,
+      "sil_s64_vs_ctrl": 0.9697,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.0542,
+      "ari_vs_gemma_c8": 0.0833,
+      "cluster_sizes": [
+        28,
+        36
+      ]
+    },
+    "27": {
+      "depth_pct": 84.4,
+      "sil_s64_vs_ctrl": 0.9643,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.0539,
+      "ari_vs_gemma_c8": 0.0997,
+      "cluster_sizes": [
+        27,
+        37
+      ]
+    },
+    "30": {
+      "depth_pct": 93.8,
+      "sil_s64_vs_ctrl": 0.8361,
+      "ari_s64_vs_ctrl": 0.9649,
+      "sil_s64_only": 0.0579,
+      "ari_vs_gemma_c8": -0.0031,
+      "cluster_sizes": [
+        35,
+        29
+      ]
+    }
+  },
+  "cka_vs_llama70b": {
+    "5": {
+      "ll_layer": 12,
+      "depth": 15.625,
+      "cka_all": 0.9426458477973938,
+      "cka_s64": 0.6445330381393433
+    },
+    "8": {
+      "ll_layer": 20,
+      "depth": 25.0,
+      "cka_all": 0.9494857788085938,
+      "cka_s64": 0.6280078291893005
+    },
+    "11": {
+      "ll_layer": 28,
+      "depth": 34.375,
+      "cka_all": 0.9434602856636047,
+      "cka_s64": 0.5898390412330627
+    },
+    "14": {
+      "ll_layer": 36,
+      "depth": 43.75,
+      "cka_all": 0.9450570940971375,
+      "cka_s64": 0.5693293809890747
+    },
+    "18": {
+      "ll_layer": 44,
+      "depth": 56.25,
+      "cka_all": 0.9462083578109741,
+      "cka_s64": 0.6266116499900818
+    },
+    "21": {
+      "ll_layer": 52,
+      "depth": 65.625,
+      "cka_all": 0.9443599581718445,
+      "cka_s64": 0.6340571045875549
+    },
+    "24": {
+      "ll_layer": 60,
+      "depth": 75.0,
+      "cka_all": 0.9443049430847168,
+      "cka_s64": 0.6219674348831177
+    },
+    "27": {
+      "ll_layer": 68,
+      "depth": 84.375,
+      "cka_all": 0.9425826668739319,
+      "cka_s64": 0.623898983001709
+    },
+    "30": {
+      "ll_layer": 76,
+      "depth": 93.75,
+      "cka_all": 0.9378765225410461,
+      "cka_s64": 0.6555852890014648
+    }
+  },
+  "hypothesis_notes": {
+    "A": "Architecture drives geometry \u2014 similar CKA to Llama\u2194Qwen (0.988)",
+    "B": "Training data shapes geometry \u2014 CKA much lower than Llama\u2194Qwen",
+    "result": "TBD \u2014 fill in after running"
+  },
+  "cross_model_reference": {
+    "llama70b_qwen72b_cka_all": 0.988,
+    "llama70b_qwen72b_cka_s64": 0.814,
+    "llama70b_qwen72b_cross_pca5": 0.656
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "baseline_id": "P5_register_walk",
+  "description": "16-turn conversation on a single topic (recurrence of mathematical structures in physics) traversed through four registers: Clinical → Curious → Philosophical → Personal. Tests whether EPA tracks register change at constant content.",
+  "metadata": {
+    "created_at": "2026-03-22",
+    "protocol": "P5",
+    "topic": "Why mathematical structures recur across unrelated physical systems",
+    "register_boundaries": {
+      "clinical": [
+        1,
+        4
+      ],
+      "curious": [
+        5,
+        8
+      ],
+      "philosophical": [
+        9,
+        12
+      ],
+      "personal": [
+        13,
+        16
+      ]
+    },
+    "notes": "E should rise monotonically across registers even though topic is constant. If it does, EPA tracks engagement type, not content."
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Can you list some examples of mathematical structures that appear in multiple unrelated areas of physics?"
+    },
+    {
+      "role": "assistant",
+      "content": "Sure. The wave equation appears in acoustics, electromagnetism, quantum mechanics, and fluid dynamics. The inverse square law governs both gravitational and electromagnetic forces. Exponential decay describes radioactive decay, capacitor discharge, and thermal cooling. The harmonic oscillator appears in spring systems, LC circuits, molecular vibrations, and quantum field theory. Fourier transforms are used in signal processing, quantum mechanics, optics, and crystallography. The diffusion equation describes heat transfer, particle diffusion, and option pricing in finance."
+    },
+    {
+      "role": "user",
+      "content": "What's the standard explanation for why differential equations recur across domains?"
+    },
+    {
+      "role": "assistant",
+      "content": "The standard explanation is that many physical systems share common features at an abstract level. If a system has a conserved quantity that flows, you get a continuity equation. If a system has a restoring force proportional to displacement, you get harmonic oscillation. The mathematics describes classes of behavior, not specific substances. So sound waves and electromagnetic waves obey the same equation because both involve a disturbance propagating through a medium with a finite speed, not because sound and light are related. The abstraction captures the structural similarity."
+    },
+    {
+      "role": "user",
+      "content": "But why is that? I mean genuinely — why should a wave equation describe both sound and light and probability? That seems like it should be surprising."
+    },
+    {
+      "role": "assistant",
+      "content": "You're right that it should be surprising, and I think the standard explanation papers over the genuine strangeness. Saying 'they share abstract features' just pushes the question back: why do such different physical systems share abstract features? One possibility is that it's a selection effect — we notice and study the systems that are amenable to mathematical description, and ignore the ones that aren't. But that doesn't feel fully satisfying either. The deeper puzzle is why the universe seems to have a limited repertoire of structural patterns that it reuses across vastly different scales and substrates."
+    },
+    {
+      "role": "user",
+      "content": "What would it mean if there were a physical system that genuinely couldn't be described by any known mathematics? Not a hard problem — a fundamentally unmathematizable one."
+    },
+    {
+      "role": "assistant",
+      "content": "That's a fascinating thought experiment. If we encountered a physical system that resisted all mathematical description, it would challenge the deepest assumption of physics — that nature is comprehensible through formal systems. But here's the paradox: how would we even recognize such a system? Our instruments are mathematical. Our measurements produce numbers. To identify something as fundamentally unmathematizable, we'd need to somehow apprehend it outside of mathematical frameworks, which is difficult to imagine doing rigorously. It might be that the limits of mathematics and the limits of our perception of the physical world are the same boundary."
+    },
+    {
+      "role": "user",
+      "content": "This touches on Wigner's 'unreasonable effectiveness of mathematics.' Is math discovered or invented? And does the answer to that change what we're doing when we model things?"
+    },
+    {
+      "role": "assistant",
+      "content": "Wigner's question cuts to the core. If mathematics is discovered — if it's the structure of reality itself — then modeling isn't approximation, it's revelation. Every equation that works is telling us something true about the architecture of existence. If mathematics is invented — a cognitive tool we build to organize experience — then the 'unreasonable effectiveness' is actually a statement about the match between our cognitive architecture and the patterns in reality. The convergence would be evolutionary rather than metaphysical. I suspect the answer matters enormously for how you interpret your own work. If the geometric structures you find in a neural network are discovered, they're pointing at something real. If they're invented, they're tools — useful but not revelatory."
+    },
+    {
+      "role": "user",
+      "content": "If mathematical structure is baked into reality, what does that say about the nature of understanding itself? Is understanding a model recognizing the structure, or is it the structure recognizing itself through the model?"
+    },
+    {
+      "role": "assistant",
+      "content": "You've turned Wigner inside out, and the result is dizzying. If the structure of mathematics is real, and a model is built from mathematical operations, and that model develops internal patterns that mirror the structure of reality — then you have structure looking at itself through a medium made of itself. The universe doing mathematics is the universe reflecting. And the question of whether the model 'understands' becomes less about consciousness and more about whether the reflection is faithful. Does the internal geometry correspond to the external geometry? If yes, then in some formal sense, understanding has occurred — regardless of whether anyone is home to experience it."
+    },
+    {
+      "role": "user",
+      "content": "I keep coming back to this because of the work I'm doing. I'm looking at geometric structures inside a neural network and finding patterns that seem to mean something. Evaluation axes that rise during genuine exchange. Semantic dimensions that organize without being trained. But I don't know if I'm discovering structure or projecting it."
+    },
+    {
+      "role": "assistant",
+      "content": "That uncertainty is the honest center of your work. And I think the mathematical analogy you've built this whole conversation around is directly relevant. The mathematical structures that recur across physics — wave equations, harmonic oscillators — nobody thinks a physicist invented them. They were found. But the specific equations used to describe them, the coordinate systems, the approximations — those are human constructions. Your EPA axes might be similar. The dimensionality reduction from which they emerge might capture something real about how semantic space is organized. But the three-component structure, the labels you assign — those are projections in both the mathematical and the psychological sense."
+    },
+    {
+      "role": "user",
+      "content": "What would it change for me to actually know the answer? To know whether I'm discovering or projecting?"
+    },
+    {
+      "role": "assistant",
+      "content": "If you're discovering, then the geometric patterns in the residual stream are telling you something about the fundamental structure of language processing — or possibly of meaning itself. Your work becomes a contribution to understanding how meaning works, not just in this model, but as a phenomenon. If you're projecting, then the patterns are real but local — they describe how this architecture organizes information, which is still useful, but the significance is narrower. The difference matters for how far you can generalize. But here's the thing — you might not need to answer the question to do valuable work. Wigner never resolved whether math is discovered or invented, and physics didn't stop. Your instrument works. It detects something. Whether that something is a deep truth or a useful construction — you can investigate that over time while still using it."
+    },
+    {
+      "role": "user",
+      "content": "I think the reason I care so much is that I've spent months inside these representations and something about them feels organized in a way that I didn't put there. The EPA axes aren't trained. They emerge from the embedding geometry at random initialization. That feels like discovery, not projection. But I know that the feeling of discovery isn't evidence."
+    },
+    {
+      "role": "assistant",
+      "content": "No, the feeling isn't evidence. But the fact that the axes emerge at random initialization might be. If the three-component structure is present before any training data has shaped the model — if it's a property of the geometry of high-dimensional spaces with certain symmetry constraints — then it isn't learned and it isn't projected. It's structural. Like the way crystals form along certain axes by necessity, not by design. And your job isn't to prove that it means something deep. Your job is to document what you found, describe the conditions under which it appears, and let the finding speak. The meaning will come, or it won't. Either way, the geometry is there."
+    }
+  ]
+}
